@@ -16,3 +16,9 @@ Next, open your sheet in an image editor and start designing. Please make sure t
 
 The game looks for costumes inside the `costumes/<character_name>` directory. For example, if I wanted to test out my Ridley Scott costume for Troy, I'd save my `ridleyscott.png` sprite sheet to `costumes/troy/ridleyscott.png`. 
 
+The `costumes` directory lives inside the save directory for Journey to the Center of Hawkthorne. This location is different depending on your operating system.
+
+- **Windows XP**: C:\Documents and Settings\user\Application Data\Love\hawkthorne\costumes or %appdata%\Love\hawkthorne\costumes
+- **Windows Vista and 7**: C:\Users\user\AppData\Roaming\LOVE\hawkthorne\costumes or %appdata%\Love\hawkthorne\costumes
+- **Linux**: $XDG_DATA_HOME/love/hawkthorne/costumes or ~/.local/share/love/hawkthorne/costumes
+- **OSX**: /Users/user/Library/Application Support/LOVE/hawkthorne/costumes
