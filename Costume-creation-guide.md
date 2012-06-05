@@ -29,3 +29,9 @@ The `costumes` directory lives inside the save directory for Journey to the Cent
 - **Linux**: One of the following
   - `$XDG_DATA_HOME/love/hawkthorne/costumes`
   - `~/.local/share/love/hawkthorne/costumes`
+
+## Submission
+
+You can submit your costumes either to the [/r/hawkthorne](http://www.reddit.com/r/hawkthorne) or open a pull request on this repository
+
+Happy costuming!
