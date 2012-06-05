@@ -32,6 +32,6 @@ The `costumes` directory lives inside the save directory for Journey to the Cent
 
 ## Submission
 
-You can submit your costumes either to the [/r/hawkthorne](http://www.reddit.com/r/hawkthorne) or open a pull request on this repository
+You can submit your costumes either to the [/r/hawkthorne](http://www.reddit.com/r/hawkthorne) subreddit or open a pull request on this repository
 
 Happy costuming!
