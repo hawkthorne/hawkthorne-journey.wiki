@@ -19,13 +19,13 @@ The game looks for costumes inside the `costumes/<character_name>` directory. Fo
 The `costumes` directory lives inside the save directory for Journey to the Center of Hawkthorne. This location is different depending on your operating system.
 
 - **Windows XP**: One of the following
-  - C:\Documents and Settings\user\Application Data\Love\hawkthorne\costumes 
-  - %appdata%\Love\hawkthorne\costumes
+  - `C:\Documents and Settings\user\Application Data\Love\hawkthorne\costumes`
+  - `%appdata%\Love\hawkthorne\costumes`
 - **Windows Vista and 7**: One of the following
-  - C:\Users\user\AppData\Roaming\LOVE\hawkthorne\costumes
-  - %appdata%\Love\hawkthorne\costumes
+  - `C:\Users\user\AppData\Roaming\LOVE\hawkthorne\costumes`
+  - `%appdata%\Love\hawkthorne\costumes`
 - **OSX**: 
-  - /Users/user/Library/Application Support/LOVE/hawkthorne/costumes
+  - `/Users/user/Library/Application Support/LOVE/hawkthorne/costumes`
 - **Linux**: One of the following
-  - $XDG_DATA_HOME/love/hawkthorne/costumes 
-  - ~/.local/share/love/hawkthorne/costumes
+  - `$XDG_DATA_HOME/love/hawkthorne/costumes`
+  - `~/.local/share/love/hawkthorne/costumes`
