@@ -1,3 +1,1 @@
-- [[Video-Game-izing the Episode]]
-- [[The Lost Levels]]
-- [[Alternate Storylines]]
+- [[Costume Creation Guide]]
