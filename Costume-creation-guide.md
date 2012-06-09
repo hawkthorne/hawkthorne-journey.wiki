@@ -12,7 +12,11 @@ First, you'll need to get the base sprite sheet for your character. Choose your 
 
 Next, open your sheet in an image editor and start designing. Please make sure to keep the dimensions of the sheet and the placement of the sprites **EXACTLY** the same. This means individual sprites **MUST** fit into a 48 x 48 pixel square. Doing so allows you to easily test the sprites in-game and makes it more likely your costume will make it into the released game..
 
-## Testing
+## Testing Online
+
+The [Hawkthorne Costume Tester](http://hawkthorne-costume.herokuapp.com) allow you to preview your costume without having to run it in the game. Once your sure it looks good, then you can submit it to the subreddit.
+
+## Testing Locally
 
 The game looks for costumes inside the `costumes/<character_name>` directory. For example, if I wanted to test out my Ridley Scott costume for Troy, I'd save my `ridleyscott.png` sprite sheet to `costumes/troy/ridleyscott.png`. 
 
