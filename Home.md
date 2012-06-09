@@ -1,2 +1,3 @@
 - [[Costume Creation Guide]]
 - [[Level Creation Guide]]
+- [[Frequently Asked Questions]]
