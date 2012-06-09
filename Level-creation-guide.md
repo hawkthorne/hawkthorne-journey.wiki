@@ -19,3 +19,7 @@ This layer defines your entrances and exits for a level. You must have a single 
 
 This layer defines your floor, walls, and ledges. You should have at least one large object of type `floor`. This object will be the surface the character walks on.
 
+### API Reference
+
+- [[Node]]
+
