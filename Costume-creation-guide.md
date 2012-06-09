@@ -10,7 +10,7 @@ First, you'll need to get the base sprite sheet for your character. Choose your 
 
 ## Design
 
-Next, open your sheet in an image editor and start designing. Please make sure to keep the dimensions of the sheet and the placement of the sprites **EXACTLY** the same. Doing so allows you to easily test the sprites in-game and makes it more likely your costume will make it into the released game.
+Next, open your sheet in an image editor and start designing. Please make sure to keep the dimensions of the sheet and the placement of the sprites **EXACTLY** the same. This means individual sprites **MUST** fit into a 48 x 48 pixel square. Doing so allows you to easily test the sprites in-game and makes it more likely your costume will make it into the released game..
 
 ## Testing
 
