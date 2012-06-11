@@ -2,7 +2,7 @@
 
 To create a level, you'll first need to fork and clone this repository.
 
-All levels in Journey to the Center of Hawkthorne are created using [Tiled](http://www.mapeditor.org/), a tile map editor. Levels are saved as .tmx files and located in the src/maps directory. Once you've downloaded and installed Tiled, you should be able to open up the maps and look around
+All levels in Journey to the Center of Hawkthorne are created using [Tiled](http://www.mapeditor.org/), a tile map editor. Levels are saved as .tmx files and located in the `src/maps` directory. Once you've downloaded and installed Tiled, you should be able to open up the maps and look around
 
 ## Anatomy of a Level
 
