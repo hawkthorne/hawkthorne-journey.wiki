@@ -65,3 +65,19 @@ Node:collide_end(player, dt, wtv_x, wtv_y)
 ```
 
 A good example of a node is either [door.lua](https://github.com/kyleconroy/hawkthorne-journey/blob/master/src/nodes/door.lua) and [sprite.lua](https://github.com/kyleconroy/hawkthorne-journey/blob/master/src/nodes/sprite.lua)
+
+## Testing Levels
+
+Make sure your level is being loaded in `src/main.lua`.
+
+```lua
+function love.load()
+    ...
+    Gamestate.load('studyroom', Level.new('mylevel.tmx'))
+    ...
+end
+```
+
+Make sure to load it as the studyroom. This is the first level in the game, so it will make testing easier.
+
+Boot up the game and select a character. In the world map, select the studyroom. Your new level should now be loaded.
