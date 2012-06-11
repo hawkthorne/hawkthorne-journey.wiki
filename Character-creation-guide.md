@@ -1,4 +1,4 @@
-Creating a custom character for Journey to the Center of Hawkthorne is easy. All new characters must have the following sprites before they back be accepted into the game. I've used Annie's sprite sheet as an example.
+Creating a custom character for Journey to the Center of Hawkthorne is easy. All new characters must have the following sprites before they back be accepted into the game. Sprites must be 48 * 48 pixels in size. I've used Annie's sprite sheet as an example.
 
 All of the following must have both left-facing and right-facing versions
 
