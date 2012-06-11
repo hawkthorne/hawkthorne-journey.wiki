@@ -2,13 +2,19 @@
 
 To create a level, you'll first need to fork and clone this repository.
 
-All levels in Journey to the Center of Hawkthorne are created using [Tiled](http://www.mapeditor.org/), a tile map editor. Levels are saved as .tmx files and located in the `src/maps` directory. Once you've downloaded and installed Tiled, you should be able to open up the maps and look around
+All levels in Journey to the Center of Hawkthorne are created using [Tiled](http://www.mapeditor.org/), a tile map editor. Levels are saved as .tmx files and located in the [`src/maps`](https://github.com/kyleconroy/hawkthorne-journey/tree/master/src/maps) directory. Once you've downloaded and installed Tiled, you should be able to open up the maps and look around
 
 ## Anatomy of a Level
 
 Levels are broken into object layers and tile layers. Tile layers are non-interactive and create the look and feel of the level. Object layers define abritrary interactive objects, such as doors.
 
 A level can have any number of layers, but it must have one object layers named `nodes`
+
+### Tilesheets
+
+Tilesheets are images that are a  collection of 24x24 images. These sheets are how you add images to your levels. If the level you're working on doesn't have a sheet, you'll need to make one from sprites found on the [Sprite Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AhXdsqGjvkjPdE1aN1lrNTU3QW5Wb3Q4NFZhUF9ZV2c#gid=0).
+
+Sample tilesheets can be found in the [`/src/maps`](https://github.com/kyleconroy/hawkthorne-journey/tree/master/src/maps) directory.
 
 ### Node Layer
 
@@ -53,7 +59,7 @@ Players can't jump through walls. Wall nodes have no properties.
 
 ### API Reference
 
-Creating your own nodes is easy. Create a .lua file in the `/src/nodes` directory. This file must return a module that implements the following interface.
+Creating your own nodes is easy. Create a .lua file in the [`/src/nodes`](https://github.com/kyleconroy/hawkthorne-journey/tree/master/src/nodes) directory. This file must return a module that implements the following interface.
 
 ```lua
 Node.new(tiled_object, collider)
@@ -65,6 +71,10 @@ Node:collide_end(player, dt, wtv_x, wtv_y)
 ```
 
 A good example of a node is either [door.lua](https://github.com/kyleconroy/hawkthorne-journey/blob/master/src/nodes/door.lua) and [sprite.lua](https://github.com/kyleconroy/hawkthorne-journey/blob/master/src/nodes/sprite.lua)
+
+## Choosing a Level
+
+If you'd like to work on a level, take a look in the [Level To Do Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AhXdsqGjvkjPdE1aN1lrNTU3QW5Wb3Q4NFZhUF9ZV2c#gid=5) and sign up for a level.
 
 ## Testing Levels
 
@@ -82,6 +92,6 @@ Make sure to load it as the studyroom. This is the first level in the game, so i
 
 Boot up the game and select a character. In the world map, select the studyroom. Your new level should now be loaded.
 
-## Development
+## Submitting Levels
 
-If you'd like to work on a level, take a look in the [Level To Do Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AhXdsqGjvkjPdE1aN1lrNTU3QW5Wb3Q4NFZhUF9ZV2c#gid=5) and sign up for a level.
+Unlike costumes and characters, levels can't be submitted to the subreddit. Feel free to submit an image to show off your work, but a pull request is the way to get levels accepted into the game.
