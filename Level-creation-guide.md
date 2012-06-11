@@ -81,3 +81,7 @@ end
 Make sure to load it as the studyroom. This is the first level in the game, so it will make testing easier.
 
 Boot up the game and select a character. In the world map, select the studyroom. Your new level should now be loaded.
+
+## Development
+
+If you'd like to work on a level, take a look in the [Level To Do Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AhXdsqGjvkjPdE1aN1lrNTU3QW5Wb3Q4NFZhUF9ZV2c#gid=5) and sign up for a level.
