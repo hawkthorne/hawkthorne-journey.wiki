@@ -55,16 +55,13 @@ Players can't jump through walls. Wall nodes have no properties.
 
 Creating your own nodes is easy. Create a .lua file in the `/src/nodes` directory. This file must return a module that implements the following interface.
 
-    Node.new(tiled_object, collider)
-    Node:update(dt, player)
-    Node:keypressed(key)
-    Node:draw()
-    Node:collide(player, dt, wtv_x, wtv_y)
-    Node:collide_end(player, dt, wtv_x, wtv_y)
+```lua
+Node.new(tiled_object, collider)
+Node:update(dt, player)
+Node:keypressed(key)
+Node:draw()
+Node:collide(player, dt, wtv_x, wtv_y)
+Node:collide_end(player, dt, wtv_x, wtv_y)
+```
 
 A good example of a node is either [door.lua](https://github.com/kyleconroy/hawkthorne-journey/blob/master/src/nodes/door.lua) and [sprite.lua](https://github.com/kyleconroy/hawkthorne-journey/blob/master/src/nodes/sprite.lua)
-
-
-
-
-- [[Node]]
