@@ -12,6 +12,7 @@ All of the following must have both left-facing and right-facing versions
 - Look Down
 - Hurt
 - Talk
+- Death
 
 These happen when the character isn't facing left or right
 
