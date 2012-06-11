@@ -2,21 +2,21 @@ Creating a custom character for Journey to the Center of Hawkthorne is easy. All
 
 All of the following must have both left-facing and right-facing versions
 
-- Standing
-- Walk
-- Jump
-- Attack
-- Hold Item (may be the same as attack)
-- Crouch
-- Look Up
-- Look Down
-- Hurt
-- Talk
-- Death
+- [Standing](http://projecthawkthorne.com/images/sprites/standing.png)
+- [Walk](http://projecthawkthorne.com/images/sprites/walking.png)
+- [Jump](http://projecthawkthorne.com/images/sprites/jump.png)
+- [Attack](http://projecthawkthorne.com/images/sprites/attack.png)
+- [Hold Item (may be the same as attack)](http://projecthawkthorne.com/images/sprites/holding.png)
+- [Crouch](http://projecthawkthorne.com/images/sprites/crouch.png)
+- [Look Up](http://projecthawkthorne.com/images/sprites/lookup.png)
+- [Look Down](http://projecthawkthorne.com/images/sprites/lookdown.png)
+- [Hurt](http://projecthawkthorne.com/images/sprites/hurt.png)
+- [Talk](http://projecthawkthorne.com/images/sprites/talk.png)
+- [Death](http://projecthawkthorne.com/images/sprites/dead.png)
 
 These happen when the character isn't facing left or right
 
-- Face toward the screen
-- Face away from the screen
-- Walk toward the screen
-- Walk away from the screen
+- [Face toward the screen](http://projecthawkthorne.com/images/sprites/forward.png)
+- [Face away from the screen](http://projecthawkthorne.com/images/sprites/away.png)
+- [Walk toward the screen](http://projecthawkthorne.com/images/sprites/walkforward.png)
+- [Walk away from the screen](http://projecthawkthorne.com/images/sprites/walkbackwars.png)
