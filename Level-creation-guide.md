@@ -1,25 +1,54 @@
-To create a level, you'll first need to fork and clone this repository. 
+## Getting Started
+
+To create a level, you'll first need to fork and clone this repository.
 
 All levels in Journey to the Center of Hawkthorne are created using [Tiled](http://www.mapeditor.org/), a tile map editor. Levels are saved as .tmx files and located in the src/maps directory. Once you've downloaded and installed Tiled, you should be able to open up the maps and look around
 
 ## Anatomy of a Level
 
-Levels are broken into layers. There are two types of layers: tile layers and object layers. Tile layers are non-interactive and create the look and feel of the level. Object layers define abritrary interactive objects, such as doors.
+Levels are broken into object layers and tile layers. Tile layers are non-interactive and create the look and feel of the level. Object layers define abritrary interactive objects, such as doors.
 
-A level can have any number of layers, but it must have these two object layers:
+A level can have any number of layers, but it must have one object layers named `nodes`
 
-- locations
-- solid
+### Node Layer
 
-### Locations
+A node is an object that will be placed in the level. It can interact with the player, move around, and draw itself to the screen. Sprites, enemies, walls, floors and NPCs are represented as nodes.
 
-This layer defines your entrances and exits for a level. You must have a single object of type `entrance`. You can have multiple objects of type `exit`. Exit objects must have a `tmx` property that points to a valid .tmx file in the maps directory
+A node's type determines it's behavior. 
 
-### Solid
+### Wall Layer
 
-This layer defines your floor, walls, and ledges. You should have at least one large object of type `floor`. This object will be the surface the character walks on.
+If your level has an object layer named **wall**, all objects in that layer, regardless of type, will be considered walls.
+
+### Floor Layer
+
+If your level has an object layer named **floor**, all objects in that layer, regardless of type, will be considered floors.
+
+## Nodes
+
+The game has a few builtin node types that should be enough to get you started
+
+### sprite
+
+A sprite is an animated series of images. A sprite node needs the following object properties
+
+- **image:** path to the sprite sheet, relative to the `src` directory (Ex images/bartender.png)
+- **width:** the width of individual sprites inside the full image
+- **height:** the height of individual sprites inside the full image
+- **animation:** x,y where x and y can be grid values. To five frame in a row, the value would be '1-3, 1'. This value means that the animation consists of grid (1,1), (1,2) and (1,3).
+
+### floor
+
+Players can jump through floors, but they cannot fall through them. Floor nodes have no properties
+
+### wall
+
+Players can't jump through walls. Wall nodes have no properties.
+
+### door
+
+
 
 ### API Reference
 
 - [[Node]]
-
