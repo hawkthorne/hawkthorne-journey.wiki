@@ -20,3 +20,7 @@ These happen when the character isn't facing left or right
 - [Face away from the screen](http://projecthawkthorne.com/images/sprites/away.png)
 - [Walk toward the screen](http://projecthawkthorne.com/images/sprites/walkforward.png)
 - [Walk away from the screen](http://projecthawkthorne.com/images/sprites/walkbackwars.png)
+
+## Submission
+
+Once your character is complete, submit it to [/r/hawkthorne](http://www.reddit.com/r/hawkthrone) or open a pull request.
