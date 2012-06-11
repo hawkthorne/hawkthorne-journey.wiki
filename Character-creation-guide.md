@@ -6,6 +6,7 @@ All of the following must have both left-facing and right-facing versions
 - Walk
 - Jump
 - Attack
+- Hold Item (may be the same as attack)
 - Crouch
 - Look Up
 - Look Down
