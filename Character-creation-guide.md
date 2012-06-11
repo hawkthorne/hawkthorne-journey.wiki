@@ -1,0 +1,20 @@
+Creating a custom character for Journey to the Center of Hawkthorne is easy. All new characters must have the following sprites before they back be accepted into the game.
+
+All of the following must have both left-facing and right-facing versions
+
+- Standing
+- Walk
+- Jump
+- Attack
+- Crouch
+- Look Up
+- Look Down
+- Hurt
+- Talk
+
+These happen when the character isn't facing left or right
+
+- Face toward the screen
+- Face away from the screen
+- Walk toward the screen
+- Walk away from the screen
