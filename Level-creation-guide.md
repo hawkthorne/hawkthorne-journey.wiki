@@ -47,8 +47,24 @@ Players can't jump through walls. Wall nodes have no properties.
 
 ### door
 
-
+- **level:** name of the level to go to. Must have been loaded in `main.lua`
+- **instant:** if set, the player will enter the door as soon as they touch it
+- **renter:** if set, the player will reenter the level at the last point, not start at the beginning
 
 ### API Reference
+
+Creating your own nodes is easy. Create a .lua file in the `/src/nodes` directory. This file must return a module that implements the following interface.
+
+    Node.new(tiled_object, collider)
+    Node:update(dt, player)
+    Node:keypressed(key)
+    Node:draw()
+    Node:collide(player, dt, wtv_x, wtv_y)
+    Node:collide_end(player, dt, wtv_x, wtv_y)
+
+A good example of a node is either [door.lua](https://github.com/kyleconroy/hawkthorne-journey/blob/master/src/nodes/door.lua) and [sprite.lua](https://github.com/kyleconroy/hawkthorne-journey/blob/master/src/nodes/sprite.lua)
+
+
+
 
 - [[Node]]
