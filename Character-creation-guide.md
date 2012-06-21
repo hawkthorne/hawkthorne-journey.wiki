@@ -13,6 +13,12 @@ All of the following must have both left-facing and right-facing versions
 - [Hurt](http://projecthawkthorne.com/images/sprites/hurt.png)
 - [Talk](http://projecthawkthorne.com/images/sprites/talk.png)
 - [Death](http://projecthawkthorne.com/images/sprites/dead.png)
+- [Acquire Item]()
+- [Throw Item]()
+- [Shooting Arrows]()
+- [Flying In]()
+- [Pushing]()
+- [Pulling]()
 
 These happen when the character isn't facing left or right
 
