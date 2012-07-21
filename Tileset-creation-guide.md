@@ -12,6 +12,10 @@ The above image is not a tileset. A tileset consists of the unique tiles require
 
 Note how few tiles actually are used. By rotating and flipping tiles, we can create a large number of different looking levels from a small set of tiles.
 
+### Animated Tiles
+
+Certain levels have animated backgrounds (such as waterfalls or quicksand). Each frame for these animations should be included in the tileset.
+
 ## Tools of the Trade
 
 Please use one of the following tools. I've seen many people create tilesets only to find out later their tiles don't line up exactly on a 24 x 24 grid.
