@@ -55,15 +55,20 @@ This sprite is rotated for the 'fly-in' effect during the intro video.
 
 ### Kneel
 ![Abed Pulling](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/kneeling.png)
+Kneeling isn't featured in the game. It may be used in cutscenes when a character is talking after being hit.
 
 ### Dig
 ![Pierce Digging](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/digging.png)
+Digging won't be included in the game (for now). Pierce is the only character with these sprites.
 
 ### Slide
 ![Jeff Sliding](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/sliding.png)
+In the episode, Jeff slides around when trying to attack characters. There is no plan right now to add sliding to the game.
 
 ### Kick
 ![Jeff Kicking](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/kicking.png)
+This is an alternate attack animation, which may be used in game.
 
 ### Punch
 ![Jeff Punching](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/punching.png)
+This is an alternate attack animation, which may be used in game.
