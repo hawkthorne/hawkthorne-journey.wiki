@@ -28,7 +28,11 @@ If your level has an object layer named **wall**, all objects in that layer, reg
 
 ### Floor Layer
 
-If your level has an object layer named **floor**, all objects in that layer, regardless of type, will be considered floors.
+If your level has an object layer named **floor**, all objects in that layer, regardless of type, will be considered floors. Characters cannot jump or walk through floors.
+
+### Platform Layer
+
+If your level has an object layer named **platform**, all objects in that layer, regardless of type, will be considered platforms. Platforms are very similar to floor nodes, except that characters can jump up through platforms.
 
 ## Nodes
 
