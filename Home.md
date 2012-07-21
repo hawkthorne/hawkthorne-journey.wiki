@@ -1,4 +1,6 @@
-## Journey to the Center of Hawkthorne Development Guide
+## Hawkthorne Developer's Guide
+
+Looking to contribute to the game? All the information you need is found in the following guides.
 
 - [[Costume Creation Guide]]
 - [[Character Creation Guide]]
