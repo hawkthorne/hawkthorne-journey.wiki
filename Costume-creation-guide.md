@@ -1,3 +1,11 @@
+A costume is an alternate sprite sheet for one of the characters already in the game. Designing a new costume requires an image editor and nothing more
+
+## Choosing A Costume
+
+Go ahead and pick your favorite costume from the Community series. Then take a look at the [Costume TODO Spreadsheet](https://docs.google.com/a/twilio.com/spreadsheet/ccc?key=0AhXdsqGjvkjPdE1aN1lrNTU3QW5Wb3Q4NFZhUF9ZV2c#gid=1). Some popular costumes have been completed, but many remain half-finished. Sign up for one and get going.
+
+## Creating A Costume
+
 First, you'll need to get the base sprite sheet for your character. Choose your character from the following list.
 
 - [Abed](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/images/abed.png)
