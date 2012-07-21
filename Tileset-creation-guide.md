@@ -25,6 +25,9 @@ You may also find [Pyxeledit](http://pyxeledit.com/) useful, as it combines Tile
 Here are all the tilesets currents used in the game
 
 ![Town Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/town.png)
-![Forest Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/forest.png)
-![Tavern Tilset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/tavern.png)
-![Blacksmith Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/blacksmith.png)
+![Forest Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/forest2.png)
+![Tavern Tilset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/inside.png)
+![Blacksmith Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/lab.png)
+![Blacksmith Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/valley.png)
+![Blacksmith Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/tiles.png)
+
