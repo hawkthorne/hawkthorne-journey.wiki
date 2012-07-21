@@ -94,7 +94,13 @@ end
 
 Make sure to load it as the studyroom. This is the first level in the game, so it will make testing easier.
 
-Boot up the game and select a character. In the world map, select the studyroom. Your new level should now be loaded.
+Run the game using the following command based on your OS
+
+    love C:\games\hawkthorne/src                    # Windows
+    love /home/path/to/hawkthorne/src               # Linux
+    /Applications/love.app/Contents/MacOS/love src  # OS X
+
+Select a character and hit return. On the world map, select the studyroom. Your new level should now be loaded.
 
 ## Submitting Levels
 
