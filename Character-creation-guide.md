@@ -8,7 +8,7 @@ Creating a custom character for Journey to the Center of Hawkthorne is easy. All
 Idle sprites when a character is standing still.
 
 ### Walk
-![Abed Walking](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/standing.png)
+![Abed Walking](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/walking.png)
 
 ### Jump
 ![Abed Jumping](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/jumping.png)
