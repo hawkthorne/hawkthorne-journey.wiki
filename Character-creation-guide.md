@@ -3,7 +3,10 @@ Creating a custom character for Journey to the Center of Hawkthorne is easy. All
 ## Required Sprites
 
 ### Standing
-
+![Abed Standing Facing Left](https://github.com/kyleconroy/hawkthorne-journey/raw/master/animations/abed/images/abed_01.gif)
+![Abed Standing Facing Right](https://github.com/kyleconroy/hawkthorne-journey/raw/master/animations/abed/images/abed_10.gif)
+![Abed Standing Facing Forward](https://github.com/kyleconroy/hawkthorne-journey/raw/master/animations/abed/images/abed_19.gif)
+![Abed Standing Facing Forward](https://github.com/kyleconroy/hawkthorne-journey/raw/master/animations/abed/images/abed_28.gif)
 ### Walk
 
 ### Jump
