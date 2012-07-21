@@ -20,6 +20,6 @@ The [Hawkthorne Costume Tester](http://hawkthorne-costume.herokuapp.com) allow y
 
 ## Submission
 
-You can submit your costumes either to the [/r/hawkthorne](http://www.reddit.com/r/hawkthorne) subreddit or open a pull request on this repository
+You can submit your costume by posting a costume-tester link on [/r/hawkthorne](http://www.reddit.com/r/hawkthorne) or opening a pull request on this repository.
 
 Happy costuming!
