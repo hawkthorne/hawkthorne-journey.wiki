@@ -10,11 +10,11 @@ Levels are broken into object layers and tile layers. Tile layers are non-intera
 
 A level can have any number of layers, but it must have one object layers named `nodes`
 
-### Tilesheets
+### Tilesets
 
-Tilesheets are images that are a  collection of 24x24 images. These sheets are how you add images to your levels. If the level you're working on doesn't have a sheet, you'll need to make one from sprites found on the [Sprite Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AhXdsqGjvkjPdE1aN1lrNTU3QW5Wb3Q4NFZhUF9ZV2c#gid=0).
+Tilesets are images that are a  collection of 24x24 images. These sets are how you design your levels. If the level you're working on doesn't have a tilset, you'll need to make one from sprites found on the [Sprite Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AhXdsqGjvkjPdE1aN1lrNTU3QW5Wb3Q4NFZhUF9ZV2c#gid=0).
 
-Sample tilesheets can be found in the [`/src/maps`](https://github.com/kyleconroy/hawkthorne-journey/tree/master/src/maps) directory.
+See the [[Tileset Creation Guide]] to learn how to make these images.
 
 ### Node Layer
 
