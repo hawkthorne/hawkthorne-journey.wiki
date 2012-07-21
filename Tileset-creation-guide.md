@@ -41,3 +41,6 @@ Here are all the tilesets currents used in the game
 
 ### Greendale
 ![Blacksmith Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/tiles.png)
+
+### New Abedtown
+![Town Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/newtown.png)
