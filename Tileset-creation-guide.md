@@ -10,7 +10,11 @@ The above image is not a tileset. A tileset consists of the unique tiles require
 
 ![Town Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/town.png)
 
+Note how few tiles actually are used. By rotating and flipping tiles, we can create a large number of different looking levels from a small set of tiles.
+
 ## Tools of the Trade
+
+Please use one of the following tools. I've seen many people create tilesets only to find out later their tiles don't line up exactly on a 24 x 24 grid.
 
 I use [Tiled](http://www.mapeditor.org/) to lay out all of the levels (as well as [create the levels themselves](https://github.com/kyleconroy/hawkthorne-journey/wiki/Level-creation-guide)). Tiled requires an external editor such as Photoshop or MSPaint. 
 
