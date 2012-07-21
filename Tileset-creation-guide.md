@@ -2,9 +2,13 @@
 
 ## Anatomy of Tileset
 
-Individual tiles are 24 x 24 pixels. They can overlap each other; however, they can't be offset. Tiles must be placed at intervals of 24 pixels. These few rules can be seen in the Town level:
+Individual tiles are 24 x 24 pixels. They can overlap each other; however, they can't be offset. Tiles must be placed at intervals of 24 pixels. Tiles can be rotated by 90 degrees as well as flipped over both the X and Y axis. Take a look at the Town level to get an idea of how this plays out:
 
 ![Town Level](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/town.png)
+
+The above image is not a tileset. A tileset consists of the unique tiles required to make a level. The Town tileset looks like this:
+
+![Town Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/town.png)
 
 ## Tools of the Trade
 
