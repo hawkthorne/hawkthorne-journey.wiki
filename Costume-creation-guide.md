@@ -22,4 +22,10 @@ The [Hawkthorne Costume Tester](http://hawkthorne-costume.herokuapp.com) allow y
 
 You can submit your costume by posting a costume-tester link on [/r/hawkthorne](http://www.reddit.com/r/hawkthorne) or opening a pull request on this repository.
 
+## Examples
+
+Here is a one of the many costumes we have in-game. Say hello to Evil Abed
+
+![Evil Abed](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/images/abed_evil.png)
+
 Happy costuming!
