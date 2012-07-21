@@ -1,6 +1,5 @@
-- Guides
-  - [[Levels|Level Creation Guide]]
-  - [[Tilesets|Tileset Creation Guide]]
-  - [[Characters|Character Creation Guide]]
-  - [[Costumes|Costume Creation Guide]]
+- [[Level Creation Guide]]
+- [[Tileset Creation Guide]]
+- [[Character Creation Guide]]
+- [[Costume Creation Guide]]
 - [[Frequently Asked Questions]]
