@@ -21,6 +21,8 @@ Idle sprites when a character is standing still.
 ![Abed Standing Facing Left](https://github.com/kyleconroy/hawkthorne-journey/raw/master/gifs/abed_walk_right.gif)
 
 ### Jump
+![Abed Standing Facing Forward](https://github.com/kyleconroy/hawkthorne-journey/raw/master/animations/abed/images/abed_07.gif)
+![Abed Standing Facing Forward](https://github.com/kyleconroy/hawkthorne-journey/raw/master/animations/abed/images/abed_16.gif)
 
 ### Attack
 
