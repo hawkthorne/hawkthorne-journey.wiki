@@ -55,12 +55,16 @@ This sprite is rotated for the 'fly-in' effect during the intro video.
 ![Abed Pulling](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/kneeling.png)
 
 ### Dig
+![Pierce Digging](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/digging.png)
 
 ### Slide
+![Jeff Sliding](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/sliding.png)
 
 ### Kick
+![Jeff Kicking](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/kicking.png)
 
 ### Punch
+![Jeff Punching](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/punching.png)
 
 ## Submission
 
