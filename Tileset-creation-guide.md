@@ -20,6 +20,10 @@ I use [Tiled](http://www.mapeditor.org/) to lay out all of the levels (as well a
 
 You may also find [Pyxeledit](http://pyxeledit.com/) useful, as it combines Tiled and Photoshop into one application.
 
+## Submission
+
+When submitting tilesets to [/r/hawkthorne](http://www.reddit.com/r/hawkthorne), please make a self post that includes a link to both a preview image and the actual tileset. The [Valley of Laziness submission](http://www.reddit.com/r/hawkthorne/comments/whgqz/submission_wip_valley_of_laziness_tileset/) is a perfect example.
+
 ## Examples
 
 Here are all the tilesets currents used in the game
