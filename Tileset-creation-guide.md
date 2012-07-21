@@ -19,3 +19,12 @@ Please use one of the following tools. I've seen many people create tilesets onl
 I use [Tiled](http://www.mapeditor.org/) to lay out all of the levels (as well as [create the levels themselves](https://github.com/kyleconroy/hawkthorne-journey/wiki/Level-creation-guide)). Tiled requires an external editor such as Photoshop or MSPaint. 
 
 You may also find [Pyxeledit](http://pyxeledit.com/) useful, as it combines Tiled and Photoshop into one application.
+
+## Examples
+
+Here are all the tilesets currents used in the game
+
+![Town Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/town.png)
+![Forest Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/forest.png)
+![Tavern Tilset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/tavern.png)
+![Blacksmith Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/blacksmith.png)
