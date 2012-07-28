@@ -16,6 +16,18 @@ Tilesets are images that are a  collection of 24x24 images. These sets are how y
 
 See the [[Tileset Creation Guide]] to learn how to make these images.
 
+### Properties
+
+Each level has certain properties that can change it's behavior. To edit these properties, go to Map > Map Properties
+
+- **red**: Background color, red part
+- **green**: Background color, green part
+- **blue**: Background color, blue part
+- **offset**: Number of tiles to move in the y-direction when displaying the level
+- **soundtrack**: Path to audio file to play, should be 'audio/file.ogg'
+- **title**: Title shown on the overworld map
+- **warpin**: If set, the player will warp in when starting the level
+
 ### Node Layer
 
 A node is an object that will be placed in the level. It can interact with the player, move around, and draw itself to the screen. Sprites, enemies, walls, floors and NPCs are represented as nodes.
