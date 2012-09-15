@@ -8,7 +8,7 @@ Just relax, I promise to get to your costume. There are a lot of them.
 Chances are you’ve run into some sort of bug. Report it here: http://bit.ly/JTdSl8
 
 ### I want to help.
-You can help by making a costume.
+You can help by making a costume, picking out the needed sprites from the spreadsheet, or testing bugs.
 
 ### But I don’t wanna make a costume. Can I do something else?
 We need help making sprites. Post them here: http://bit.ly/LGmafJ
