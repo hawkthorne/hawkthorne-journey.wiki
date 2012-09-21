@@ -2,7 +2,7 @@ A costume is an alternate sprite sheet for one of the characters already in the 
 
 ## Choosing A Costume
 
-Go ahead and pick your favorite costume from the Community series. Then take a look at the [Costume TODO Spreadsheet](https://docs.google.com/a/twilio.com/spreadsheet/ccc?key=0AhXdsqGjvkjPdE1aN1lrNTU3QW5Wb3Q4NFZhUF9ZV2c#gid=1). Some popular costumes have been completed, but many remain half-finished. Sign up for one and get going.
+Go ahead and pick your favorite costume from the Community series. Then take a look at the [Costume TODO Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AmWu3Lwx1gaMdHZieml1OFBwalFwLU5tc2xZb0Njc2c#gid=0). Some popular costumes have been completed, but many remain half-finished. Sign up for one and get going.
 
 ## Creating A Costume
 
