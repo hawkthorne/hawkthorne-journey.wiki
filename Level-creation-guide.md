@@ -116,7 +116,7 @@ Select a character and hit return. On the world map, select the studyroom. Your 
 
 To test a specific level, you can pass it as the second argument on the command line
 
-    $ love src <level-name>
+    $ love src --level=<level-name>
 
 ## Submitting Levels
 
