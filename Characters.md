@@ -1,6 +1,6 @@
 ## Playable Characters
 
-- **[[Abed]]**
+- [[Abed]]
 - 
 
 ## NPCs
