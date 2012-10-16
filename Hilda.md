@@ -31,48 +31,42 @@ OR
 
 ##### WEAPONS AND UPGRADES
 
+"My father is a blacksmith, you should go and see him if it is Weapons or Upgrades you seek. He is in the Armory at the moment, you should go talk to him."
 
-"My father is a blacksmith, you should go and see him if it is Weapons or Upgrades you seek. He is in the Armoury at the moment, you should go talk to him." (AFiveSeven)
 
-
-    THROWN OF HAWKTHORNE
-
+##### THRONE OF HAWKTHORNE
 
 In this option, Hilda says:
 
-"The throne is in Castle Hawkthorne, north of here. You unlock the castle with the white crystal of discipline,
-which you must free from the black caverns."
+"The throne is in Castle Hawkthorne, north of here. You unlock the castle with the white crystal of discipline, which you must free from the black caverns."
 
 
-    MORE...
-
+##### MORE...
 
 This is the good stuff. After you click on this option, Hilda says:
 "I have information on many topics."
+
 This is the list of the options found in the episode.
-external image tumblr_m48mwl36zF1qdl845o1_1280.png
-Click on image to enlarge
 
 Feel free to edit and add stuff beside each option.
+
 It can be either funny, or informative, with the funny being preferable.
-Keep in mind, many of these options can be references to [[#|in-game]], so if you see anything that you think can be connected to the game, such as an option called 'black lightning', which could be a skill you can get, you can definitely connect the two. Others we have to assume they aren't a part of the game.
+
+Keep in mind, many of these options can be references to in-game, so if you see anything that you think can be connected to the game, such as an option called 'black lightning', which could be a skill you can get, you can definitely connect the two. Others we have to assume they aren't a part of the game.
 And after you finish, put your username beside what you wrote in brackets.
 
-List of all the video game references in the options: Link
+[All the video game references](http://thejavaman.tumblr.com/post/23341564650/considering-ive-played-way-too-many-video-games) in the options
 
 NOTE: If an option you wanted to do is already taken, simply place yours underneath the original one.
 This is why we need to put our usernames in brackets after our suggestions, for the sake of organizational simplicity and to avoid confusion.
 
-
-(This list is not in order as shown in the episode)
-
-    Frog extinction
-        - Kill fifty sombrero frogs and I will award you with <blank> [Valley of Laziness quest] (cabbo)
-        For the sake of purity, extinction of many species is actively encouraged. If you want to end frogs, that's your prerogative. (streetsahead)
-    Ostrich
-        - I like ostriches, but also, I don't? I don't support ostriches because they're unfair to pigeons. I guess that's why you never see them on the same continent. [Community Reference: S3EP6, S3EP16] (didory123)
-        - Ostriches can run very fast, at almost 70 miles per hour! Understandable though, considering how they're from Africa. (didory123)
-        - They say the feather of an Ostrich is a very powerful ingredient when making a Vitality potion, shame there are no brewer's for miles! [Potion Room Hint] (Lyhome)
+- Frog extinction
+  - Kill fifty sombrero frogs and I will award you with <blank> [Valley of Laziness quest] (cabbo)
+  - For the sake of purity, extinction of many species is actively encouraged. If you want to end frogs, that's your prerogative. (streetsahead)
+- Ostrich
+  - I like ostriches, but also, I don't? I don't support ostriches because they're unfair to pigeons. I guess that's why you never see them on the same continent. [Community Reference: S3EP6, S3EP16] (didory123)
+  - Ostriches can run very fast, at almost 70 miles per hour! Understandable though, considering how they're from Africa. (didory123)
+  - They say the feather of an Ostrich is a very powerful ingredient when making a Vitality potion, shame there are no brewer's for miles! [Potion Room Hint] (Lyhome)
     Other parrot
         - Utterly unremarkable, except for its relation to the first parrot. (streetsahead)
         - In the toughest jungle in the world, there are the big time parrots, and then there's the Other Parrots. [Movie Reference: The Other Guys] (didory123)
