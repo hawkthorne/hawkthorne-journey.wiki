@@ -1,0 +1,13 @@
+Journey to the Center of Hawkthorne is a 2d platformer/action-adventure game based on Community's [Digital Estate Planning](http://en.wikipedia.org/wiki/Digital_Estate_Planning) episode. Pick one of the [Greendale Seven](http://fc08.deviantart.net/fs70/f/2012/170/2/0/greendale_seven_by_markwelser-d541fts.jpg), find the white crystal, and defeat the evil Cornelius to save Pierce's inheritance. 
+
+## Genre
+
+Journey to the Center of Hawkthorne is a 2d platformer/action-adventure game. Think of it as a cross between Mario and Zelda.
+
+## Platform
+
+Journey to the Center of Hawkthorne runs on:
+
+- Windows XP/Vista/7
+- OS X >= 10.5
+- Linux
