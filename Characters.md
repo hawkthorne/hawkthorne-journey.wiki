@@ -12,7 +12,14 @@
 - [[Fat Neil]]
 - [[Chang]]
 - [[Leonard]]
-- [[Buddy]
+- [[Buddy]]
 - [[Luiz Guzman]]
+- [[Von]]
 
 ## NPCs
+
+- [[Hilda]]
+- [[Gilbert Lawson]]
+- Blacksmith
+- Poker Dealer
+- Human Being
