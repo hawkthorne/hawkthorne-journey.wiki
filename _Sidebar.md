@@ -1,5 +1,10 @@
 - Game Design
-  - [[StoryDev]]
+  - [[Story and Overview]]
+  - [[Characters]]
+  - [[Levels]]
+  - [[Inventory]]
+  - [[Gameplay]]
+  - [[Interface]]
 - Development Guides
   - [[Level Creation | Level Creation Guide]]
   - [[Tileset Creation | Tileset Creation Guide]]
