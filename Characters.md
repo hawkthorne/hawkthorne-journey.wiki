@@ -1,6 +1,6 @@
 ## Playable Characters
 
-- [[Abed]]
+- **[[Abed]]**
 - [[Annie]]
 - [[Britta]]
 - [[Jeff]]
