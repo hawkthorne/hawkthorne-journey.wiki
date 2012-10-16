@@ -303,55 +303,55 @@ This is why we need to put our usernames in brackets after our suggestions, for 
     forest fungus
   - A common ingredient in potions. Almost instantly lethal when not prepared properly, so don't eat them raw. (Rainfly_X)
         An substance commonly smoked and eaten by fully grown adult hippies.(Ezeled42)
-    wild children
+- wild children
   - These monsters will eventually grow into fully adult hippies, but don't expect them to mature. As children they are faster and more cunning. (Rainfly_X)
   - It's a good idea to take Odd Mushrooms from pale old guys [Video Game Reference: Megaman 2] (Muugin)
-        If seen a swift kick to the face should stunt them from getting any closer. (Lyhome)
-        Watch out for a bright and coincidentally-diverse - Hispanics not withstanding - ragtag group of lovable misfits. [Community Reference - S3E08] (Academania)
-        Encountered in tall grass. [Video Game Reference- Pokemon] (AnthonyCoolCoolCoolPants)
-    trippy potions
+  - If seen a swift kick to the face should stunt them from getting any closer. (Lyhome)
+  - Watch out for a bright and coincidentally-diverse - Hispanics not withstanding - ragtag group of lovable misfits. [Community Reference - S3E08] (Academania)
+  - Encountered in tall grass. [Video Game Reference- Pokemon] (AnthonyCoolCoolCoolPants)
+- trippy potions
   - Alter your perception of the world with hallucinations. Only after these wear off can you get an accurate idea of what happened during the trip. (Rainfly_X)
   - Would you like some "trippy" potions? [Open choice box]
-            Yes: Here ya go, free of charge. [You receive a rainbow colored potion] {Upon drinking you're costume changes instantly} (Lyhome)
-            No: Oh, I'm sorry, I thought I was dealing with the Beastmaster here! [Community Reference: S1EP7] (didory123)
+  - Yes: Here ya go, free of charge. [You receive a rainbow colored potion] {Upon drinking you're costume changes instantly} (Lyhome)
+  - No: Oh, I'm sorry, I thought I was dealing with the Beastmaster here! [Community Reference: S1EP7] (didory123)
   - How long does Peyote last? Just... asking for a friend... [Community Reference S3EP19] (Gyaruson)
-    pharmacist
+- pharmacist
   - Has a natural skill for inventing potions and an extensive repertoire of knowledge. Cooking without a pharmacist advising you is... inadvisable. (Rainfly_X)
   - I hear there is a Dildopolis on Gay Island. Go there if you must. [Community Reference: S2E13] (Academania)
-        It seems almost any meth head can become one of these in today's day and age, hell half their damn labs are right under are noses! [Potion Room Hint] (Lyhome)
-        There is a man that many refer to as "Star-Burns". But he prefers to be called "Alex". (Bobkanob)
-    sawing small trees
+  - It seems almost any meth head can become one of these in today's day and age, hell half their damn labs are right under are noses! [Potion Room Hint] (Lyhome)
+  - There is a man that many refer to as "Star-Burns". But he prefers to be called "Alex". (Bobkanob)
+- sawing small trees
   - Small trees don't provide a lot of wood (and all of it too green to burn properly), but they can be cut down quickly, and are good for making smoke signals. (Rainfly_X)
-    carpenter camps
+- carpenter camps
   - Where the Poles are sent to harvest wood in their dirty poverty. Also a few Gypsies. If you must enter such a camp, guard your possessions constantly. (Rainfly_X)
   - A fine place to spend a weekend. Just leave before the rainy days and Mondays. They will get you down. [Music Reference: The Carpenter's: "Rainy Days and Mondays"] (Gyaruson)
-    broken swords
-        You're looking for a broken sword? You should ask an incompetent blacksmith for a really long one and try to crack it over someone's head. (icanhas)
+- broken swords
+  - You're looking for a broken sword? You should ask an incompetent blacksmith for a really long one and try to crack it over someone's head. (icanhas)
   - My father the blacksmith can repair any broken or damaged items. (Gyaruson)
-    giant rock monster
-        You would expect a giant rock monster to be dangerous, but the one on top of the volcano nearby is actually a fairly competent blacksmith with some vision issues...(icanhas)
-        Slightly bigger than the not-as-big-as-the-giant-rock-monster rock monster but not as big as the giant rock monster XL (SoWhy)
-        Formerly known as the large rock monster, but lately it has gained some weight. (TheDanefromSpain)
-    frog prescriptions
+- giant rock monster
+  - You would expect a giant rock monster to be dangerous, but the one on top of the volcano nearby is actually a fairly competent blacksmith with some vision issues...(icanhas)
+  - Slightly bigger than the not-as-big-as-the-giant-rock-monster rock monster but not as big as the giant rock monster XL (SoWhy)
+  - Formerly known as the large rock monster, but lately it has gained some weight. (TheDanefromSpain)
+- frog prescriptions
   - [tells you an in-game recipe that uses frogs as ingredients (see: Items)] (didory123)
-        If you want to make a frog prescription, you need a frog. But you'd be surprised how quickly those things go bad. (icanhas)
-        If you happen to find a frog, give it a lick. You'll go to a whole other world!
-    vision medication
-        Do you have poor eyesight? Is that why you keep staring at my chest? (icanhas)
+  - If you want to make a frog prescription, you need a frog. But you'd be surprised how quickly those things go bad. (icanhas)
+  - If you happen to find a frog, give it a lick. You'll go to a whole other world!
+- vision medication
+  - Do you have poor eyesight? Is that why you keep staring at my chest? (icanhas)
   - Filling this prescription will get you lens-free glasses. [Community Reference: S03EP22] (Gyaruson)
-    brick vouchers
-        For really big projects, the blacksmith in town gives you a voucher written on a piece of paper. A really big blacksmith would probably need a big pencil... or he could just chisel it into a brick. (icanhas)
-        If you find one of them, you can exchange it for a brick at the brick-shop at the other town. (SoWhy)
-    extra large swords
+- brick vouchers
+  - For really big projects, the blacksmith in town gives you a voucher written on a piece of paper. A really big blacksmith would probably need a big pencil... or he could just chisel it into a brick. (icanhas)
+  - If you find one of them, you can exchange it for a brick at the brick-shop at the other town. (SoWhy)
+- extra large swords
   - You know what they say. The bigger the sword, the bigger the man. (fawltywiring)
   - You know what they say, the bigger the sword...the bigger the identity crisis. (MikeDeM)
   - You know what they say, the bigger the sword...Why are you still look at me like that, I thought you knew! (Lyhome)
-        Oh, you know Cloud Strife? [Videogame Reference to Cloud's Buster Sword: [[@http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=final fantasy|Final Fantasy]] VII] (Academania)
-        Well you know what they say about men with big swords...uh, they say...damn, you got a big sword there. [Fresh Prince of Bel-Air] (max100101)
-    Magnitude
+  - Oh, you know Cloud Strife? [Videogame Reference to Cloud's Buster Sword: [[@http://www.amazon.com/s/ref=nb_sb_noss?url=search-alias%3Daps&field-keywords=final fantasy|Final Fantasy]] VII] (Academania)
+  - Well you know what they say about men with big swords...uh, they say...damn, you got a big sword there. [Fresh Prince of Bel-Air] (max100101)
+- Magnitude
   - Pop! Pop! (Bobkanob)
-        Stands for magnetic attitude. He's a one man party and a one man party can't be in an alliance, that's a paradox. I wouldn't recruit him to your team. [Community References- S02E17, S02E24] (AnthonyCoolCoolCoolPants)
-        Cornelius of Castle Hawkthorne has giant death rays at his disposal. Your armor can't repel the firepower of that magnitude! [Movie reference: Star Wars Episode VI] (levinsonms)
+  - Stands for magnetic attitude. He's a one man party and a one man party can't be in an alliance, that's a paradox. I wouldn't recruit him to your team. [Community References- S02E17, S02E24] (AnthonyCoolCoolCoolPants)
+  - Cornelius of Castle Hawkthorne has giant death rays at his disposal. Your armor can't repel the firepower of that magnitude! [Movie reference: Star Wars Episode VI] (levinsonms)
 
 
 
