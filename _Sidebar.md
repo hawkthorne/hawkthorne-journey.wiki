@@ -1,7 +1,7 @@
 - Game Design
   - [[StoryDev]]
 - Development Guides
-  - [[Level Creation Guide]]
+  - [[Level Creation Guide | Level Creation]]
   - [[Tileset Creation Guide]]
   - [[Character Creation Guide]]
   - [[Costume Creation Guide]]
