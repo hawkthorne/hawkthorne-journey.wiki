@@ -2,7 +2,7 @@
   - [[StoryDev]]
 - Development Guides
   - [[Level Creation | Level Creation Guide]]
-  - [[Tileset Creation Guide]]
-  - [[Character Creation Guide]]
-  - [[Costume Creation Guide]]
+  - [[Tileset Creation | Tileset Creation Guide]]
+  - [[Character Creation | Character Creation Guide]]
+  - [[Costume Creation | Costume Creation Guide]]
 - [[Frequently Asked Questions]]
