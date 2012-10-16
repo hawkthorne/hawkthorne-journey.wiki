@@ -1,7 +1,7 @@
 - Game Design
   - [[Story and Overview]]
   - [[Characters]]
-  - [[Levels]]
+  - [[Areas]]
   - [[Inventory and Items]]
   - [[Gameplay]]
   - [[Interface]]
