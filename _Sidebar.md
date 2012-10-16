@@ -2,7 +2,7 @@
   - [[Story and Overview]]
   - [[Characters]]
   - [[Levels]]
-  - [[Inventory]]
+  - [[Inventory and Items]]
   - [[Gameplay]]
   - [[Interface]]
 - Development Guides
