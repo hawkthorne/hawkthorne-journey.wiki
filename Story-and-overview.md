@@ -11,3 +11,27 @@ Journey to the Center of Hawkthorne runs on:
 - Windows XP/Vista/7
 - OS X >= 10.5
 - Linux
+
+## Plot
+
+### Press Orange to Jump
+
+### Worst Son Ever
+
+### Gilbert Attacks
+
+### A Girl Milking a Cow
+
+### Gilbert Strikes Back
+
+### Ring My Taco Bell
+
+### Fantastically Fabulous
+
+### Heart of Darkness
+
+### The Return of Gilbert
+
+### She Can Make Babies
+
+### Die Racism
