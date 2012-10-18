@@ -16,6 +16,10 @@ Journey to the Center of Hawkthorne runs on:
 
 ### Press Orange to Jump
 
+The player finds himself in the Greendale study room. Before he can leave the room, he needs to learn the basic controls. These involve ducking, jumping, picking up and item, and pressing the action key. These instructions will be in the form of speech bubbles coming from the PA system. Once the player does all these tasks, the door will unlock.
+
+In the hallway, the player will see a locked door to his left that reads "Greendale Campus". To his right are hippies, waiting to attack. They claim to be peaceful, but will attack once the player gets close. Hippies also fall from the ceiling. Once the player clears the hallway, he enters a door that takes him to the Forest.
+
 ### Worst Son Ever
 
 ### Gilbert Attacks
