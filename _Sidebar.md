@@ -1,6 +1,7 @@
 ### Game Design
 
 - [[Story and Overview]]
+- [[Timeline]]
 - [[Characters]]
 - [[Areas]]
 - [[Cutscenes]]
