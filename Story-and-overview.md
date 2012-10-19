@@ -17,19 +17,18 @@ Journey to the Center of Hawkthorne runs on:
 The following plot descriptions use Troy as the main character. This choice is up to the player, and we just use Troy as an example.
 
 ### Press Orange to Jump
-Troy warps into the Greendale study room. 
 
-In the hallway, the player will see a locked door to his left that reads "Greendale Campus". To his right are hippies, waiting to attack. They claim to be peaceful, but will attack once the player gets close. Hippies also fall from the ceiling. Once the player clears the hallway, he enters a door that takes him to the Forest.
+Troy warps into the Greendale study room. He leaves the studyroom and finds himself in a hallway. To his right are hippies, waiting to attack. They claim to be peaceful, but attack as Troy gets closer. Hippies also fall from the ceiling. Troy kills all the hippies on his way to the end of the hallway and opens the exit.
+
+the player will see a locked door to his left that reads "Greendale Campus". 
 
 ### Worst Son Ever
 
-In the forest, the player attempts to cross a bridge. The floating head of Cornelius Hawthorne appears, and tells the player that the first person to reach the Throne of Castle Hawkthrone win's Pierce's inheritance. 
+In the forest, Troy attempts to cross a bridge. The floating head of Cornelius Hawthorne appears, and tells Troy that the first person to reach the Throne of Castle Hawkthrone win's Pierce's inheritance.
 
-### Gilbert Attacks
+Gilbert appears, and attacks Troy. Gilbert, having seen the game developed over the years, knows all the tricks. He easily kills Troy, who respawns at the beginning of the forest.
 
-Gilbert appears, and attacks the player. Gilbert, having seen the game developed over the years, knows all the tricks. He easily evades the player and quickly kills him. The player die and spawns at the beginning of the forest.
-
-The player runs through the forest, finding a note left by Gilbert. It's not a nice note. After reading it, the player finishes exploring the forest. He must avoid jumping fish and various woodland creatures. 
+Troy runs through the forest, finding a note left by Gilbert. It's not a nice note. After reading it, the Troy finishes exploring the forest, avoiding jumping fish and various woodland creatures. 
 
 ### A Girl Milking a Cow
 
