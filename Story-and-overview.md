@@ -12,7 +12,7 @@ Journey to the Center of Hawkthorne runs on:
 - OS X >= 10.5
 - Linux
 
-## Plot
+## Basic Plot
 
 The following plot descriptions use Troy as the main character. This choice is up to the player, and we just use Troy as an example.
 
@@ -38,13 +38,21 @@ After Troy escapes the fire, Gilbert is waiting. As Troy is about to die, the fi
 
 ### Ring My Taco Bell
 
+Troy finds himself in the Valley of Laziness. Not sure what he does here yet.
+
 ### Fantastically Fabulous
+
+Troy finds himself on Gay Island. Not sure what he does here yet.
 
 ### Heart of Darkness
 
-### The Return of Gilbert
+After exiting the Freeride Ferry, Troy enters the Black Caverns. Here Troy must battle lava and Jive Turkeys before facing the Boss Turkey. Troy defeats the Boss Turkey, afro and all, and finally obtains the White Crystal. Troy exits the caves and makes his way to Castle Hawkthorne.
+
+As he is crossing a bridge, he runs into Gilbert. Powered up by cheats, Gilbert kills the entire party and steals the crystal. Troy respawns back in the studyroom. As he runs through the forest to get back to the Castle, the forest looks different. The trees have all been cut down.
 
 ### She Can Make Babies
+
+When Troy gets to the Town, it looks completely different. Abed has married Hilda and rebuilt the entire town. Abed shows Troy his 
 
 ### Die Racism
 
