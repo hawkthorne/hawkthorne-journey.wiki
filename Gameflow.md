@@ -7,7 +7,7 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Enter hallway
 - Defeat hippies
 - Enter forest
-- [[CUTSCENE: Cornelius' Message | Cutscenes]]
+- [[Cornelius' Message | Cutscenes]]
 - Gilbert Fight #1
 - Warp into Forest
 - Find Gilbert's note
@@ -29,4 +29,19 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - ????
 - Enter Gay Island
 - ????
+- Enter Black Caverns
+- Defeat Jive Turkey Boss
+- Get White Crystal
+- Enter Seabluff Bridge
+- Gilbert Attack #3
+- Warp into studyroom
+- Enter Hallway
+- Enter forest
+- Enter New Abedtown
+- Talk to Hilda
+- Talk to Abed
+- Enter Abed's castle
+- Enter Abed's baby caves
+- Enter Castle Hawkthorne
+- Boss Battle
 - 
