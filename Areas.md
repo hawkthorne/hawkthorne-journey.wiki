@@ -12,6 +12,13 @@ Before he can leave the room, he needs to learn the basic controls. These involv
 
 ### Town
 
+The player can't leave town because the blacksmith's fence is blocking the path. To get pass the fence, the following events occur.
+
+- get a torch from the blacksmith
+- find potion room
+- make a fire potion with the torch
+- go back to blacksmith, accidentally burn down the blacksmith with half of potion
+
 ### Valley of Laziness
 
 ### Gay Island
