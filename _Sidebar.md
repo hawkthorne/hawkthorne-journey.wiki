@@ -1,7 +1,7 @@
 ### Game Design
 
 - [[Story and Overview]]
-- [[Timeline]]
+- [[Gameflow]]
 - [[Characters]]
 - [[Areas]]
 - [[Cutscenes]]
