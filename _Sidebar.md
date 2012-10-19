@@ -3,6 +3,7 @@
 - [[Story and Overview]]
 - [[Characters]]
 - [[Areas]]
+- [[Cutscenes]]
 - [[Inventory and Items]]
 - [[Gameplay]]
 - [[Interface]]
