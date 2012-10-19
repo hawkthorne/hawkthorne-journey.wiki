@@ -69,29 +69,3 @@ Post credits, Pierce and his dad play catch together. After Pierce get's a certa
 ### First Day of School
 
 Or is it? Now that Cornelius is defeated, the Greendale campus has been unlocked for exploration. 
-
-## Cutscenes
-
-### Cornelius' Message
-
-### Gilbert Attacks - Forest
-
-### Gilbert Attacks - Town
-
-### Bidding Abed Farewell
-
-### Boss Jive Turkey Birth
-
-### Gilbert Attacks - Seabluff
-
-### Gilbert Enters Castle
-
-### Welcome to Abedtown
-
-### Abed's Baby Cave
-
-### Gilbert Refuses To Sign
-
-### Boss Explosion
-
-### Gilbert takes the Throne
