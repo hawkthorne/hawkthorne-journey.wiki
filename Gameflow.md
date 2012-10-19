@@ -7,4 +7,4 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Enter hallway
 - Defeat hippies
 - Enter forest
-- [[Cutscenes | Cornelius' Message]]
+- [[Cornelius' Message | Cutscenes]]
