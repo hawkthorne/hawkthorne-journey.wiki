@@ -7,7 +7,8 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Enter hallway
 - Defeat hippies
 - Enter forest
-- [[Cornelius' Message | Cutscenes]]
+- [[Cutscene: Cornelius' Message | Cutscenes]]
+- [[Cutscene: Gilbert Attacks - Forest | Cutscenes]]
 - Gilbert Fight #1
 - Warp into Forest
 - Find Gilbert's note
@@ -23,8 +24,10 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Create fire potion
 - Enter blacksmith's shop
 - Burn down blacksmith's shop
+- [[Cutscene: Gilbert Attacks - Town | Cutscenes]]
 - Gilbert Fight #2
 - Pick up Sword
+- [[Cutscene: Bidding Abed Farewell | Cutscenes]]
 - Enter Valley of Laziness
 - ????
 - Enter Gay Island
