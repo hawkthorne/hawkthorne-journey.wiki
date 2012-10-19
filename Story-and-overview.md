@@ -34,9 +34,7 @@ Troy runs through the forest, finding a note left by Gilbert. It's not a nice no
 
 Troy arrives in town and meets a milk maid named Hilda. Hilda has much information for Troy, including the location of the white crystal. After Troy talks to Hilda, he explores the town. Troy ends up creating a fire potion that accidentally burns down the blacksmith's house.
 
-After Troy esGilbert is waiting. You get attacked again, but this time, as you're about to die, the fire potion falls out of your inventory. Gilbert, thinking it's a super strength potion, drinking it and melts.
-
-You pick up a weapon from the remains of the town and move on.
+After Troy escapes the fire, Gilbert is waiting. As Troy is about to die, the fire potion falls out of his inventory. Gilbert, thinking it's a super strength potion, drinking it and melts. In the rubble of the blacksmith's house, Troy finds a sword. Before leaving, Troy says goodbye to Abed, who stays behind to help Hilda rebuild her life.
 
 ### Ring My Taco Bell
 
