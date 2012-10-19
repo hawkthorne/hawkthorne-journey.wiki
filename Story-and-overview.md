@@ -52,13 +52,23 @@ As he is crossing a bridge, he runs into Gilbert. Powered up by cheats, Gilbert 
 
 ### She Can Make Babies
 
-When Troy gets to the Town, it looks completely different. Abed has married Hilda and rebuilt the entire town. Abed shows Troy his baby army in his baby caves, and a plan is hatched to attack Cornelius.
+When Troy gets to the Town, it looks completely different. Abed has married Hilda and rebuilt the entire town. The blacksmith shop is back open, and Troy can buy new weapons if he has the cash. Abed shows Troy his baby army in his baby caves, and a plan is hatched to attack Cornelius.
 
 ### Die Racism
 
-Gilbert, having reached the throne room, attempts to 
+Gilbert, having reached the throne room, attempts to take the throne. However, Cornelius makes him sign a document claiming that Gilbert isn't his son. Gilbert refuses, and Cornelius attacks. The Greendale seven arrive just in time to save Gilbert, but Cornelius transforms into huge robot. The seven attack the robot, eventually winning.
+
+Gilbert is given the throne, and fireworks and happiness are had by all.
+
+### That's My Boy
+
+Post credits, Pierce and his dad play catch together. After Pierce get's a certain number of points, he smiles
+
+**THE END**
 
 ### First Day of School
+
+Or is it? Now that Cornelius is defeated, the Greendale campus has been unlocked for exploration. 
 
 ## Cutscenes
 
