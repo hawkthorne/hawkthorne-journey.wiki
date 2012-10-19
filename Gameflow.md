@@ -15,14 +15,7 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Finish forest
 - Enter town
 - Talk to Hilda
-- Enter Blacksmith shop
-- Talk to Blacksmith
-- Get torch from Blacksmith
-- Enter House
-- Fix painting
-- Enter potion lab
-- Create fire potion
-- Enter blacksmith's shop
+- Fire Potion Quest
 - Burn down blacksmith's shop
 - Cutscene: Gilbert Attacks - Town
 - Gilbert Fight #2
@@ -37,15 +30,19 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Defeat Jive Turkey Boss
 - Get White Crystal
 - Enter Seabluff Bridge
+- Cutscene: Gilbert Attacks - Seabluff
 - Gilbert Attack #3
+- Cutscene: Gilbert Enters Castle
 - Warp into studyroom
 - Enter Hallway
 - Enter forest
 - Enter New Abedtown
-- Talk to Hilda
-- Talk to Abed
+- Cutscene: Welcome to Abedtown
 - Enter Abed's castle
 - Enter Abed's baby caves
+- Cutscene: Abed's Baby Cave
 - Enter Castle Hawkthorne
+- Cutscene: Gilbert Refuses To Sign
 - Boss Battle
-- 
+- Cutscene: Boss Explosion
+- Cutscene: Gilbert takes the Throne
