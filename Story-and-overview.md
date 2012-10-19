@@ -52,9 +52,11 @@ As he is crossing a bridge, he runs into Gilbert. Powered up by cheats, Gilbert 
 
 ### She Can Make Babies
 
-When Troy gets to the Town, it looks completely different. Abed has married Hilda and rebuilt the entire town. Abed shows Troy his 
+When Troy gets to the Town, it looks completely different. Abed has married Hilda and rebuilt the entire town. Abed shows Troy his baby army in his baby caves, and a plan is hatched to attack Cornelius.
 
 ### Die Racism
+
+Gilbert, having reached the throne room, attempts to 
 
 ### First Day of School
 
