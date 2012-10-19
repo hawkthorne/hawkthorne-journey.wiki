@@ -32,18 +32,9 @@ Troy runs through the forest, finding a note left by Gilbert. It's not a nice no
 
 ### A Girl Milking a Cow
 
-The player arrives in town and meets a milk maid named Hilda. Hilda has much information for the player, including the location of the white crystal. After the player talks to Hilda, they can explore the town. They'll need to talk to the blacksmith, who will give hints about torches and crooked paintings. If you have extra cash from playing poker, you can buy better weapons. 
+Troy arrives in town and meets a milk maid named Hilda. Hilda has much information for Troy, including the location of the white crystal. After Troy talks to Hilda, he explores the town. Troy ends up creating a fire potion that accidentally burns down the blacksmith's house.
 
-The player can't leave town because the blacksmith's fence is blocking the path. To get pass the fence, the following events occur.
-
-- get a torch from the blacksmith
-- find potion room
-- make a fire potion with the torch
-- go back to blacksmith, accidentally burn down the blacksmith with half of potion
-
-### Gilbert Strikes Back
-
-When you come out, Gilbert is waiting. You get attacked again, but this time, as you're about to die, the fire potion falls out of your inventory. Gilbert, thinking it's a super strength potion, drinking it and melts.
+After Troy esGilbert is waiting. You get attacked again, but this time, as you're about to die, the fire potion falls out of your inventory. Gilbert, thinking it's a super strength potion, drinking it and melts.
 
 You pick up a weapon from the remains of the town and move on.
 
