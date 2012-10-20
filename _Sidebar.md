@@ -2,7 +2,7 @@
 
 - [[Story and Overview]]
 - [[Gameflow]]
-- [[Characters]]
+- [[Characters and Enemies]]
 - [[Areas]]
 - [[Cutscenes]]
 - [[Inventory and Items]]
