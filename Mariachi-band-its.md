@@ -1,3 +1,5 @@
+These sprites were created by Ohsin. [Original Submission](http://www.reddit.com/r/hawkthorne/comments/11kf0d/submission_mariachi_bandits/)
+
 ### Lucky Day
 
 ![](http://i.imgur.com/3RyfX.gif)
