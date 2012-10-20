@@ -30,4 +30,4 @@
 - [[Manhorn]]
 - [[Mannequin]]
 - [[Senor Frog]]
-- [[Mariachi Band-its]]
+- [[Mariachi Bandits]]
