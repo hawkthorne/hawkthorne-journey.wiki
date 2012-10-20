@@ -23,3 +23,10 @@
 - Blacksmith
 - Poker Dealer
 - Human Being
+
+## Enemies
+
+- [[Hippie]]
+- [[Manhorn]]
+- [[Mannequin]]
+- [[Senor Frog]]
