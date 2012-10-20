@@ -8,13 +8,13 @@ Go ahead and pick your favorite costume from the Community series. Then take a l
 
 First, you'll need to get the base sprite sheet for your character. Choose your character from the following list.
 
-- [Abed](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/images/abed.png)
-- [Annie](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/images/annie.png)
-- [Britta](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/images/britta.png)
-- [Jeff](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/images/jeff.png)
-- [Pierce](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/images/pierce.png)
-- [Shirley](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/images/shirley.png)
-- [Troy](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/images/troy.png)
+- [Abed](https://raw.github.com/kyleconroy/hawkthorne-journey/master/src/images/characters/abed/base.png)
+- [Annie](https://raw.github.com/kyleconroy/hawkthorne-journey/master/src/images/characters/annie/base.png)
+- [Britta](https://raw.github.com/kyleconroy/hawkthorne-journey/master/src/images/characters/britta/base.png)
+- [Jeff](https://raw.github.com/kyleconroy/hawkthorne-journey/master/src/images/characters/jeff/base.png)
+- [Pierce](https://raw.github.com/kyleconroy/hawkthorne-journey/master/src/images/characters/pierce/base.png)
+- [Shirley](https://raw.github.com/kyleconroy/hawkthorne-journey/master/src/images/characters/shirley/base.png)
+- [Troy](https://raw.github.com/kyleconroy/hawkthorne-journey/master/src/images/characters/troy/base.png)
 
 ## Design
 
@@ -34,6 +34,6 @@ You can submit your costume by posting a costume-tester link on [/r/hawkthorne](
 
 Here is a one of the many costumes we have in-game. Say hello to Evil Abed. The artist stayed within the 48x48 boundary, and added creative pieces such as the goatee and cigarette that made it more like the character. Make your costumes unique! Changing the color of a shirt isn't enough.
 
-![Evil Abed](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/images/abed_evil.png)
+![Evil Abed](https://raw.github.com/kyleconroy/hawkthorne-journey/master/src/images/characters/abed/evil.png)
 
 Happy costuming!
