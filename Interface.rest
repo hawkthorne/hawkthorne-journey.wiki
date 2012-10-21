@@ -1,8 +1,8 @@
-Controls
---------
+Controller
+----------
 
-======== ===========
-Button   Key
+Journey to the Center of Hawkthorne is played using an NES-style controller. This controller has a D-pad and four buttons (A, B, START, SELECT).
+
 ======== ===========
 UP       W / Up arrow
 DOWN     S / Down arrow
@@ -13,3 +13,18 @@ B BUTTON K / X / Spacebar
 START    Esc
 SELECT   Return /  Enter
 ======== ===========
+
+Actions
+-------
+
+============== ===========
+Move           UP / DOWN / LEFT / RIGHT
+Jump           B
+Pick up item   UP
+Open inventory SELECT
+Attack         A
+Pause          START
+Duck           DOWN
+============== ===========
+
+
