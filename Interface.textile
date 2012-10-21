@@ -1,11 +1,7 @@
 ## Controls
 
-- **UP**
-  - W
-  - Up arrow
-- **DOWN**
-  - S
-  - Down arrow
+|UP|W / Up arrow|
+|DOWN|S / Down arrow|
 - **LEFT**
   - A
   - Left arrow
