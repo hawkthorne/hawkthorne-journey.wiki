@@ -27,7 +27,7 @@
 ## Enemies
 
 - [[Hippie]]
-- [[Manhorn]]
+- [[Manicorn]]
 - [[Mannequin]]
 - [[Senor Frog]]
 - [[Mariachi Bandits]]
