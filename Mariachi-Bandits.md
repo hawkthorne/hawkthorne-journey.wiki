@@ -1,8 +1,4 @@
-
-
-### Origin
-
-These sprites were created by Ohsin. [Original Submission](http://www.reddit.com/r/hawkthorne/comments/11kf0d/submission_mariachi_bandits/)
+[Original Submission](http://www.reddit.com/r/hawkthorne/comments/11kf0d/submission_mariachi_bandits/)
 
 ### Location
 
