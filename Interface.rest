@@ -1,0 +1,15 @@
+Controls
+--------
+
+======== ===========
+Button   Key
+======== ===========
+UP       W / Up arrow
+DOWN     S / Down arrow
+LEFT     A / Left arrow
+RIGHT    D / Right arrow
+A BUTTON L / Z / Shift
+B BUTTON K / X / Spacebar
+START    Esc
+SELECT   Return /  Enter
+======== ===========
