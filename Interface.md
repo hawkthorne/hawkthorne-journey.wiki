@@ -1,5 +1,27 @@
 ## Controls
 
-- UP
+- **UP**
   - W
   - Up arrow
+- **DOWN**
+  - S
+  - Down arrow
+- **LEFT**
+  - A
+  - Left arrow
+- **RIGHT**
+  - B
+  - Right arrow
+- **Attack (A)**
+  - L
+  - Z
+  - Shift
+- **Jump (B)**
+  - K
+  - X
+  - Spacebar
+- **START**
+  - Esc
+- **SELECT**
+  - Return
+  - Enter
