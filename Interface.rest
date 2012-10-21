@@ -19,12 +19,12 @@ Actions
 
 ============== ===========
 Move           UP / DOWN / LEFT / RIGHT
+Attack         A
 Jump           B
 Pick up item   UP
-Open inventory SELECT
-Attack         A
-Pause          START
 Duck           DOWN
+Open inventory SELECT
+Pause          START
 ============== ===========
 
 
