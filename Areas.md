@@ -12,7 +12,7 @@ Before he can leave the room, he needs to learn the basic controls. These involv
 
 ### Town
 
-The player can't leave town because the blacksmith's fence is blocking the path. To get pass the fence, the following events occur.
+The player can't leave the town because the blacksmith's fence is blocking the path. To get past the fence, the following events must occur.
 
 - get a torch from the blacksmith
 - find potion room
@@ -26,3 +26,5 @@ The player can't leave town because the blacksmith's fence is blocking the path.
 ### Black Caves
 
 ### Castle Hawkthorne
+
+-player must obtain the white crystal first to enter level
