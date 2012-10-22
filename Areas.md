@@ -21,12 +21,12 @@ Idea 1
 - go back to blacksmith, accidentally burn down the blacksmith with half of potion
 
 Idea 2
--the player must explore every building in town first in order, as seen in the episode: tavern, house with secret potion room, then finally blacksmith
--the player wins the key to the potion room by playing blackjack in tavern, or buying it off the bartender who has found it on the ground
--in the potion room, the recipe for the gilbert potion is lying on the floor. The player makes the potion using the recipe
--the blacksmith is only accessible when the potion is present in inventory
--the player kills the blacksmith by throwing the torch, and then subsequently the house and the fence
--when the player exits out, fight with gilbert happens
+- the player must explore every building in town first in order, as seen in the episode: tavern, house with secret potion room, then finally blacksmith
+- the player wins the key to the potion room by playing blackjack in tavern, or buying it off the bartender who has found it on the ground
+- in the potion room, the recipe for the gilbert potion is lying on the floor. The player makes the potion using the recipe
+- the blacksmith is only accessible when the potion is present in inventory
+- the player kills the blacksmith by throwing the torch, and then subsequently the house and the fence
+- when the player exits out, fight with gilbert happens
 
 ### Valley of Laziness
 
