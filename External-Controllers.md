@@ -1,0 +1,33 @@
+This page is for accumulating instructions on how to set up different external controllers to work with Hawkthorne (and your computer in general). It will spend most of, if not all of its life, full of holes that only experience can fill in, so try to make those holes obvious, and hopefully that will encourage people to fill in the blanks.
+
+## [USB NES Controller](http://www.thinkgeek.com/product/ba5a/?srp=3)
+
+Available via ThinkGeek and elsewhere, this handy USB device looks and feels like a traditional NES controller, but works with modern systems and games. Theoretically, it should just act like a USB keyboard from your system's point of view, and work immediately without having to install any drivers, but this should probably be confirmed by somebody on this wiki.
+
+### Windows Instructions
+
+TODO: Fill me in
+
+### OS X Instructions
+
+TODO: Fill me in
+
+### Linux Instructions
+
+TODO: Fill me in
+
+## Wiimote
+
+The controller for the Wii (original, not Wii-U). These communicate via bluetooth and their control scheme is mostly NES plus a few buttons, though you have to hold it sideways. Should work with any machine that supports bluetooth, though it may take some fiddling and additional software, and a [bluetooth adapter](http://www.amazon.com/gp/product/B000YPGF5A?ie=UTF8&tag=enslavement-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=B000YPGF5A) for computers that don't come with a built-in chip for that.
+
+### Windows Instructions
+
+Use [BlueSoleil](http://www.instructables.com/id/How-To-Connect-your-Wiimote-to-your-PC-via-Blueto/).
+
+### OS X Instructions
+
+Use [DarwiinRemote](http://sourceforge.net/projects/darwiin-remote/).
+
+### Linux Instructions
+
+[Follow these instructions.](http://myhowtosandprojects.blogspot.com/2008/08/wiimote-on-linux-install-and-config.html)
