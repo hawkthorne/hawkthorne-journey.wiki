@@ -1,7 +1,7 @@
 Controller
 ----------
 
-Journey to the Center of Hawkthorne is played using an NES-style controller. This controller has a D-pad and four buttons (A, B, START, SELECT).
+Journey to the Center of Hawkthorne is played using an NES-style controller. This controller has a D-pad and four buttons (A, B, START, SELECT). Because this is such a basic set of requirements, Hawkthorne is compatible with a wide array of [[external controllers]].
 
 ======== ===========
 UP       W / Up arrow
