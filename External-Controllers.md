@@ -28,6 +28,10 @@ Follow [these instructions](https://docs.google.com/document/d/1l2lw3UImVRCgy7FP
 
 Use [DarwiinRemote](http://sourceforge.net/projects/darwiin-remote/).
 
+NOTE: OSX Mountain Lion users - DarwiinRemote is currently broken for Mountain Lion, and the maintainer doesn't seem to be actively maintaining the project. [The problem has been fixed though in this alternate build](http://www.hakubi.us/foundation/2012/08/fixed-darwiin-remote-on-mountain-lion/)
+
+[Here is a screenshot of a working DarwiinRemote configuration for Hawkthorne](http://i.imgur.com/EzKYR.png)
+
 ### Linux Instructions
 
 [Follow these instructions.](http://myhowtosandprojects.blogspot.com/2008/08/wiimote-on-linux-install-and-config.html)
