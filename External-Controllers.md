@@ -22,7 +22,7 @@ The controller for the Wii (original, not Wii-U). These communicate via bluetoot
 
 ### Windows Instructions
 
-Follow [these instructions](https://docs.google.com/document/d/1l2lw3UImVRCgy7FP4_9z3hmJ85G6wXRHtr1ktKDNyOw/edit) and you can play either upright or sideways. Guide to customising the code is also included.
+Follow [these instructions](https://docs.google.com/document/d/1l2lw3UImVRCgy7FP4_9z3hmJ85G6wXRHtr1ktKDNyOw/edit) and you can play with the wiimote either upright (one handed)or sideways (two handed). Guide to customising the code is also included.
 
 ### OS X Instructions
 
