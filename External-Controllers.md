@@ -16,15 +16,15 @@ TODO: Fill me in
 
 TODO: Fill me in
 
-## Wiimote
+## <a id="wiimote"></a>Wiimote
 
 The controller for the Wii (original, not Wii-U). These communicate via bluetooth and their control scheme is mostly NES plus a few buttons, though you have to hold it sideways. Should work with any machine that supports bluetooth, though it may take some fiddling and additional software, and a [bluetooth adapter](http://www.amazon.com/gp/product/B000YPGF5A?ie=UTF8&tag=enslavement-20&linkCode=as2&camp=1789&creative=9325&creativeASIN=B000YPGF5A) for computers that don't come with a built-in chip for that.
 
-### Windows Instructions
+### <a id="win"></a>Windows Instructions
 
 Follow [these instructions](https://docs.google.com/document/d/1l2lw3UImVRCgy7FP4_9z3hmJ85G6wXRHtr1ktKDNyOw/edit) and you can play with the wiimote either upright (one handed)or sideways (two handed). Guide to customising the code is also included.
 
-### OS X Instructions
+### <a id="osx"></a>OS X Instructions
 
 Use [DarwiinRemote](http://sourceforge.net/projects/darwiin-remote/).
 
@@ -32,6 +32,6 @@ NOTE: OSX Mountain Lion users - DarwiinRemote is currently broken for Mountain L
 
 [Here is a screenshot of a working DarwiinRemote configuration for Hawkthorne](http://i.imgur.com/EzKYR.png)
 
-### Linux Instructions
+### <a id="linux"></a>Linux Instructions
 
 [Follow these instructions.](http://myhowtosandprojects.blogspot.com/2008/08/wiimote-on-linux-install-and-config.html)
