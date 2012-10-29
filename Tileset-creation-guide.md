@@ -8,7 +8,7 @@ Individual tiles are 24 x 24 pixels. They can overlap each other; however, they 
 
 The above image is not a tileset. A tileset consists of the unique tiles required to make a level. The Town tileset looks like this:
 
-![Town Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/town.png)
+![Town Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/images/tilesets/town.png)
 
 Note how few tiles actually are used. By rotating and flipping tiles, we can create a large number of different looking levels from a small set of tiles.
 
