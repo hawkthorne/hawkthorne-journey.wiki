@@ -7,46 +7,45 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Enter hallway
 - Defeat hippies
 - Enter forest
-- Cutscene: Cornelius' Message
-- Cutscene: Gilbert Attacks - Forest
+- **Cutscene**: Cornelius' Message
+- **Cutscene**: Gilbert Attacks - Forest
 - Gilbert Fight #1
 - Warp into Forest
 - Find Gilbert's note
 - Finish forest
 - Enter town
 - Talk to Hilda
-- Fire Potion Quest
 - Burn down blacksmith's shop
-- Cutscene: Gilbert Attacks - Town
+- **Cutscene**: Gilbert Attacks - Town
 - Gilbert Fight #2
-- Pick up Sword
-- Cutscene: Bidding Abed Farewell
+- Remove block in Village Forest
+- **Cutscene**: Bidding Abed Farewell
 - Enter Valley of Laziness
 - ????
 - Enter Gay Island
 - ????
 - Enter Black Caverns
-- Cutscene: Boss Jive Turkey Birth
+- **Cutscene**: Boss Jive Turkey Birth
 - Defeat Jive Turkey Boss
 - Get White Crystal
 - Enter Seabluff Bridge
-- Cutscene: Gilbert Attacks - Seabluff
+- **Cutscene**: Gilbert Attacks - Seabluff
 - Gilbert Attack #3
-- Cutscene: Gilbert Enters Castle
+- **Cutscene**: Gilbert Enters Castle
 - Warp into studyroom
 - Enter Hallway
 - Enter forest
 - Enter New Abedtown
-- Cutscene: Welcome to Abedtown
+- **Cutscene**: Welcome to Abedtown
 - Enter Abed's castle
 - Enter Abed's baby caves
-- Cutscene: Abed's Baby Cave
+- **Cutscene**: Abed's Baby Cave
 - Enter Castle Hawkthorne
-- Cutscene: Gilbert Refuses To Sign
+- **Cutscene**: Gilbert Refuses To Sign
 - Boss Battle
-- Cutscene: Boss Explosion
-- Cutscene: Gilbert takes the Throne
+- **Cutscene**: Boss Explosion
+- **Cutscene**: Gilbert takes the Throne
 - Credits
 - Play Catch with Cornelius
 - Warp into Greendale
-- Cutscene: Welcome to Greendale
+- **Cutscene**: Welcome to Greendale
