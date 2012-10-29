@@ -15,7 +15,7 @@ Journey to the Center of Hawkthorne runs on:
 
 ## Basic Plot
 
-The following plot descriptions use Troy as the main character. This choice is up to the player, and we just use Troy as an example.
+_The following plot descriptions use Troy as the main character. This choice is up to the player, and we just use Troy as an example._
 
 ### Press Orange to Jump
 
@@ -33,9 +33,9 @@ Troy runs through the forest, finding a note left by Gilbert. It's not a nice no
 
 ### A Girl Milking a Cow
 
-Troy arrives in town and meets a milk maid named Hilda. Hilda has much information for Troy, including the location of the white crystal. After Troy talks to Hilda, he explores the town. Troy ends up creating a fire potion that accidentally burns down the blacksmith's house.
+Troy arrives in town. He wanders around, playing blackjack in the tavern, talking to the local blacksmith, and exploring the creepy abandoned house with the beautifully drawn painting. A local villagewoman named Hilda gives him information about getting to the Castle of Hawkthorne. He notices that the Village Forest beside the town is blocked by a cluster of woods, making it impossible to pass through. It would require an axe or another sort of equipment to remove them.
 
-After Troy escapes the fire, Gilbert is waiting. As Troy is about to die, the fire potion falls out of his inventory. Gilbert, thinking it's a super strength potion, drinking it and melts. In the rubble of the blacksmith's house, Troy finds a sword. Before leaving, Troy says goodbye to Abed, who stays behind to help Hilda rebuild her life.
+After Troy makes the "strength potion" poison in the hidden room, a torch appears in the blacksmith's shop. He uses it to kill the blacksmith and his family, steal all his equipment, and burn down his house. When he exits the shop, however, he finds Gilbert waiting for him, and they battle. Gilbert goes down after drinking the poison, and Troy is now able to leave the Village area into the next area after he cuts down the trees that are blocking the exit. Abed, who had been traveling with Troy the entire time, decides to stay with Hilda. Troy moves on to the next stage.
 
 ### Ring My Taco Bell
 
