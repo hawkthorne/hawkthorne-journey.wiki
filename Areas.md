@@ -6,7 +6,7 @@ Journey to the Center of Hawkthorne is similar to Zelda in that it doesn't have 
 
 #### Studyroom 
 
-Before he can leave the room, he needs to learn the basic controls. These involve ducking, jumping, picking up and item, and pressing the action key. These instructions will be in the form of speech bubbles coming from the PA system. Once the player does all these tasks, the door will unlock.
+Before he can leave the room, he needs to learn the basic controls. These involve ducking, jumping, picking up and item, and pressing the action key. These instructions will be in the form of speech bubbles coming from the PA system. Once the player does all these tasks, the door will unlock
 
 ### Forest
 
@@ -36,4 +36,4 @@ Idea 2
 
 ### Castle Hawkthorne
 
--player must obtain the white crystal first to enter level
+- player must obtain the white crystal first to enter level
