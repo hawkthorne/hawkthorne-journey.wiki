@@ -14,6 +14,7 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Warp into Forest
 - Find Gilbert's note
 - Finish forest
+
 **_Town_**
 - Enter town
 - Talk to Hilda
@@ -22,12 +23,15 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Gilbert Fight #2
 - Remove block in Village Forest
 - **Cutscene**: Bidding Abed Farewell
+
 **_Valley of Laziness_**
 - Enter Valley of Laziness
 - ????
+
 **_Gay Island_**
 - Enter Gay Island
 - ????
+
 **_Black Caverns_**
 - Enter Black Caverns
 - **Cutscene**: Boss Jive Turkey Birth
@@ -37,6 +41,7 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - **Cutscene**: Gilbert Attacks - Seabluff
 - Gilbert Attack #3
 - **Cutscene**: Gilbert Enters Castle
+
 **_New Abedtown_**
 - Warp into studyroom
 - Enter Hallway
@@ -46,6 +51,7 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Enter Abed's castle
 - Enter Abed's baby caves
 - **Cutscene**: Abed's Baby Cave
+
 **_Castle Hawkthorne_**
 - Enter Castle Hawkthorne
 - **Cutscene**: Gilbert Refuses To Sign
@@ -54,6 +60,7 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - **Cutscene**: Gilbert takes the Throne
 - Credits
 **_Post-Hawkthorne_**
+
 - Play Catch with Cornelius
 - Warp into Greendale
 - **Cutscene**: Welcome to Greendale
