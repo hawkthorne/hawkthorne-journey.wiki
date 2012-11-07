@@ -59,8 +59,8 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - **Cutscene**: Boss Explosion
 - **Cutscene**: Gilbert takes the Throne
 - Credits
-**_Post-Hawkthorne_**
 
+**_Post-Hawkthorne_**
 - Play Catch with Cornelius
 - Warp into Greendale
 - **Cutscene**: Welcome to Greendale
