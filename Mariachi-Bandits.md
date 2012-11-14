@@ -18,7 +18,7 @@ Their names are taken from the classic comedy [Three Amigos](http://www.imdb.com
 
 ![](http://i.imgur.com/4mDmq.gif)
 
-![](http://i.imgur.com/SbqD7.png)
+![](http://i.imgur.com/p7x3x.png)
 
 #### Ned Nederlander
 
