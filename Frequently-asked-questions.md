@@ -1,3 +1,14 @@
+### If you go just below the dealer's table and walk into the wall you jump straight in.
+This is a known issue that we haven't fully addressed yet. It will require a reworking of how we handle floorspaces.
+
+### Also when a new release comes out do you need to re-download it?
+You have to download each version as they are updated in its entirety not just the updated parts unless you download the code and manually update it
+
+### Why don't we add ______ as a character?
+First check for the character on the [Sprite Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AmWu3Lwx1gaMdHZieml1OFBwalFwLU5tc2xZb0Njc2c#gid=0). If you haven't found the character, then it may be an entirely knew idea, so post it on /r/hawkthorne.
+
+If the character is on the spreadsheet and isn't in the game it is probably because not all of their frames have been completed. Submit the new necessary frames and submit your progress to /r/hawkthorne for feedback
+
 ### I can’t go through Doors in the village. But I can enter the Tavern.
 The rest of the town isn’t programmed in yet. Chill.
 
