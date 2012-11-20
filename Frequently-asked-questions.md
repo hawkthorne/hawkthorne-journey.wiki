@@ -1,7 +1,7 @@
 ### If you go just below the dealer's table and walk into the wall you jump straight in.
 This is a known issue that we haven't fully addressed yet. It will require a reworking of how we handle floorspaces.
 
-### Also when a new release comes out do you need to re-download it?
+### When a new release comes out do you need to re-download it?
 You have to download each version as they are updated in its entirety not just the updated parts unless you download the code and manually update it
 
 ### Why don't we add ______ as a character?
