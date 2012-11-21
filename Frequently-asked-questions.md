@@ -1,3 +1,6 @@
+### How do you drop items from your inventory?
+Currently we don't support dropping items, but hopefully we will soon.
+
 ### If you go just below the dealer's table and walk into the wall you jump straight in.
 This is a known issue that we haven't fully addressed yet. It will require a reworking of how we handle floorspaces.
 
