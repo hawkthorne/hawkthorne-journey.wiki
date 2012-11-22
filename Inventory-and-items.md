@@ -7,19 +7,19 @@ recipe: (unknown)
 recipe: (unknown)
 
 ### Mace
-recipe: (unknown)
+recipe: rock + rock
 
 ### Mallet
-recipe: (unknown)
+recipe: rock + feather
 
 ### Swords
-recipe: (unknown)
+recipe: stick + stick
 
 ### Throwing Knives
 recipe: rock + stick
 
 ### Torch
-recipe: (unknown)
+recipe: leaf + leaf
 
 A multifunctional weapon that can serve to both ward off enemies at close range or kill enemies at a distance by being thrown. In addition, to being able to burn some NPCs, it may also allow you to burn other objects in the environment.
 
