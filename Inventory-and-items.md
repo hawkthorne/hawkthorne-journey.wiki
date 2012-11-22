@@ -4,7 +4,7 @@
 recipe: rock + rock
 
 ### Mallet
-recipe: rock + feather
+recipe: rock + leaf
 
 ### Swords
 recipe: stick + stick
