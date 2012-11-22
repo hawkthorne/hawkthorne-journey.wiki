@@ -15,8 +15,6 @@ recipe: rock + stick
 ### Torch
 recipe: leaf + leaf
 
-A multifunctional weapon that can serve to both ward off enemies at close range or kill enemies at a distance by being thrown. In addition, to being able to burn some NPCs, it may also allow you to burn other objects in the environment.
-
 ## Materials
 
 ### Arm
