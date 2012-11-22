@@ -1,11 +1,5 @@
 ## Weapons
 
-### Arrows
-recipe: (unknown)
-
-### Lighting
-recipe: (unknown)
-
 ### Mace
 recipe: rock + rock
 
