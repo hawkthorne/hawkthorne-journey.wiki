@@ -14,7 +14,14 @@ TODO: Fill me in
 
 ### Linux Instructions
 
-TODO: Fill me in
+Still working out some issues, not least of all being a glitchy X axis, but so far I've made progress thanks to the following instructions. Those are not really up to date, though, so I'll copy out the parts that are still relevant. All testing is via Ubuntu.
+
+http://askubuntu.com/questions/32031/how-do-i-configure-a-joystick-or-gamepad
+
+1. ```sudo apt-get update && sudo apt-get install jstest jstest-gtk```
+2. Find out what your device path is with ```ls /dev/input/js*```. It will probably be /dev/input/js0, unless you have other joystick devices plugged in already.
+3. ```jstest-gtk /dev/input/js0```, substituting the correct device path if necessary. Calibrate your controller.
+4. That's as far as I've got so far, I need to do some looking around in the Hawkthorne codebase to see why the game is not responding to any joystick events.
 
 ## <a id="wiimote"></a>Wiimote
 
