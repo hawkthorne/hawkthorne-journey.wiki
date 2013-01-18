@@ -29,10 +29,15 @@ known recipes containing this item:
 ### Leaf
 known recipes containing this item:
 
+rock + leaf = mallet
+leaf + leaf = torch
+
 ### Rock
 known recipes containing this item:
 
 rock + stick = throwing knives
+rock + rock = mace
+rock + leaf = mallet
 
 ### Star
 known recipes containing this item:
@@ -41,10 +46,12 @@ known recipes containing this item:
 known recipes containing this item:
 
 rock + stick = throwing knives
+stick + stick = sword
 
 ## Potions
 
 ### Poison
+TODO: not yet implewmented
 recipe: 2 * eye + arm + 2 * frog + 4 * star
 
 Possibly one of many of a variety of poisons. 
