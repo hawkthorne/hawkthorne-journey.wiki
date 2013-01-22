@@ -41,3 +41,7 @@ In 2.5D levels like the tavern, doors are accessed by pressing `INTERACT`.
 * press right to navigate to the weapons page and verify that your new weapon is there
 * press `SELECT` to exit the inventory
 * press `ATTACK` to use the weapon
+
+##Dequipping a Weapon
+
+* hold `DOWN` and tap `INVENTORY`
