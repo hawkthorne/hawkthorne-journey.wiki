@@ -45,3 +45,15 @@ In 2.5D levels like the tavern, doors are accessed by pressing `INTERACT`.
 ##Dequipping a Weapon
 
 * hold `DOWN` and tap `INVENTORY`
+
+##Default Button Mapping
+
+    UP = 'up',
+    DOWN = 'down',
+    LEFT = 'left',
+    RIGHT = 'right',
+    SELECT = 'd',
+    START = 'escape',
+    JUMP = 'x',
+    ATTACK = 'c',
+    INTERACT = 'v',
