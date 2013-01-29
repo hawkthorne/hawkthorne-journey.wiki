@@ -33,7 +33,7 @@ In 2.5D levels like the tavern, doors are accessed by pressing `INTERACT`.
 ##Crafting Weapons
 
 * first pick up some items
-* open the inventory by pressing `INVENTORY`
+* open the inventory by pressing `SELECT`
 * press `RIGHT` until you reach the materials page
 * select the first item by pressing `ATTACK`, this should open up a crafting annex
 * select another item by moving to it and pressing `ATTACK`
@@ -44,7 +44,7 @@ In 2.5D levels like the tavern, doors are accessed by pressing `INTERACT`.
 
 ##Dequipping a Weapon
 
-* hold `DOWN` and tap `INVENTORY`
+* hold `DOWN` and tap `SELECT`
 
 ##Default Button Mapping
 
