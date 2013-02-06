@@ -46,6 +46,10 @@ In 2.5D levels like the tavern, doors are accessed by pressing `INTERACT`.
 
 * hold `DOWN` and tap `SELECT`
 
+##Changing a Weapon
+
+* hold `UP` and tap `SELECT`
+
 ##Default Button Mapping
 
     UP = 'up',
