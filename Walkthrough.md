@@ -61,3 +61,7 @@ In 2.5D levels like the tavern, doors are accessed by pressing `INTERACT`.
     JUMP = 'x',
     ATTACK = 'c',
     INTERACT = 'v',
+
+## Crafting Items
+
+Andrew Jewer posted a nice [video showing how to craft weapons](http://www.youtube.com/watch?v=OiEJg46WuYQ).
