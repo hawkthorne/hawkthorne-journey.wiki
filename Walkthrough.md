@@ -30,6 +30,9 @@ In 2D levels like the hallway all doors are accessible by pressing `INTERACT`
 
 In 2.5D levels like the tavern, doors are accessed by pressing `INTERACT`.
 
+**Note:** Doors that have a green arrow above it are accessible, such as ![this](http://i.imgur.com/Pa3Y7.png).
+Doors without an arrow above it are not accessible, such as ![this](http://i.imgur.com/CQwEmhG.png).
+
 ##Crafting Weapons
 
 * first pick up some items
