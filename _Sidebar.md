@@ -1,3 +1,7 @@
+### Walthrough
+
+- [[Walkthrough]]
+
 ### Game Design
 
 - [[Story and Overview]]
