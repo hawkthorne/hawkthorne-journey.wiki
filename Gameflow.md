@@ -9,43 +9,64 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Defeat hippies
 - Enter forest
 - **Cutscene**: Cornelius' Message
-- **Cutscene**: Gilbert Attacks - Forest
-- Gilbert Fight #1
-- Warp into Forest
-- Find Gilbert's note
+- **Cutscene**: Gilbert Attacks #1 ( He's a psychopath / everyone dies )
+- Respawn in Studyroom
+- Enter Forest
+- **Cutscene**: Find Gilbert's note / hug button
 - Finish forest
 
 **_Town_**
 - Enter town
-- Talk to Hilda
-- Burn down blacksmith's shop
-- **Cutscene**: Gilbert Attacks - Town
-- Gilbert Fight #2
-- Remove block in Village Forest
+- Tavern ( available at all times ( doesn't effect gameplay ) )
+- Talk to Hilda ( required to learn about white crystal )
+- Blacksmith - interact with anything triggers **Cutscene**: Burn down blacksmith's shop ( gain all weapons )
+- House/lab - find poison in lab ( required to trigger Gilbert )
+- **Cutscene**: Gilbert Attacks #2 ( Gilbert dies by poison )
+- Finish town
+
+Note: the node after the town is non existant at this point but will become New Abedtown in round 2
+
+**_TBD_** ( formerly valley forest - short tree level )
+- Enter TBD
 - **Cutscene**: Bidding Abed Farewell
+- Finish TBD
+
+**_Valley Forest_** ( formerly forest_3 )
+- Enter Valley Forest
+- Finish Valley Forest
 
 **_Valley of Laziness_**
 - Enter Valley of Laziness
-- ????
+- Finish Valley of Laziness
 
 **_Gay Island_**
 - Enter Gay Island
-- ????
+- Finish Gay Island
+- Enter Gay Island 2.1
+- Finish Gay Island 2.1
+- Enter Gay Island 2.2 ( tree )
+- Finish Gay Island 2.2
 
 **_Black Caverns_**
 - Enter Black Caverns
 - **Cutscene**: Boss Jive Turkey Birth
 - Defeat Jive Turkey Boss
 - Get White Crystal
+- Finish Black Caverns
+
+**_Sea Bluff_**
 - Enter Seabluff Bridge
-- **Cutscene**: Gilbert Attacks - Seabluff
-- Gilbert Attack #3
-- **Cutscene**: Gilbert Enters Castle
+- **Cutscene**: Gilbert Attacks #3 ( Bridge destroyed / everyone dies )
 
 **_New Abedtown_**
 - Warp into studyroom
+- **Cutscene**: Jeff's inspirational speech
 - Enter Hallway
-- Enter forest
+- **Cutscene**: Death by hippies ( everyone dies )
+- **Cutscene**: Gilbert Enters Castle
+- Warp into studyroom
+- Enter Hallway
+- Enter Forest 1/2 ( all cut down )
 - Enter New Abedtown
 - **Cutscene**: Welcome to Abedtown
 - Enter Abed's castle
@@ -62,5 +83,3 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 
 **_Post-Hawkthorne_**
 - Play Catch with Cornelius
-- Warp into Greendale
-- **Cutscene**: Welcome to Greendale
