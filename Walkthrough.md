@@ -26,9 +26,9 @@ Objects include the pots in the Tavern and the baseball
 Note: to do a double bounce, press `JUMP` right as you're about to hit the trampoline.
 
 ##Going through doors:
-In 2D levels like the hallway all doors are accessible by pressing `INTERACT`
+In 2D levels like the hallway all doors are accessible by pressing `UP`
 
-In 2.5D levels like the tavern, doors are accessed by pressing `INTERACT`.
+In 2.5D levels like the tavern, doors are accessed by pressing the appropriate directional key.
 
 **Note:** Doors that have a green arrow above it are accessible, such as ![this](http://i.imgur.com/Pa3Y7.png).
 Doors without an arrow above it are not accessible, such as ![this](http://i.imgur.com/CQwEmhG.png).
@@ -44,6 +44,8 @@ Doors without an arrow above it are not accessible, such as ![this](http://i.img
 * press right to navigate to the weapons page and verify that your new weapon is there
 * press `SELECT` to exit the inventory
 * press `ATTACK` to use the weapon
+
+Andrew Jewer posted a nice [video showing how to craft weapons](http://www.youtube.com/watch?v=OiEJg46WuYQ).
 
 ##Dequipping a Weapon
 
@@ -64,7 +66,3 @@ Doors without an arrow above it are not accessible, such as ![this](http://i.img
     JUMP = 'x',
     ATTACK = 'c',
     INTERACT = 'v',
-
-## Crafting Items
-
-Andrew Jewer posted a nice [video showing how to craft weapons](http://www.youtube.com/watch?v=OiEJg46WuYQ).
