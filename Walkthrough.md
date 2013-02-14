@@ -51,9 +51,34 @@ Andrew Jewer posted a nice [video showing how to craft weapons](http://www.youtu
 
 * hold `DOWN` and tap `SELECT`
 
+or
+
+* select an empty weapon slot in the inventory
+
 ##Changing a Weapon
 
 * hold `UP` and tap `SELECT`
+
+or 
+
+* select the desired weapon in the inventory
+
+##Cheats
+
+Press `START` to get to the pause screen then press
+
+`UP` ,`UP` ,`DOWN` ,`DOWN` ,`LEFT` ,`RIGHT` ,`LEFT` ,`RIGHT` ,`JUMP` ,`ATTACK` 
+
+If done correctly you'll hear a cool noise and get sent to a gamestate that has a keyboard.
+Navigate the keyboard to type in your desired cheat and select the enter button.
+
+### Curent Cheats
+
+* **spacetime**
+  enables God mode
+
+* **pop pop**
+  enables super jumping
 
 ##Default Button Mapping
 
