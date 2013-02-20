@@ -1,3 +1,5 @@
+## The Studyroom
+
 ## Cornelius' Message
 
 As soon as you reach the bridge, Cornelius' head appears and he tells you the true purpose of the game.
