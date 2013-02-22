@@ -3,19 +3,23 @@
 NOTES: 
 * All directions are from the viewer’s perspective. Hence, right = Video game character’s left.
 * Abbreviations used - 
-** Abed 	Ab
-** Troy 	T
-** Annie 	Ann
-** Shirley	S
-** Pierce	P
-** Britta	B
-** Jeff         J 
-** Gilbert	G
+ * Abed 	Ab
+ * Troy 	T
+ * Annie 	Ann
+ * Shirley	S
+ * Pierce	P
+ * Britta	B
+ * Jeff         J 
+ * Gilbert	G
 
 Study room, center view. ¾ of the table is visible on the left; the shuttered window past the door is entirely visible on the right. Several (5) chairs are visible against the back wall, to the right of a maroon, green, pink pinstriped couch. The study group spawns facing the screen, in the order – P, J, Ann (with arms outstretched), T, B, Ab and S. There is a door with a green upward arrow above it to the right of S.
+
 T: Nice!
- Ab looks right. J looks up, T turns right. Ab tilts head right/downward. P takes a step right.
+
+Ab looks right. J looks up, T turns right. Ab tilts head right/downward. P takes a step right.
+
 Ab: Cool.
+
 J steps left. Ann looks right and takes in her hands (from the outstretched position) and places them into each other in front of her body. S steps right. Ab steps right. T looks up. P steps left.
 T: Old-school!
 J walks away from screen, back facing us. S takes a couple steps right. T steps right.
