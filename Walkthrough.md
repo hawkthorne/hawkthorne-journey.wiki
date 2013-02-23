@@ -80,6 +80,9 @@ Navigate the keyboard to type in your desired cheat and select the enter button.
 * **pop pop**
   enables super jumping
 
+* **go abed go**
+  enables super speed
+
 ##Default Button Mapping
 
     UP = 'up',
