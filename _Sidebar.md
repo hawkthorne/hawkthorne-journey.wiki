@@ -6,6 +6,7 @@
 
 - [[Story Summary]]
 - [[Gameflow]]
+- [[Major Gameplay Events]]
 - [[Characters and Enemies]]
 - [[Areas]]
 - [[Inventory and Items]]
