@@ -134,8 +134,8 @@ weapons gathered from the rubble*
 > 
 > GILBERT: Hardly. While you were exploring the village, I gained enough levels to do this.
 
-Gilbert attacks the party again, this time with lightning. The player tried to
-fight back, but it's no use. The other greendale seven faint.
+Gilbert attacks the party again, this time with lightning. The player tries to
+fight back, but it's no use. The other six greendale seven faint, incapacitated by Gilbert.
 
 > JEFF: (on the ground) <Player>, drink that super strength potion you made.
 
