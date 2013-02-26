@@ -46,12 +46,6 @@ together for the first time. Pierce smiles for the first time
 Or is it? Now that Cornelius is defeated, the Greendale campus has been
 unlocked for exploration. 
 
-### Expanded Storyline
-
-The Valley of Laziness is terrorized by an angry deranged Spanish
-Teacher/Dictator named [Chang][5]. On Gay Island, the evil [Dean Sprek][6] of
-City College forces all inhabitants to be hateful and intolerant of outsiders.
-
 [1]: http://community-sitcom.wikia.com/wiki/Pierce_Hawthorne
 [2]: http://community-sitcom.wikia.com/wiki/Greendale_Community_College
 [3]: http://community-sitcom.wikia.com/wiki/Gilbert_Lawson
