@@ -1,6 +1,6 @@
 ![LOGO](http://i.imgur.com/NR9tw.png)
 
-Journey to the Center of Hawkthorne is an RPG Platformer in the vein of Zelda 2.
+Journey to the Center of Hawkthorne is an RPG Platformer in the vein of Zelda 2 based on [Digital Estate Planning](http://en.wikipedia.org/wiki/Digital_Estate_Planning), an episode from NBC's Community.
 
 In the episode, JTTCOH was co-opperative and contained massive amounts of details (crafting, potions, weapons/armour, relationships with NPCs, destroyable buildings, strip poker, etc). When a character died, they lost all possessions and returned to the first location, the Study Room, without restarting the clock or undoing any previous actions (ex: if someone dug a hole, then died, the hole would still be there).
 
