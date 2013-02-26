@@ -149,3 +149,18 @@ attacks them and gets the potion; Gilbert takes Potion
 > GILBERT: (groans, dies)
 
 Fade to black, scene ends
+
+## Abed's Farewell
+
+> TROY: We were headed for the black caves to find the white crystal. We were just saying goodbye to
+Abed.
+> 
+> ABED: I'm gonna stay here in the village with Hilda and help her rebuild her life.
+> 
+> BRITTA: Abed, she's a robot.
+> 
+> ABED: People have said similar things about me.
+> 
+> PIERCE: Uh-oh. He's playing the rain man card. Let's bounce. I've got an inheritance to win.
+
+Scene ends
