@@ -1,5 +1,3 @@
-## Story Summary
-
 One day [Pierce Hawthorne][1], a student at [Greendale Community College][2]
 receives a letter from [Gilbert Lawson][3], executor of his father's estate.
 Gilbert informs Pierce that his father, [Cornelius Hawthorne][4], has passed
