@@ -11,5 +11,3 @@ of your closest friends would play it.
 > Sincerely, Gilbert Lawson
 
 Fade to black
-
-Next: [[Title Sequence]]
