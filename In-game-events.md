@@ -146,6 +146,6 @@ attacks them and gets the potion; Gilbert takes Potion
 
 > JEFF: Here's hoping we can count on <Player> to screw up making potions.
 
-GILBERT: [groans, dies]
+> GILBERT: (groans, dies)
 
 Fade to black, scene ends
