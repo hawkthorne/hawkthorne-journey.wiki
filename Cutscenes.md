@@ -100,7 +100,7 @@ that, I was just the teenager who read the Bible to him in the bath.
 
 > GILBERT: I suppose we can.
 
-> PIERCE: Is he being ominious 
+> PIERCE: Is he being ominous?
 
 Gilbert begins crafting throwing knives, crafting menu screen becomes temporarily visible over Gilbert's
 sprite, flickers through different options
