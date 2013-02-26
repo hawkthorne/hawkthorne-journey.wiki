@@ -7,6 +7,9 @@
 - **[[Pierce]]**
 - **[[Shirley]]**
 - **[[Troy]]**
+
+### Additional Characters
+
 - [[Vice Dean Laybourne]]
 - [[Dean Pelton]]
 - [[Fat Neil]]
