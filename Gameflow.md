@@ -1,8 +1,8 @@
 Here is the complete flow of Journey to Center of Hawkthorne game, from the minute a player enters the first level to the last boss battle, in chronological order.
 
 ## Opening
-- Gilbert's Invitation
-- Title Sequence
+- [[Gilbert's Invitation]]
+- [[Title Sequence]]
 
 ## Studyroom and Hallway
 - Warp into the studyroom
