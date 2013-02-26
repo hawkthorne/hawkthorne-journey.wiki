@@ -51,13 +51,13 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 ## Sea Bluff
 - Enter Seabluff Bridge
 - Gilbert's Seabluff Attack
+- Gilbert Enters Castle
 
 ## Studyroom / Hallway
 - Warp to studyroom
 - Jeff's Inspirational Speech
 - Enter hallway
 - Leave hallway
-- Gilbert Enters Castle
 
 ## Forest
 - Enter Harvested forest
