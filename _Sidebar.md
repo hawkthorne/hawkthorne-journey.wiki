@@ -12,6 +12,7 @@
 - [[Inventory and Items]]
 - [[Gameplay]]
 - [[Interface]]
+- [[Attacks and Damage]]
 - [[Frequently Asked Questions]]
 
 ### Development Guides
