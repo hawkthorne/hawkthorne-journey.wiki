@@ -157,7 +157,7 @@ Abed.
 > 
 > ABED: I'm gonna stay here in the village with Hilda and help her rebuild her life.
 > 
-> BRITTA: Abed, she's a robot.
+> BRITTA: Abed, she's a program.
 > 
 > ABED: People have said similar things about me.
 > 
@@ -243,3 +243,8 @@ much like real children on a playground.
 > ABED: On what you can imagine.
 
 *A large dinosaur enters the scene. Everyone hopes on board*
+
+## Battle with Cornelius
+*This scene is triggered after reaching the throne room of Castle Hawkthorne.*
+
+The player enters the throne, and the "camera" immediately pans right to show Gilbert walking up to the throne. We're just a few minutes too late.
