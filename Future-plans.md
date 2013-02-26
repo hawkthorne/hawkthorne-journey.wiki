@@ -1,4 +1,4 @@
-## Expanded Hawkthorne Storyline
+## Expanded "Journey to the Center of Hawkthorne" Storyline
 
 Instead of just being filled with enemies, the Valley of Laziness is terrorized by an angry deranged Spanish
 Teacher/Dictator named [Chang][5]. On Gay Island, the evil [Dean Sprek][6] of
