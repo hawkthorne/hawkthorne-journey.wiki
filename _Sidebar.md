@@ -23,5 +23,4 @@
 - [[Costume Creation | Costume Creation Guide]]
 
 ## Episode Resources
-
-- [[Digital Estate Planning Script | Full Script]]
+- [[Full Script | Digital Estate Planning Script]]
