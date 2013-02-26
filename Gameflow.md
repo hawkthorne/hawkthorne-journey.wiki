@@ -16,7 +16,7 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - [[Gilbert's Forest Attack]]
 - Respawn in Studyroom
 - Enter Forest
-- [[Gilbert's Forest Attack | Find Gilbert's note]]
+- [[Find Gilbert's note | Gilbert's Forest Attack]]
 - Finish forest
 
 ## Town
