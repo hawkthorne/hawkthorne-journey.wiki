@@ -2,10 +2,9 @@ One day [Pierce Hawthorne][1], a student at [Greendale Community College][2]
 receives a letter from [Gilbert Lawson][3], executor of his father's estate.
 Gilbert informs Pierce that his father, [Cornelius Hawthorne][4], has passed
 away, and that Pierce must go meet Gilbert along with Pierce's seven closest
-friends, other students at Greendale. Pierce et al meet Gilbert, and the entire
-group is met by Cornelius's floating head, which is a
-robotic head Cornelius programmed to carry out his will before he died.
+friends, other students at Greendale. Pierce et al meet Gilbert, and find out his dad has created a video game for him to play.
 
+After Pierce and his friends enter the game, the group is met by Cornelius's floating head. 
 Cornelius's head explains that whoever reaches his throne first wins Pierce's
 inheritance - Cornelius was angry with Pierce for turning his back on the
 Hawthorne moist towlette empire in order to attend Greendale years before; as
@@ -15,15 +14,13 @@ teach him a lesson.
 Cornelius's plan doesn't work, however. Pierce's friends aren't willing to
 compete with him and instead choose to work as a group, but unbeknownst to the
 group, Gilbert Lawson, who has a legitimate claim to the throne, is willing to
-compete with them. Moreover, Gilbert has known Cornelius's robot long enough,
-that he can hack the robot and grant him special powers that all but guarantee
+compete with them. Moreover, Gilbert has known about Cornelius's game long enough that he can hack the game and grant himself special powers that all but guarantee
 that he'll make it to the throne first.
 
-Along the way, the group encounters other victims of Cornelius's oppressive
-rule. Cornelius had used his power to turn diversity against itself, turning
+Along the way, the group encounters game characters crafted by Cornelius's warped mind. Cornelius has created levels that flip diversity against itself, turning
 Mexicans, homosexuals, and African Americans into bitter caricatures of
-themselves. As the player passes through different worlds, the curse is
-progressively lifted.
+themselves. As the player passes through different worlds, the world is
+progressively purged of Cornelius's terrible views.
 
 Gilbert shows up from time to time to engage the characters in battle (in some
 cases, the player must survive long enough in order to progress).
