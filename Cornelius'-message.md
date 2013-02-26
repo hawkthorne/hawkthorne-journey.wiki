@@ -1,5 +1,3 @@
-## Welcome to Hawkthorne 
-
 *This scene is triggered when the player reaches the bridge in the Forest. The
 rest of the Greendale Seven all enter the screen during this scene.*
 
