@@ -24,7 +24,7 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Play cards at the Tavern
 - Talk to Hilda
 - [[Visit the Blacksmith]]
-- [[Create poison lab]]
+- [[Create a potion in the lab]]
 - [[Gilbert's Town Attack]]
 - Finish town
 
