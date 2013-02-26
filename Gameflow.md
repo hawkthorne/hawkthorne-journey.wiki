@@ -75,5 +75,5 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Credits
 
 ## Post-Credits
-- [[Pierce Plays Catch with Cornelius]]
-- [[Welcome to Greendale]]
+- Pierce Plays Catch with Cornelius
+- Welcome to Greendale
