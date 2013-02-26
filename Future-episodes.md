@@ -1,3 +1,5 @@
+Similar to the [Half-life series](http://en.wikipedia.org/wiki/Half-Life_(series)), Journey to the Center of Hawkthorne may be only first episode in many. Here are some ideas for future episodes to play.
+
 ## Expanded "Journey to the Center of Hawkthorne" Storyline
 
 Instead of just being filled with enemies, the Valley of Laziness is terrorized by an angry deranged Spanish
