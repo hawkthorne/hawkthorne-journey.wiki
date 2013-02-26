@@ -39,3 +39,10 @@ to steal the White Crystal. However, when Gilbert reaches the throne, he
 realizes that accepting Cornelius's terms is too big a price to pay so he joins
 forces with the Greendale group in order to defeat Cornelius, who has now
 transformed into a huge robot.
+
+[1]: http://community-sitcom.wikia.com/wiki/Pierce_Hawthorne
+[2]: http://community-sitcom.wikia.com/wiki/Greendale_Community_College
+[3]: http://community-sitcom.wikia.com/wiki/Gilbert_Lawson
+[4]: http://community-sitcom.wikia.com/wiki/Cornelius_Hawthorne
+[5]: http://community-sitcom.wikia.com/wiki/Ben_Chang
+[6]: http://community-sitcom.wikia.com/wiki/Dean_Spreck 
