@@ -8,11 +8,11 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - Enter hallway
 - Defeat hippies
 - Enter forest
-- **Cutscene**: Cornelius' Message
-- **Cutscene**: Gilbert Attacks #1 ( He's a psychopath / everyone dies )
+- Cornelius' Message
+- Gilbert Attacks #1
 - Respawn in Studyroom
 - Enter Forest
-- **Cutscene**: Find Gilbert's note / hug button
+- Find Gilbert's note
 - Finish forest
 
 **_Town_**
