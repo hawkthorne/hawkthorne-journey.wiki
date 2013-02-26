@@ -12,4 +12,4 @@ of your closest friends would play it.
 
 Fade to black
 
-Next: [Title Sequence]
+Next: [[Title Sequence]]
