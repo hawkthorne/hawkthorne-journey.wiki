@@ -14,6 +14,7 @@
 - [[Interface]]
 - [[Attacks and Damage]]
 - [[Frequently Asked Questions]]
+- [[Future Plans]]
 
 ### Development Guides
 
