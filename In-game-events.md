@@ -39,6 +39,8 @@ A loud speaker comes to life above them
 
 > ABED: There's a door here
 
+*The player enters the door and defeats the hippies on by one on his way to the forest*
+
 ## Welcome to Hawkthorne 
 
 *This scene is triggered when the player reaches the bridge in the Forest. The
