@@ -29,6 +29,7 @@ logo flies on screen.
 The Greendale Seven warp into the study room. They shuffle around the study room.
 
 > ABED: Cool.
+>
 > JEFF: How does my hair look?
 
 A loud speaker comes to life above them
