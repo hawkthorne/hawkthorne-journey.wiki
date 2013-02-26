@@ -6,7 +6,6 @@ logo flies on screen.
 
 ![](http://i.imgur.com/z8NKT5H.png)
 ![](http://i.imgur.com/Pt6gdz6.png)
-![](http://i.imgur.com/Pt6gdz6.png)
 ![](http://i.imgur.com/LEXjRf3.png)
 ![](http://i.imgur.com/pbX9FVF.png)
 ![](http://i.imgur.com/oaJyLES.png)
