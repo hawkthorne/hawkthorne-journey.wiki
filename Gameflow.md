@@ -1,4 +1,4 @@
-Here is the complete flow of Journey to Center of Hawkthorne game, from the minute a player enters the first level to the last boss battle, in chronological order.
+Here is the complete flow of Journey to Center of Hawkthorne game, from the minute a player enters the first level to the last boss battle, in chronological order. All events are expanded in the [[Major Gameplay Events]] section.
 
 ## Opening
 - [[Gilbert's Invitation]]
