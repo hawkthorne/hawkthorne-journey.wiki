@@ -8,7 +8,7 @@
 - [[Gameflow]]
 - [[Characters and Enemies]]
 - [[Areas]]
-- [[Cutscenes]]
+- [[Major Gameplay Events]]
 - [[Inventory and Items]]
 - [[Gameplay]]
 - [[Interface]]
