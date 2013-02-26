@@ -1,4 +1,4 @@
-## Overview
+## Story Summary
 
 One day [Pierce Hawthorne][1], a student at [Greendale Community College][2]
 receives a letter from [Gilbert Lawson][3], executor of his father's estate.
@@ -24,11 +24,8 @@ that he'll make it to the throne first.
 Along the way, the group encounters other victims of Cornelius's oppressive
 rule. Cornelius had used his power to turn diversity against itself, turning
 Mexicans, homosexuals, and African Americans into bitter caricatures of
-themselves. The Valley of Laziness is terrorized by an angry deranged Spanish
-Teacher/Dictator named [Chang][5]. On Gay Island, the evil [Dean Sprek][6] of
-City College forces all inhabitants to be hateful and intolerant of outsiders.
-As the player passes through different worlds, the curse is progressively
-lifted.
+themselves. As the player passes through different worlds, the curse is
+progressively lifted.
 
 Gilbert shows up from time to time to engage the characters in battle (in some
 cases, the player must survive long enough in order to progress).
@@ -40,9 +37,25 @@ realizes that accepting Cornelius's terms is too big a price to pay so he joins
 forces with the Greendale group in order to defeat Cornelius, who has now
 transformed into a huge robot.
 
+After defeating the robot, Gilbert is given the throne. Fireworks and happiness
+are had by all. Pierce and his robot dad, reunited by [Abed][7], play catch
+together for the first time. Pierce smiles for the first time
+
+**THE END**
+
+Or is it? Now that Cornelius is defeated, the Greendale campus has been
+unlocked for exploration. 
+
+### Expanded Storyline
+
+The Valley of Laziness is terrorized by an angry deranged Spanish
+Teacher/Dictator named [Chang][5]. On Gay Island, the evil [Dean Sprek][6] of
+City College forces all inhabitants to be hateful and intolerant of outsiders.
+
 [1]: http://community-sitcom.wikia.com/wiki/Pierce_Hawthorne
 [2]: http://community-sitcom.wikia.com/wiki/Greendale_Community_College
 [3]: http://community-sitcom.wikia.com/wiki/Gilbert_Lawson
 [4]: http://community-sitcom.wikia.com/wiki/Cornelius_Hawthorne
 [5]: http://community-sitcom.wikia.com/wiki/Ben_Chang
 [6]: http://community-sitcom.wikia.com/wiki/Dean_Spreck 
+[7]: http://community-sitcom.wikia.com/wiki/Abed_Nadir
