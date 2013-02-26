@@ -5,33 +5,32 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - [[Title Sequence]]
 
 ## Studyroom and Hallway
-- Warp into the studyroom
-- Instruction Learning
+- [[Warp into the studyroom]]
 - Enter hallway
 - Defeat hippies
 - Finish hallway
 
 ## Forest
 - Enter forest
-- Cornelius' Message
-- Gilbert's Forest Attack
+- [[Cornelius' Message]]
+- [[Gilbert's Forest Attack]]
 - Respawn in Studyroom
 - Enter Forest
-- Find Gilbert's note
+- [[Find Gilbert's note]]
 - Finish forest
 
 ## Town
 - Enter town
-- Tavern
-- Talk to Hilda
-- Visit the Blacksmith
-- Create poison lab
-- Gilbert's Town Attack
+- [[Play cards at the Tavern]]
+- [[Talk to Hilda]]
+- [[Visit the Blacksmith]]
+- [[Create poison lab]]
+- [[Gilbert's Town Attack]]
 - Finish town
 
 ## Village Forest
 - Enter Village Forest
-- Bid Abed Farewell
+- [[Bid Abed Farewell]]
 - Finish Village Forest
 
 ## Valley of Laziness
@@ -44,38 +43,37 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 
 ## Black Caverns
 - Enter Black Caverns
-- Boss Jive Turkey Birth
+- [[Boss Jive Turkey Birth]]
 - Get White Crystal
 - Finish Black Caverns
 
 ## Sea Bluff
 - Enter Seabluff Bridge
-- Gilbert's Seabluff Attack
+- [[Gilbert's Seabluff Attack]]
 - Gilbert Enters Castle
 
 ## Studyroom / Hallway
 - Warp to studyroom
-- Jeff's Inspirational Speech
+- [[Jeff's Inspirational Speech]]
 - Enter hallway
 - Leave hallway
 
 ## Forest
 - Enter Harvested forest
 - Enter New Abedtown
-- Abed's Warm Welcome
+- [[Abed's Warm Welcome]]
 - Enter Abed's castle
 - Enter Abed's baby caves
-- Abed's Baby Cave
+- [[Abed's Warm Welcome | Abed's Baby Cave ]]
 
 ## Castle Hawkthorne
 - Warp to Castle Hawkthorne
 - Gilbert Refuses To Sign
-- Castle Hawkthorne Quest
-- Mega-Cornelius Boss Battle
+- [[Mega-Cornelius Boss Battle]]
 - Boss Explosion
 - Gilbert takes the Throne
 - Credits
 
 ## Post-Credits
-- Pierce Plays Catch with Cornelius
-- Welcome to Greendale
+- [[Pierce Plays Catch with Cornelius]]
+- [[Welcome to Greendale]]
