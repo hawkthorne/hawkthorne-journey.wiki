@@ -1,5 +1,5 @@
-*This battle can occurs right after the [[blacksmith's house has burned down]]. The
-player has already [[made the super-strength potion]] and now has significant
+*This battle can occurs right after the [[blacksmith's house has burned down | Visit the Blacksmith]]. The
+player has already [[made the super-strength potion | Create a potion in the lab]] and now has significant
 weapons gathered from the rubble*
 
 > TROY: Oh, crap! It's Gilbert.
