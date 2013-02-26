@@ -64,7 +64,7 @@ Here is the complete flow of Journey to Center of Hawkthorne game, from the minu
 - [[Abed's Warm Welcome]]
 - Enter Abed's castle
 - Enter Abed's baby caves
-- [[Abed's Warm Welcome | Abed's Baby Cave ]]
+- [[Abed's Baby Cave | Abed's Warm Welcome]]
 
 ## Castle Hawkthorne
 - Warp to Castle Hawkthorne
