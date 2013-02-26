@@ -4,11 +4,10 @@
 
 ### Game Design
 
-- [[Story and Overview]]
+- [[Story Summary]]
 - [[Gameflow]]
 - [[Characters and Enemies]]
 - [[Areas]]
-- [[Major Gameplay Events]]
 - [[Inventory and Items]]
 - [[Gameplay]]
 - [[Interface]]
