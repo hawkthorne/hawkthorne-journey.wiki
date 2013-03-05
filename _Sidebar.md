@@ -1,4 +1,4 @@
-### Walthrough
+### Play Testing
 
 - [[Walkthrough]]
 
