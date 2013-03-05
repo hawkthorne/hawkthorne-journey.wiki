@@ -1,3 +1,5 @@
+Thanks for taking the time to play Journey to the Center of Hawkthorne. If you encounter any bugs while playing the game, [please make sure to report them](https://github.com/kyleconroy/hawkthorne-journey/issues/new)
+
 ##Picking up Items:
 Press `UP` when you're touching an item to add it to your inventory.
 Items include rocks, sticks, and leaves
