@@ -12,7 +12,7 @@ A level can have any number of layers, but it must have one object layers named 
 
 ### Tilesets
 
-Tilesets are images that are a  collection of 24x24 images. These sets are how you design your levels. If the level you're working on doesn't have a tilset, you'll need to make one from sprites found on the [Sprite Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AhXdsqGjvkjPdE1aN1lrNTU3QW5Wb3Q4NFZhUF9ZV2c#gid=0).
+Tilesets are images that are a  collection of 24x24 images. These sets are how you design your levels. If the level you're working on doesn't have a tilset, you'll need to make one from [our game sprites](http://projecthawkthorne.com/sprites.html)
 
 See the [[Tileset Creation Guide]] to learn how to make these images.
 
@@ -34,13 +34,9 @@ A node is an object that will be placed in the level. It can interact with the p
 
 A node's type determines it's behavior. 
 
-### Wall Layer
+### Block Layer
 
-If your level has an object layer named **wall**, all objects in that layer, regardless of type, will be considered walls.
-
-### Floor Layer
-
-If your level has an object layer named **floor**, all objects in that layer, regardless of type, will be considered floors. Characters cannot jump or walk through floors.
+If your level has an object layer named **block**, all objects in that layer, regardless of type, will be considered blocks. Characters can walk on blocks, but cannot jump through them.
 
 ### Platform Layer
 
@@ -58,14 +54,6 @@ A sprite is an animated series of images. A sprite node needs the following obje
 - **width:** the width of individual sprites inside the full image
 - **height:** the height of individual sprites inside the full image
 - **animation:** x,y where x and y can be grid values. To five frame in a row, the value would be '1-3, 1'. This value means that the animation consists of grid (1,1), (1,2) and (1,3).
-
-### floor
-
-Players can jump through floors, but they cannot fall through them. Floor nodes have no properties
-
-### wall
-
-Players can't jump through walls. Wall nodes have no properties.
 
 ### door
 
@@ -94,25 +82,11 @@ If you'd like to work on a level, take a look in the [Level To Do Spreadsheet](h
 
 ## Testing Levels
 
-Make sure your level is being loaded in `src/main.lua`.
-
-```lua
-function love.load()
-    ...
-    Gamestate.load('studyroom', Level.new('mylevel.tmx'))
-    ...
-end
-```
-
-Make sure to load it as the studyroom. This is the first level in the game, so it will make testing easier.
-
 Run the game using the following command based on your OS
 
     $ love C:\games\hawkthorne/src                    # Windows
     $ love /home/path/to/hawkthorne/src               # Linux
     $ /Applications/love.app/Contents/MacOS/love src  # OS X
-
-Select a character and hit return. On the world map, select the studyroom. Your new level should now be loaded.
 
 To test a specific level, you can pass it as the second argument on the command line
 
