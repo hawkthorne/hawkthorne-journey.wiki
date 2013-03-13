@@ -35,6 +35,9 @@ In 2.5D levels like the tavern, doors are accessed by pressing the appropriate d
 **Note:** Doors that have a green arrow above it are accessible, such as ![this](http://i.imgur.com/Pa3Y7.png).
 Doors without an arrow above it are not accessible, such as ![this](http://i.imgur.com/CQwEmhG.png).
 
+##Dropping down a level:
+Tap `DOWN` twice to drop down one level. Holding `DOWN` will pan the camera, just as holding `UP` has your character look up.
+
 ##Crafting Weapons
 
 * first pick up some items
