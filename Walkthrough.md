@@ -1,17 +1,17 @@
 Thanks for taking the time to play Journey to the Center of Hawkthorne. If you encounter any bugs while playing the game, [please make sure to report them](https://github.com/kyleconroy/hawkthorne-journey/issues/new)
 
-##Picking up Items
+##Picking-Up Items
 Press `UP` when you're touching an item to add it to your inventory.
 Items include rocks, sticks, leaves, bones, ice crystals, and the Season One DVD of Lost (not craftable).
 
 Note: this key will probably become the `INTERACT` key in future releases
 
-##Picking up Objects
+##Picking-Up Objects
 Press the `ATTACK` key when touching the object to hold it.
 Press the `ATTACK` key again to throw the object.
 Objects include the pots in the Tavern and the baseball
 
-##Dropping down a Level
+##Dropping Down a Level
 Tap `DOWN` twice to drop down one level. Holding `DOWN` will pan the camera, just as holding `UP` has your character look up.
 
 ##Play Baseball with Cornelius
@@ -30,7 +30,7 @@ Tap `DOWN` twice to drop down one level. Holding `DOWN` will pan the camera, jus
 
 Note: to do a double bounce, press `JUMP` right as you're about to hit the trampoline.
 
-##Going through Doors
+##Going Through Doors
 In 2D levels like the hallway all doors are accessible by pressing `UP`
 
 In 2.5D levels like the tavern, doors are accessed by pressing the appropriate directional key.
