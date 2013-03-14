@@ -2,7 +2,7 @@ Thanks for taking the time to play Journey to the Center of Hawkthorne. If you e
 
 ##Picking up Items:
 Press `UP` when you're touching an item to add it to your inventory.
-Items include rocks, sticks, and leaves
+Items include rocks, sticks, leaves, bones, ice crystals, and the Season One DVD of Lost (not craftable).
 
 Note: this key will probably become the `INTERACT` key in future releases
 
