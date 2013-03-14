@@ -64,8 +64,9 @@ Andrew Jewer posted a nice [video showing how to craft weapons](http://www.youtu
 Season One DVD of Lost is useless.
 
 ##Keys
-Certain areas of the game are only accessible by finding keys in the same or other levels. Currently, you can only access Greendale by finding either the Greendale key in the second Forest level, or the Master Key in the Black Caverns level. The Master Key is hidden in the bushes to the right just before you enter the main castle door.
+Certain areas of the game are only accessible by finding keys in the same or other levels. Currently, you can only access Greendale by finding either the Greendale Key in the second Forest level, or the Master Key in the Black Caverns level. The Master Key is hidden in the bushes to the right just before you enter the main castle door.
 In Gay Island 2 a blue key will opens up a treasure chest in the same level with a torch inside, and another treasure chest in the Black Caverns that contains a stick. The Black Caverns also contains a White Crystal key which grants you access to the Castle level.
+To use a key, tap `UP` to pick it up, and then go to either the locked door or the treasure chest you want to open. Tap `UP` again to open the door or treasure chest. If you want to collect the item inside a treasure chest, tap `UP` again to pick it up.
 
 ##Dequipping a Weapon
 
