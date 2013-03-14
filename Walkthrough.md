@@ -52,6 +52,20 @@ Tap `DOWN` twice to drop down one level. Holding `DOWN` will pan the camera, jus
 
 Andrew Jewer posted a nice [video showing how to craft weapons](http://www.youtube.com/watch?v=OiEJg46WuYQ).
 
+##Weapons Formulae:
+
+* leaf + leaf = torch
+* rock + rock = mace
+* stick + stick = sword
+* leaf + rock = hammer
+* rock + stick = throwing knife
+* bone + ice crystal = throwing icicle
+Season One DVD of Lost is useless.
+
+##Keys:
+Certain areas of the game are only accessible by finding keys in the same or other levels. Currently, you can only access Greendale by finding either the Greendale key in the second Forest level, or the Master Key in the Black Caverns level. The Master Key is hidden in the bushes to the right just before you enter the main castle door.
+In Gay Island 2 a blue key will opens up a treasure chest in the same level with a torch inside, and another treasure chest in the Black Caverns that contains a stick. The Black Caverns also contains a White Crystal key which grants you access to the Castle level.
+
 ##Dequipping a Weapon
 
 * hold `DOWN` and tap `SELECT`
