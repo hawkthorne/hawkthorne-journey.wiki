@@ -1,8 +1,8 @@
-### Play Testing
+**Play Testing**
 
 - [[Walkthrough]]
 
-### Game Design
+**Game Design**
 
 - [[Story Summary]]
 - [[Gameflow]]
@@ -15,12 +15,13 @@
 - [[Frequently Asked Questions]]
 - [[Future Episodes]]
 
-### Development Guides
+**Development Guides**
 
 - [[Level Creation | Level Creation Guide]]
 - [[Tileset Creation | Tileset Creation Guide]]
 - [[Character Creation | Character Creation Guide]]
 - [[Costume Creation | Costume Creation Guide]]
 
-## Episode Resources
+**Episode Resources**
+
 - [[Full Script | Digital Estate Planning Script]]
