@@ -4,11 +4,11 @@
 
 Individual tiles are 24 x 24 pixels. They can overlap each other; however, they can't be offset. Tiles must be placed at intervals of 24 pixels. Tiles can be rotated by 90 degrees as well as flipped over both the X and Y axis. Take a look at the Town level to get an idea of how this plays out:
 
-![Town Level](https://github.com/kyleconroy/hawkthorne-journey/raw/master/docs/sprites/town.png)
+![Town Level](https://github.com/hawkthorne/hawkthorne-journey/raw/master/docs/sprites/town.png)
 
 The above image is not a tileset. A tileset consists of the unique tiles required to make a level. The Town tileset looks like this:
 
-![Town Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/images/tilesets/town.png)
+![Town Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/images/tilesets/town.png)
 
 Note how few tiles actually are used. By rotating and flipping tiles, we can create a large number of different looking levels from a small set of tiles.
 
@@ -20,7 +20,7 @@ Certain levels have animated backgrounds (such as waterfalls or quicksand). Each
 
 Please use one of the following tools. I've seen many people create tilesets only to find out later their tiles don't line up exactly on a 24 x 24 grid.
 
-I use [Tiled](http://www.mapeditor.org/) to lay out all of the levels (as well as [create the levels themselves](https://github.com/kyleconroy/hawkthorne-journey/wiki/Level-creation-guide)). Tiled requires an external editor such as Photoshop or MSPaint. 
+I use [Tiled](http://www.mapeditor.org/) to lay out all of the levels (as well as [create the levels themselves](https://github.com/hawkthorne/hawkthorne-journey/wiki/Level-creation-guide)). Tiled requires an external editor such as Photoshop or MSPaint. 
 
 You may also find [Pyxeledit](http://pyxeledit.com/) useful, as it combines Tiled and Photoshop into one application.
 
@@ -33,22 +33,22 @@ When submitting tilesets to [/r/hawkthorne](http://www.reddit.com/r/hawkthorne),
 Here are all the tilesets currents used in the game
 
 ### Town
-![Town Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/town.png)
+![Town Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/town.png)
 
 ### Forest
-![Forest Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/forest2.png)
+![Forest Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/forest2.png)
 
 ### Tavern and Blacksmith
-![Tavern Tilset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/inside.png)
+![Tavern Tilset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/inside.png)
 
 ### Potion Lab
-![Blacksmith Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/lab.png)
+![Blacksmith Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/lab.png)
 
 ### Valley of Laziness
-![Blacksmith Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/valley.png)
+![Blacksmith Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/valley.png)
 
 ### Greendale
-![Blacksmith Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/tiles.png)
+![Blacksmith Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/tiles.png)
 
 ### New Abedtown
-![Town Tileset](https://github.com/kyleconroy/hawkthorne-journey/raw/master/src/maps/newtown.png)
+![Town Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/newtown.png)
