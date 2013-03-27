@@ -36,7 +36,7 @@ Here are all the tilesets currents used in the game
 ![Town Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/images/tilesets/town.png)
 
 ### Forest
-![Forest Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/images/tilesets/forest2.png)
+![Forest Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/images/tilesets/forest.png)
 
 ### Tavern and Blacksmith
 ![Tavern Tilset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/images/tilesets/inside.png)
