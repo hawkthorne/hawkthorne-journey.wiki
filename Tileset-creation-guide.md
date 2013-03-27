@@ -33,22 +33,22 @@ When submitting tilesets to [/r/hawkthorne](http://www.reddit.com/r/hawkthorne),
 Here are all the tilesets currents used in the game
 
 ### Town
-![Town Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/town.png)
+![Town Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/images/tilesets/town.png)
 
 ### Forest
-![Forest Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/forest2.png)
+![Forest Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/images/tilesets/forest2.png)
 
 ### Tavern and Blacksmith
-![Tavern Tilset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/inside.png)
+![Tavern Tilset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/images/tilesets/inside.png)
 
 ### Potion Lab
-![Blacksmith Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/lab.png)
+![Blacksmith Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/images/tilesets/lab.png)
 
 ### Valley of Laziness
-![Blacksmith Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/valley.png)
+![Blacksmith Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/images/tilesets/valley.png)
 
 ### Greendale
-![Blacksmith Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/tiles.png)
+![Blacksmith Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/images/tilesets/tiles.png)
 
 ### New Abedtown
-![Town Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/maps/newtown.png)
+![Town Tileset](https://github.com/hawkthorne/hawkthorne-journey/raw/master/src/images/tilesets/new-abedtown.png)
