@@ -53,7 +53,7 @@ Doors without an arrow above it are not accessible, such as ![this](http://i.img
 Andrew Jewer posted a nice [video showing how to craft weapons](http://www.youtube.com/watch?v=OiEJg46WuYQ).
 
 ##Weapons Formulae
-
+These formula are for an older version of the game. They do not work in 0.0.74
 * leaf + leaf = torch
 * rock + rock = mace
 * stick + stick = sword
