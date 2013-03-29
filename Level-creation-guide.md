@@ -2,7 +2,7 @@
 
 To create a level, you'll first need to fork and clone this repository.
 
-All levels in Journey to the Center of Hawkthorne are created using [Tiled](http://www.mapeditor.org/), a tile map editor. Levels are saved as .tmx files and located in the [`src/maps`](https://github.com/kyleconroy/hawkthorne-journey/tree/master/src/maps) directory. Once you've downloaded and installed Tiled, you should be able to open up the maps and look around
+All levels in Journey to the Center of Hawkthorne are created using [Tiled](http://www.mapeditor.org/), a tile map editor. Levels are saved as .tmx files and located in the [`src/maps`](https://github.com/hawkthorne/hawkthorne-journey/tree/master/src/maps) directory. Once you've downloaded and installed Tiled, you should be able to open up the maps and look around
 
 ## Anatomy of a Level
 
@@ -38,9 +38,23 @@ A node's type determines it's behavior.
 
 If your level has an object layer named **block**, all objects in that layer, regardless of type, will be considered blocks. Characters can walk on blocks, but cannot jump through them.
 
-### Platform Layer
+### Platform Layer (2D levels only)
 
 If your level has an object layer named **platform**, all objects in that layer, regardless of type, will be considered platforms. Platforms are very similar to floor nodes, except that characters can jump up through platforms.
+
+### Floorspace Layer (2.5D levels only)
+
+If your level has an object layer named **floorspace** it must be a 2.5D level like the Tavern or the Blacksmith's House.
+
+To make a functioning floorspace you need to have exactly one large polygon representing the bounds of the floor. Once you've created it, right click it and add a property with name of "primary" with a value of "true". This indicates that this is the primary floorspace for the floor.
+![](http://i.imgur.com/99YY1C2.png)
+
+If there are no obstacles in the room, you don't have to do anything else with the floorspace. 
+
+Otherwise you need to add more objects to the floorspace. To make a table you can stand on you first draw a polygon in the floorspace layer. This should represent the base of the table(i.e. where the legs would touch). To make the table 37 pixels high, simply add a property with the name of "height" and value of "37"
+![](http://i.imgur.com/3vQJQhJ.png)
+
+But now when you try out your level, there will be an obstacle, but absolutely nothing visually to indicate it. So what do we do? We add a sprite to the "nodes" layer with a property of "depth" and a value indicating how far back it extends when the player is standing on it. This value can be determined empirically.
 
 ## Nodes
 
@@ -63,7 +77,7 @@ A sprite is an animated series of images. A sprite node needs the following obje
 
 ### API Reference
 
-Creating your own nodes is easy. Create a .lua file in the [`/src/nodes`](https://github.com/kyleconroy/hawkthorne-journey/tree/master/src/nodes) directory. This file must return a module that implements the following interface.
+Creating your own nodes is easy. Create a .lua file in the [`/src/nodes`](https://github.com/hawkthorne/hawkthorne-journey/tree/master/src/nodes) directory. This file must return a module that implements the following interface.
 
 ```lua
 Node.new(tiled_object, collider)
@@ -74,7 +88,9 @@ Node:collide(player, dt, wtv_x, wtv_y)
 Node:collide_end(player, dt, wtv_x, wtv_y)
 ```
 
-A good example of a node is either [door.lua](https://github.com/kyleconroy/hawkthorne-journey/blob/master/src/nodes/door.lua) and [sprite.lua](https://github.com/kyleconroy/hawkthorne-journey/blob/master/src/nodes/sprite.lua)
+A good example of a node is either [door.lua](https://github.com/hawkthorne/hawkthorne-journey/blob/master/src/nodes/door.lua) and [sprite.lua](https://github.com/hawkthorne/hawkthorne-journey/blob/master/src/nodes/sprite.lua)
+
+Additionally we also have [a template for creating a node](https://github.com/hawkthorne/hawkthorne-journey/blob/master/docs/codetemplates/node.lua)
 
 ## Choosing a Level
 
