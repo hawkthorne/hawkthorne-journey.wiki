@@ -44,6 +44,12 @@ If your level has an object layer named **platform**, all objects in that layer,
 
 ### Floorspace Layer (2.5D levels only)
 
+Objects you may need:
+
+* a primary floorspace
+* additional floorspace object
+* sprites that correspond to floorspace objects
+
 If your level has an object layer named **floorspace** it must be a 2.5D level like the Tavern or the Blacksmith's House.
 
 To make a functioning floorspace you need to have exactly one large polygon representing the bounds of the floor. Once you've created it, right click it and add a property with name of "primary" with a value of "true". This indicates that this is the primary floorspace for the floor.
@@ -51,7 +57,7 @@ To make a functioning floorspace you need to have exactly one large polygon repr
 
 If there are no obstacles in the room, you don't have to do anything else with the floorspace. 
 
-Otherwise you need to add more objects to the floorspace. To make a table you can stand on you first draw a polygon in the floorspace layer. This should represent the base of the table(i.e. where the legs would touch). To make the table 37 pixels high, simply add a property with the name of "height" and value of "37"
+Otherwise you need to add more objects to the floorspace. To make a table you can stand on you first draw a polygon in the floorspace layer. This should represent the base of the table(i.e. where the legs would touch). To make the table 27 pixels high, simply add a property with the name of "height" and value of "27"
 ![](http://i.imgur.com/3vQJQhJ.png)
 
 But now when you try out your level, there will be an obstacle, but absolutely nothing visually to indicate it. So what do we do? We add a sprite to the "nodes" layer with a property of "depth" and a value indicating how far back it extends when the player is standing on it. This value can be determined empirically.
