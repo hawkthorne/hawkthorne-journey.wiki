@@ -51,7 +51,7 @@ No. The whole point is that it's a "free ride".
 Chances are you've run into some sort of bug. Report it here: http://bit.ly/JTdSl8
 
 ### I want to help.
-You can help by making a costume, picking out the needed sprites from the spreadsheet, or testing bugs.
+You can help by making a costume, picking out the needed sprites from the spreadsheet, or testing bugs. Feel free to message the mods or hop on IRC and we'll help you out - none of the devs had previous experience with making a game and it's easy to learn how.
 
 ### But I don’t wanna make a costume. Can I do something else?
 We need help making sprites. Post them here: http://bit.ly/LGmafJ
