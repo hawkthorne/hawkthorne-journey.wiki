@@ -32,7 +32,7 @@ First check for the character on the [Sprite Spreadsheet](https://docs.google.co
 
 If the character is on the spreadsheet and isn't in the game it is probably because not all of their frames have been completed. Submit the new necessary frames and submit your progress to /r/hawkthorne for feedback
 
-### Can we have <insert famous video game character> in the game?
+### Can we have "insert famous video game character" in the game?
 No - stick with characters from the show and stick with costumes from the show.
 
 ### Why isn't my costume in the game yet?
