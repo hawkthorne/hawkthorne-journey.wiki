@@ -10,6 +10,9 @@ Click on the relevant link in the release post. Windows 32 or 64 bit, OS X for p
 ### When a new release comes out do you need to re-download it?
 You have to download each version as they are updated in its entirety not just the updated parts unless you download the code and manually update it
 
+### _____ level is way too hard!
+No it is not. Give it another go. You'll get there.
+
 ### Why can't I go through some of the doors?
 Because there aren't any more levels to go to. Doors you can enter should have green arrows about them.
 
