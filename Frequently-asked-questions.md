@@ -26,7 +26,8 @@ Nothing yet, the game's still a WIP.
 This isn't high on our priorities as it doesn't serve any purpose but someone is working on some inital code for breakable blocks which could lead to digging in select places.
 
 ### Why don't we add ______ as a character?
-Costumes are non-essential to gameplay so the devs aren't working on these. If you'd like to create a costume, sign up for one
+Costumes are non-essential to gameplay so the devs aren't working on these. If you'd like to create a costume, sign up for one.
+
 First check for the character on the [Sprite Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AmWu3Lwx1gaMdHZieml1OFBwalFwLU5tc2xZb0Njc2c#gid=0). If you haven't found the character, then it may be an entirely new idea, so post it on /r/hawkthorne.
 
 If the character is on the spreadsheet and isn't in the game it is probably because not all of their frames have been completed. Submit the new necessary frames and submit your progress to /r/hawkthorne for feedback
