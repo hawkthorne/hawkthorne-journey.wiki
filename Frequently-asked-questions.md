@@ -38,6 +38,9 @@ No - stick with characters from the show and stick with costumes from the show.
 ### Why isn't my costume in the game yet?
 Just relax, I promise to get to your costume. There are a lot of them.
 
+###Can we have a "PaintBall/Dreamatorium/Darkest Timeline/The Apartment/Inspector Spacetime" level?
+Sure, but the devs are focusing on completely the main game. We'd love for you to give it a go yourself & create a level or tileset. Check out the "How can I help?" link for more details on how to do this.
+
 ### What is the Greendale Key for?
 Unlocking the Greendale campus.
 
