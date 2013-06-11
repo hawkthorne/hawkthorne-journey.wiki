@@ -22,7 +22,7 @@ The soundtrack can be downloaded from our [official site](http://projecthawkthor
 
 All artwork, such as costumes, sprites and tilesets can be found on [our GitHub pages](https://github.com/hawkthorne/hawkthorne-journey/tree/master/src/images). Artwork and audio files are licensed under [CC BY-NC 3.0](http://creativecommons.org/licenses/by-nc/3.0/). Artwork includes all .png, .psd, .ogg, and .wav files. This means that they cannot be used for monetary gain.
 
-##PLAYING THE GAME
+##Playing the Game
 
 ###What are the controls? Is there a walkthrough for the game?
 
@@ -102,7 +102,7 @@ No - stick with characters from the show and stick with costumes from the show.
 
 [Check out this guide to contributing](https://github.com/hawkthorne/hawkthorne-journey/blob/master/CONTRIBUTING.md) and have a look at the pages on the wiki for creating spritesheets, tiletsets and levels. We're always happy to have more people involved - if you get stuck, hop onto [Webchat](http://webchat.freenode.net/?channels=hawkthorne) and someone will probably be around to help you out.
 
-#Reddit
+##Reddit
 
 ###How do I get a picture next to my name?
 
