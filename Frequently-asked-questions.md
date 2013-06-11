@@ -22,9 +22,95 @@ The soundtrack can be downloaded from our [official site](http://projecthawkthor
 
 All artwork, such as costumes, sprites and tilesets can be found on [our GitHub pages](https://github.com/hawkthorne/hawkthorne-journey/tree/master/src/images). Artwork and audio files are licensed under [CC BY-NC 3.0](http://creativecommons.org/licenses/by-nc/3.0/). Artwork includes all .png, .psd, .ogg, and .wav files. This means that they cannot be used for monetary gain.
 
-##Playing the Game
+##PLAYING THE GAME
 
+###What are the controls? Is there a walkthrough for the game?
 
+A walkthrough for the game, listing default controls can be found [here (https://github.com/hawkthorne/hawkthorne-journey/wiki/Walkthrough).  Players can customise the controls in the game settings.
+
+###Can I play with a joystick or with an external controller?
+
+[Yes](https://github.com/hawkthorne/hawkthorne-journey/wiki/External-Controllers), provided the controller has a sufficient number of buttons.
+
+###Why can't I go through some of the doors?
+
+Because they don't lead anywhere. All doors which are accessible should have a green arrow above them. We are working on adding info boxes to closed doors. Pressing `INTERACT` when standing in front of a door should either send you through the door or bring up a prompt either telling you the door is inaccessible or locked and requires a key.
+
+### How do you drop items from your inventory?
+Currently we don't support dropping items, but the code is almost ready to be added into a future release.
+
+### _____ level is way too hard!
+
+No it is not. Give it another go. You'll get there. This game would be incredibly boring if it could be completed first time around. If you're struggling with jumps, in some cases it helps to have a run up. If you have trouble with enemies, consider purchasing a stronger weapon.
+
+###Why can't I access the area above Gay Island?
+
+That area is currently uncharted. No levels have been created for that level yet and we are focusing on recreating the episode before implementing any new levels so it might be a while before there's anything there.
+
+###What is the Greendale key for? Where can I find it?
+
+The Greendale key is one of several keys in the game. It is used for unlocking the door to Greendale, which is found in the hippy hallway. The key is currently situated next to the throne in Castle Hawkthorne.
+
+##Reporting bugs
+
+###Help! Something happened!
+
+Don't worry. It was probably a bug. If you received a blue screen error message, you don't need to do anything. Thanks to Sentry, we receive these error reports automatically. If you notice anything else not working as it should do, please check the list of GitHub issues, the subreddit and release post to see if anyone has already reported the issue. If not, please let us know.
+
+##Elements missing from the episode
+
+We are currently focusing on creating missing elements from the episode rather than implementing new features but please be aware there are major differences between animating a sitcom and creating a playable and enjoyable game so not everything will be identical. We also have a very small development team (single figures) so it is all going to take time.
+
+###I want to kill the blacksmith
+
+We're well aware people want to murder the blacksmith and burn down his home.
+
+###Digging please
+There are currently some breakable blocks in the forest level which is equivalent to digging in select places. Players will never be able to dig wherever they please or block themselves in and suffocate to death.
+
+##I want to marry Hilda
+
+There are no plans to implement this. Sorry, isn't going to happen.
+
+##Ideas and Suggestions
+
+### We need a leveling system!
+
+We're not too keen on adding explicit leveling to the game. Instead, we'll be taking an approach similar to Zelda and Super Metroid. In these games, you acquire new items throughout the game which unlock new areas. For example, in Zelda, there may be a deep valley you can't cross. However, once you get the hook shot, you can easily get across. The plan is that weapons will eventually unlocked instead of purchased from the blacksmith.
+
+### Make a Free Ride Ferry minigame!
+
+No. The whole point is that it's a "free ride".
+
+###Can we have a "PaintBall/Dreamatorium/Darkest Timeline/The Apartment/Inspector Spacetime" level?
+
+Sure, but the devs are focusing on completely the main game. We'd love for you to give it a go yourself & create a level or tileset. Check out the "How can I help?" link for more details on how to do this.
+
+### Why don't we add ______ as a character?
+Costumes are non-essential to gameplay so the devs aren't working on these. If you'd like to create a costume, sign up for one.
+
+First check for the character on the [Sprite Spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0AmWu3Lwx1gaMdHZieml1OFBwalFwLU5tc2xZb0Njc2c#gid=0). If you haven't found the character, then it may be an entirely new idea, so post it on /r/hawkthorne.
+
+If the character is on the spreadsheet and isn't in the game it is probably because not all of their frames have been completed. Submit the new necessary frames and submit your progress to /r/hawkthorne for feedback
+
+### Can we have "insert famous video game character" in the game?
+No - stick with characters from the show and stick with costumes from the show.
+
+##Contributing
+
+###How can I contribute to the game?
+
+[Check out this guide to contributing](https://github.com/hawkthorne/hawkthorne-journey/blob/master/CONTRIBUTING.md) and have a look at the pages on the wiki for creating spritesheets, tiletsets and levels. We're always happy to have more people involved - if you get stuck, hop onto [Webchat](http://webchat.freenode.net/?channels=hawkthorne) and someone will probably be around to help you out.
+
+#Reddit
+
+###How do I get a picture next to my name?
+
+Select "Show my flair on this subreddit" on the sidebar next to your username.
+
+###How do I tag my post? Which flair should I use?
+
+Select "flair" which should appear beneath your post. Most flair are pretty self-explanatory. "Request" should not be used if you'd like to see a new feature in the game. It should only be used if you're working on something and require help - for example you need a sound effect or some artwork for a feature your coding. "Announcements" are posts made by the moderators to address the entire subreddit. 
 
 ##Behind the Scenes
 
@@ -72,32 +158,3 @@ We've had contributions from more than 350 different fans, with 49 people contri
 ###How many people play the game?
 
 At our most popular, we had 1500 unique daily players.
-
-##PLAYING THE GAME
-
-###What are the controls? Is there a walkthrough for the game?
-
-A walkthrough for the game, listing default controls can be found [here (https://github.com/hawkthorne/hawkthorne-journey/wiki/Walkthrough).  Players can customise the controls in the game settings.
-
-###Can I play with a joystick or with an external controller?
-
-[Yes](https://github.com/hawkthorne/hawkthorne-journey/wiki/External-Controllers), provided the controller has a sufficient number of buttons.
-
-###Why can't I go through some of the doors?
-
-Because they don't lead anywhere. All doors which are accessible should have a green arrow above them. We are working on adding info boxes to closed doors. Pressing `INTERACT` when standing in front of a door should either send you through the door or bring up a prompt either telling you the door is inaccessible or locked and requires a key.
-
-### How do you drop items from your inventory?
-Currently we don't support dropping items, but the code is almost ready to be added into a future release.
-
-### _____ level is way too hard!
-
-No it is not. Give it another go. You'll get there. This game would be incredibly boring if it could be completed first time around. If you're struggling with jumps, in some cases it helps to have a run up. If you have trouble with enemies, consider purchasing a stronger weapon.
-
-###Why can't I access the area above Gay Island?
-
-That area is currently uncharted. No levels have been created for that level yet and we are focusing on recreating the episode before implementing any new levels so it might be a while before there's anything there.
-
-###What is the Greendale key for? Where can I find it?
-
-The Greendale key is one of several keys in the game. It is used for unlocking the door to Greendale, which is found in the hippy hallway. The key is currently situated next to the throne in Castle Hawkthorne.
