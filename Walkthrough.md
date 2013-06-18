@@ -129,7 +129,7 @@ Navigate the keyboard to type in your desired cheat and select the enter button.
 * **use respect**
   gives all the weapons
 
-* **this is more comlex**
+* **this is more complex**
   gives all the crafting materials
 
 ##Default Button Mapping
