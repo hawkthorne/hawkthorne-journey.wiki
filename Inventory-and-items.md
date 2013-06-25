@@ -1,19 +1,25 @@
 ## Weapons
 
-### Mace
-recipe: rock + rock
-
-### Mallet
-recipe: rock + leaf
-
-### Swords
-recipe: stick + stick
+### Throwing Axe
+recipe: stick + stone
 
 ### Throwing Knives
 recipe: rock + stick
 
+### Icicles
+recipe: crystal + bone
+
+### Club (switch)
+recipe: stick + stick
+
+### Bone Club
+recipe: bone + bone
+
 ### Torch
-recipe: leaf + leaf
+recipe: fire + stick
+
+### Arrows
+recipe: stick + leaf
 
 ## Materials
 
@@ -29,15 +35,14 @@ known recipes containing this item:
 ### Leaf
 known recipes containing this item:
 
-rock + leaf = mallet
-leaf + leaf = torch
+ember + leaf = fire
+stick + leaf = arrow
 
 ### Rock
 known recipes containing this item:
 
 rock + stick = throwing knives
-rock + rock = mace
-rock + leaf = mallet
+rock + rock = stone
 
 ### Star
 known recipes containing this item:
@@ -46,14 +51,31 @@ known recipes containing this item:
 known recipes containing this item:
 
 rock + stick = throwing knives
-stick + stick = sword
+stone + stick = throwing axes
+stick + stick = club
+fire + stick = torch
+leaf + stick = arrows
+
+### Ember
+known recipes containing this item:
+
+ember + leaf = fire
+
+### Fire (Made from ember + leaf)
+known recipes containing this item:
+
+stick + fire = torch
+
+### Stone (Made from rock + rock)
+known recipes containing this item:
+
+stick + stone = throwing axe
+stone + stone = boulder
+
+### Boulders (Made from stone + stone)
+known recipes containing this item:
 
 ## Potions
 
-### Poison
-TODO: not yet implewmented
-recipe: 2 * eye + arm + 2 * frog + 4 * star
-
-Possibly one of many of a variety of poisons. 
-Created in Digital Estate Planning under the assumption that it was "like a strength potion".
+### Coming Soon
 
