@@ -1,4 +1,4 @@
-Creating a custom character for Journey to the Center of Hawkthorne is easy. All new characters must have the following sprites before they back be accepted into the game. Sprites must be 48 * 48 pixels in size. Your final sheet should look similar to [Abed's sprite sheet](https://github.com/kyleconroy/hawkthorne-journey/blob/master/src/images/abed.png).
+Creating a custom character for Journey to the Center of Hawkthorne is easy. All new characters must have the following sprites before they back be accepted into the game. Sprites must be 48 * 48 pixels in size. Your final sheet should look similar to [Abed's sprite sheet](https://github.com/hawkthorne/hawkthorne-journey/blob/master/src/images/abed.png).
 
 Once your character is complete, submit it to [/r/hawkthorne](http://www.reddit.com/r/hawkthrone) or open a pull request.
 
