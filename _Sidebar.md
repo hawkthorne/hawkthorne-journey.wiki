@@ -21,6 +21,7 @@
 - [[Tileset Creation | Tileset Creation Guide]]
 - [[Character Creation | Character Creation Guide]]
 - [[Costume Creation | Costume Creation Guide]]
+- [[Audio Creation | Milkytracker Guide]]
 
 **Episode Resources**
 
