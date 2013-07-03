@@ -125,7 +125,7 @@ a note will go on forever unless you put in a new note, create a fade, or use no
 -	Ctrl v – paste selected
 -	Ctrl z – undo
 
-## A Few Notes About Hexidecimal
+## A Few Notes About Hexadecimal
 
 Milkytracker uses a hexadecimal system. Basically, instead of counting 1-10, you are counting 16 digits. In short, when you count you are counting as such:
 00, 01, 02, 03, 04, 05, 06, 07, 08, 09, 0A, 0B, 0C, 0D, 0E, 0F, 10, 11, 12, …1A, 1B, 1C
