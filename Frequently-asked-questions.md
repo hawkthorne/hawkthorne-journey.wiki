@@ -1,5 +1,9 @@
 ##Releases and Downloads
 
+###I have an error! What do I do?
+
+The first thing we suggest when you encounter an error is resetting your game. In the very first start screen with the 'Journey to the Center of Hawkthorne' logo, there should be an option that says 'options'. If you go into it, you should be able to select another option that says 'RESET SETTINGS AND EXIT'. A warning: this will wipe all your game saves, including items, coins etc. If the game still encounters an error even after you've reset all the settings and you've started from scratch, then that means there is a problem in the code base, which you will have to wait until the next release to be fixed.
+
 ###When will you release a new version of the game?
 
 There is no set time frame for new releases to go out. There may be slow periods where no releases happen for almost months, or fast periods where we churn out releases every two weeks with lots of new content. It all depends on how busy the developers are, who take free time out of their busy lives to work on this project.  You can follow [Britta Bot on twitter](https://twitter.com/thebrittabot) who will make a new post every time there is a new version to download.
