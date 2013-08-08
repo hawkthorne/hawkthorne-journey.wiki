@@ -2,7 +2,7 @@
 
 ###When will you release a new version of the game?
 
-We currently schedule a release on alternate Mondays. This two week time frame between releases gives us time to make noticeable changes to the game and allows the developers time to still have a job, family and social life. You can follow [Britta Bot on twitter](https://twitter.com/thebrittabot) who will make a new post every time there is a new version to download.
+There is no set time frame for new releases to go out. There may be slow periods where no releases happen for almost months, or fast periods where we churn out releases every two weeks with lots of new content. It all depends on how busy the developers are, who take free time out of their busy lives to work on this project.  You can follow [Britta Bot on twitter](https://twitter.com/thebrittabot) who will make a new post every time there is a new version to download.
 
 ###How do I download the new version of the game?
 
@@ -26,7 +26,7 @@ All artwork, such as costumes, sprites and tilesets can be found on [our GitHub 
 
 ###What are the controls? Is there a walkthrough for the game?
 
-A walkthrough for the game, listing default controls can be found [here (https://github.com/hawkthorne/hawkthorne-journey/wiki/Walkthrough).  Players can customise the controls in the game settings.
+A walkthrough for the game, listing default controls can be found [here (https://github.com/hawkthorne/hawkthorne-journey/wiki/Walkthrough). Players can customize the controls in the game settings.
 
 ###Can I play with a joystick or with an external controller?
 
@@ -37,15 +37,21 @@ A walkthrough for the game, listing default controls can be found [here (https:/
 Because they don't lead anywhere. All doors which are accessible should have a green arrow above them. We are working on adding info boxes to closed doors. Pressing `INTERACT` when standing in front of a door should either send you through the door or bring up a prompt either telling you the door is inaccessible or locked and requires a key.
 
 ### How do you drop items from your inventory?
-Currently we don't support dropping items, but the code is almost ready to be added into a future release.
+You can drop items by pressing the 'INTERACT' button, which should be defaulted to 'D'.
 
 ### _____ level is way too hard!
 
 No it is not. Give it another go. You'll get there. This game would be incredibly boring if it could be completed first time around. If you're struggling with jumps, in some cases it helps to have a run up. If you have trouble with enemies, consider purchasing a stronger weapon.
 
+On a similar note, you may find that the difficulty curve changes quite drastically after Valley of Laziness. This is not intentional, the Gay Island and other levels beyond are all planned to be expanded and developed so that they may be more challenging for the players.
+
 ###Why can't I access the area above Gay Island?
 
 That area is currently uncharted. No levels have been created for that level yet and we are focusing on recreating the episode before implementing any new levels so it might be a while before there's anything there.
+
+###Is there an endgame?
+
+As of now, there is no endboss in the game. The game is still very early in development and many features have not been added in yet. When you get to the last level in the throne room, you will be able to find the Greendale Key which you can use to unlock the Greendale levels. 
 
 ###What is the Greendale key for? Where can I find it?
 
