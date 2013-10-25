@@ -17,6 +17,7 @@
 
 **Development Guides**
 
+- [[Creating a Release]]
 - [[Level Creation | Level Creation Guide]]
 - [[Tileset Creation | Tileset Creation Guide]]
 - [[Character Creation | Character Creation Guide]]
