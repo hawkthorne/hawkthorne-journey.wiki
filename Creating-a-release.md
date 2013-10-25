@@ -15,7 +15,7 @@ A minor release involves of the following steps:
 
 ### Bugfix Release
 
-A bugfix release is exactly the same, except that we bump the bugfix version instead of the minor version. Also, no posts are created on social media
+A bugfix release is exactly the same, except that we bump the bugfix version instead of the minor version. Also, we don't post to /r/community. To create a bugfix release, follow the steps above, but make sure that the **title of the pull requests doesn't contain the word release**.
 
 ## Development Builds
 
