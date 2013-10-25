@@ -2,15 +2,20 @@ The release process for the game is entirely automated. All you as a developer n
 
 ## Anatomy of a Release
 
-A release involved some, if not all, of the following steps
+A minor release involves of the following steps:
 
 - Run the unit tests
 - Validate all XML and JSON files
-- 
+- Translate the Tiled maps from XML into Lua
+- Update the version (minor or bugfix)
+- Create the binaries
+- Upload binaries to S3
+- Update and upload the appcast.json to include the new builds
+- Post a tweet and a link on /r/hawkthorne and /r/community
 
-## Minor Release
+### Bugfix Release
 
-## Bugfix Release
+A bugfix release is exactly the same, except that we bump the bugfix version instead of the minor version. Also, no posts are created on social media
 
 ## Development Builds
 
