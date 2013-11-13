@@ -1,6 +1,6 @@
 Hilda is milkmaid. She lives in the Town. Her father is the Blacksmith
 
-## Dialogue.
+## Dialogue
 
 Hilda has a lot of dialogue options, but many of them aren't shown in the episode, so it's up to us to fill them in with lots of witty, informative stuff.
 
@@ -559,12 +559,6 @@ This is the list of the options found in the episode, [which are all video game 
 
 ### command
 
-Before Hilda [loves you](Hilda#love), she will only say
-
-    I do not trust or love you enough for that
-
-Once she loves you, the following commands are available
-
 - [follow](Hilda#follow)
 - [star](Hilda#star)
 - [go home](Hilda#go-home)
@@ -587,6 +581,12 @@ Once she loves you, the following commands are available
 #### repair
 #### custom
 
+Before Hilda [loves you](Hilda#love), she will only say
+
+    I do not trust or love you enough for that
+
+Once she loves you, the following commands are available
+
 - [undress](Hilda#undress)
 - [kickpunch](Hilda#kickpunch)
 - [handshake](Hilda#handshake)
@@ -598,6 +598,9 @@ Once she loves you, the following commands are available
 ##### handshake
 ##### spacetime rpg
 ##### make baby
+##### renovate
+
+Hilda leaves the screen, comes back in a tractor. The player hops in. Dust and construction sounds fill the screen. When the screen comes back, the town has been completely rebuilt as to the one seen in the episode.
 
 ### inventory
 
@@ -606,4 +609,8 @@ Once she loves you, the following commands are available
 ### exit
 
 Close the menu. Hilda doesn't say anything
+
+## Love
+
+In the show, Abed accesses special features by increasing Hilda's trust and affection. These special features are listed in the [custom](Hilda#section) above. 
 
