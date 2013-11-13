@@ -21,22 +21,20 @@ Then you get the four following options:
 
 ### talk
 
-After you click on 'Talk', you get another four options:
+After you click on 'talk', you get another four options:
 
 - [stand aside](Hilda#stand-aside)
 - [madam, i am on a quest](Hilda#madam-i-am-on-a-quest)
 - [i will wear your skin](Hilda#i-will-wear-your-skin)
 - [i am done with you](Hilda#i-am-down-with-you)
 
-#### STAND ASIDE
+#### stand aside
 
-Her only response is ":(" (Rainfly_X)
+    I'm sorry to see you go.
 
-#### MADAM, I AM ON A QUEST
+#### madam i am on a quest
 
-This is the option Abed selects in the game. After you select this option, Hilda says:
-"I have information on many topics."
-After that, we get yet another four options:
+    I have information on many topics.
 
 ##### FOR YOUR HAND
 "I cannot marry someone I do not truly love."
