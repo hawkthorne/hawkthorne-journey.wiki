@@ -549,58 +549,61 @@ This is the list of the options found in the episode, [which are all video game 
     Like pimples, but too small to pop. Caused by poor breeding
 
 
-3. I WILL WEAR YOUR SKIN
+#### i will wear your skin
 
-I'd imagine saying this would either have her freak out and start running away (same animation as when shes freaked out by the blacksmith building burning down, running towards it)
-or have her just ignore it and bring up the list of topics she has information on (nonisredael)
+    My skin is my own
 
-A duel entices between Hilda and the player, although Hilda is vanquished quickly after a few hits. [Player is given "Skin Wrapped Blade" as a usable weapon.] (Lyhome)
+#### i am down with you
 
-"Please don't" (arussoh)
+    I will be here if you need further assistance.
 
-"But then how will I wear it?" (Gyaruson)
+### command
 
+Before Hilda [loves you](Hilda#love), she will only say
 
+    I do not trust or love you enough for that
 
-4. I AM DONE WITH YOU
+Once she loves you, the following commands are available
 
-"How unjustifiably rude!" *slap to the face (or any more easily animated gesture of disgust)* (streetsahead)
+- [follow](Hilda#follow)
+- [star](Hilda#star)
+- [go home](Hilda#go-home)
+- [heal](Hilda#heal)
+- [rest](Hilda#rest)
+- [dance](Hilda#dance)
+- [fight](Hilda#fight)
+- [defend](Hilda#defend)
+- [repair](Hilda#repair)
+- [custom](Hilda#custom)
 
-"I will be here if you need further assistance." (Gyaruson)
+#### follow
+#### star
+#### go home
+#### heal
+#### rest
+#### dance
+#### fight
+#### defend
+#### repair
+#### custom
 
-OPTION 2: Command
+- [undress](Hilda#undress)
+- [kickpunch](Hilda#kickpunch)
+- [handshake](Hilda#handshake)
+- [spacetime rpg](Hilda#spacetime-rpg)
+- [make baby](Hilda#make-baby)
 
-This is probably the custom code thing that you can get after you max out her affection levels.
-In the game, Abed creates whole bunch of new options for himself, like shown here:
+##### undress
+##### kickpunch
+##### handshake
+##### spacetime rpg
+##### make baby
 
-external image 0EplC.jpg
+### inventory
 
-Prior to maxing out Hilda's affection: " How dare you! You can't tell me what to do! Who do you think you are?" (chrissawyers)
+    View your inventory by pressing {inventory-key}
 
-After too many requests within a given time frame: "Get it yourself!" (arussoh)
+### exit
 
-"I could have fended for myself in the wilderness instead of this" (troyandabedandgabbie)
-OPTION 3: Inventory
-
-
-"You do not own me. I am an independent woman." (arussoh)
-
-
-Abed and Hilda staying together:
-
-A first draft of the Abed-Hilda conversation that makes him stay with her. Reference number 103 I think on the dev-wiki
-
-“I wish you luck on your journey warriors, Please help free us from this racist dictator. You must dethrone him by finding the White Crystal which is hidden within the depths of the Black Caves. You must travel east, but be warned, there are many who will try and stop you from completing your task”.
-“I must go now the night is coming and I need to construct fire before the Hippies venture deeper into the forest”.
-[She turns] “Farewell and good luck”
-Abed: “Wait, I shall stay here with you”.
-Hilda: “What?”
-Abed: “You said that if you married a villager then you wouldn’t have to leave. So I’ll stay, marry me Hilda.”
-Hilda: “Are you sure?”
-[Yes or No Box appears] [yes is highlighted}
-Hilda: “Thank you, Oh Thank you FRIEND 5” [since he hasn’t maxed out trust and friend levels]
-Abed: “You guys go on ahead, I’m sure that we will see each other again one day. Right now Hilda needs me more than you do”
-Annie: “Umm… Ok?”
-
-I put it into the game format if it help
+Close the menu. Hilda doesn't say anything
 
