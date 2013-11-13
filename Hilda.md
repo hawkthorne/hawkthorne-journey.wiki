@@ -26,7 +26,7 @@ After you click on 'talk', you get another four options:
 - [stand aside](Hilda#stand-aside)
 - [madam, i am on a quest](Hilda#madam-i-am-on-a-quest)
 - [i will wear your skin](Hilda#i-will-wear-your-skin)
-- [i am done with you](Hilda#i-am-down-with-you)
+- [i am done with you](Hilda#i-am-done-with-you)
 
 #### stand aside
 
@@ -553,7 +553,7 @@ This is the list of the options found in the episode, [which are all video game 
 
     My skin is my own
 
-#### i am down with you
+#### i am done with you
 
     I will be here if you need further assistance.
 
