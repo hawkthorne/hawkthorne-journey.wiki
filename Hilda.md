@@ -4,7 +4,15 @@ Hilda is milkmaid. She lives in the Town. Her father is the Blacksmith
 
 Hilda has a lot of dialogue options, but many of them aren't shown in the episode, so it's up to us to fill them in with lots of witty, informative stuff.
 
-When you first talk to Hilda, she says "I am Hilda, I live in the village." If she [loves you](Hilda#love), then she will also say "I love {player name}". Then you get the four following options:
+When you first talk to Hilda, she says
+
+    I am Hilda, I live in the village.
+
+If she [loves you](Hilda#love), then she will also say
+    
+    I love {player name}.
+
+Then you get the four following options:
 
 - [talk](Hilda#talk)
 - [command](Hilda#command)
@@ -18,7 +26,7 @@ After you click on 'Talk', you get another four options:
 - [stand aside](Hilda#stand-aside)
 - [madam, i am on a quest](Hilda#madam-i-am-on-a-quest)
 - [i will wear your skin](Hilda#i-will-wear-your-skin)
-- [i am done with you)(Hilda#i-am-down-with-you)
+- [i am done with you](Hilda#i-am-down-with-you)
 
 #### STAND ASIDE
 
