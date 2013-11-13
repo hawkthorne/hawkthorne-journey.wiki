@@ -34,7 +34,7 @@ After you click on 'talk', you get another four options:
 
 #### madam i am on a quest
 
-    I have information on many topics.
+    I can help with that. I have information on many topics.
 
 ##### FOR YOUR HAND
 "I cannot marry someone I do not truly love."
