@@ -39,7 +39,7 @@ After you click on 'talk', you get another four options:
 - [for your hand](Hilda#for-your-hand)
 - [weapons and upgrades](Hilda#weapons-and-upgrades)
 - [throne of hawkthorne](Hilda#throne-of-hawkthorne)
-- [more...](Hilda#more...)
+- [more...](Hilda#more)
 
 ##### for your hand
 
@@ -57,7 +57,7 @@ After you click on 'talk', you get another four options:
     You unlock the castle with the white crystal of discipline
     which you must free from the black caverns.
 
-##### more...
+##### more
 
 This is the list of the options found in the episode, [which are all video game references](http://thejavaman.tumblr.com/post/23341564650/considering-ive-played-way-too-many-video-games).
 
