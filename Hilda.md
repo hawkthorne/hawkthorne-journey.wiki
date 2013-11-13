@@ -1,4 +1,4 @@
-Hilda is milkmaid. She lives in the Town. Her father is the Blacksmith
+Hilda is milkmaid. She lives in the Town. Her father is the [[Blacksmith]]
 
 ## Love
 
