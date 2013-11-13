@@ -1,5 +1,9 @@
 Hilda is milkmaid. She lives in the Town. Her father is the Blacksmith
 
+## Love
+
+By increasing Hilda's trust and affection, you can access "frontend script language". Instead of giving the player access to Lua (the game's open source people), we'll code in support for the [custom](Hilda#custom) actions seen in the episode, mainly making babies.
+
 ## Dialogue
 
 Hilda has a lot of dialogue options, but many of them aren't shown in the episode, so it's up to us to fill them in with lots of witty, informative stuff.
@@ -610,7 +614,5 @@ Hilda leaves the screen, comes back in a tractor. The player hops in. Dust and c
 
 Close the menu. Hilda doesn't say anything
 
-## Love
 
-In the show, Abed accesses special features by increasing Hilda's trust and affection. These special features are listed in the [custom](Hilda#section) above. 
 
