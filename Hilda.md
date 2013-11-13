@@ -36,23 +36,21 @@ After you click on 'talk', you get another four options:
 
     I can help with that. I have information on many topics.
 
-##### FOR YOUR HAND
-"I cannot marry someone I do not truly love."
+##### for your hand
 
-OR
+    I cannot marry someone I do not truly love and trust.
 
-"Yes yes multiple times yes! We will have so many adorable babies together."
+##### weapons and upgrades
 
-##### WEAPONS AND UPGRADES
-
-"My father is a blacksmith, you should go and see him if it is Weapons or Upgrades you seek. He is in the Armory at the moment, you should go talk to him."
+    My father is a blacksmith.
+    You can find him in the shop at the edge of town.
 
 
-##### THRONE OF HAWKTHORNE
+##### throne of hawkthorne
 
-In this option, Hilda says:
-
-    The throne is in Castle Hawkthorne, north of here. You unlock the castle with the white crystal of discipline, which you must free from the black caverns.
+    The throne is in Castle Hawkthorne, north of here.
+    You unlock the castle with the white crystal of discipline
+    which you must free from the black caverns.
 
 ##### more...
 
