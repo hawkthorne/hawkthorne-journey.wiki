@@ -36,6 +36,11 @@ After you click on 'talk', you get another four options:
 
     I can help with that. I have information on many topics.
 
+- [for your hand](Hilda#for-your-hand)
+- [weapons and upgrades](Hilda#weapons-and-upgrades)
+- [throne of hawkthorne](Hilda#throne-of-hawkthorne)
+- [more...](Hilda#throne-of-hawkthorne)
+
 ##### for your hand
 
     I cannot marry someone I do not truly love and trust.
