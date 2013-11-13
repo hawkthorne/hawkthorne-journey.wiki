@@ -1,29 +1,29 @@
 ## Playable Characters
 
-- **[[Abed]]**
-- **[[Annie]]**
-- **[[Britta]]**
-- **[[Jeff]]**
-- **[[Pierce]]**
-- **[[Shirley]]**
-- **[[Troy]]**
+- **Abed**
+- **Annie**
+- **Britta**
+- **Jeff**
+- **Pierce**
+- **Shirley**
+- **Troy**
 
 ### Additional Characters
 
-- [[Vice Dean Laybourne]]
-- [[Dean Pelton]]
-- [[Fat Neil]]
-- [[Chang]]
-- [[Leonard]]
-- [[Buddy]]
-- [[Luiz Guzman]]
-- [[Von]]
+- Gilbert Lawson
+- Vice Dean Laybourne
+- Dean Pelton
+- Fat Neil
+- Chang
+- Leonard
+- Buddy
+- Luiz Guzman
+- Von
 
 ## NPCs
 
 - [[Hilda]]
-- [[Gilbert Lawson]]
-- Blacksmith
+- [[Blacksmith]]
 - Poker Dealer
 - Human Being
 
