@@ -593,6 +593,7 @@ Once she loves you, the following commands are available
 
 - [undress](Hilda#undress)
 - [kickpunch](Hilda#kickpunch)
+- [hug](Hilda#hug)
 - [handshake](Hilda#handshake)
 - [spacetime rpg](Hilda#spacetime-rpg)
 - [make baby](Hilda#make-baby)
