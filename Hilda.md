@@ -4,8 +4,12 @@ Hilda is milkmaid. She lives in the Town. Her father is the Blacksmith
 
 Hilda has a lot of dialogue options, but many of them aren't shown in the episode, so it's up to us to fill them in with lots of witty, informative stuff.
 
-When you first talk to Hilda, she says "I am Hilda, I live in the village."
-Then you get the four following options:
+When you first talk to Hilda, she says "I am Hilda, I live in the village." Then you get the four following options:
+
+- [TALK](#talk)
+- [COMMAND](#command)
+- [INVENTORY](#inventory)
+- [EXIT](#exit)
 
 ### TALK
 
