@@ -6,7 +6,7 @@ Hilda has a lot of dialogue options, but many of them aren't shown in the episod
 
 When you first talk to Hilda, she says "I am Hilda, I live in the village." Then you get the four following options:
 
-- [TALK](.#talk)
+- [TALK](.Hilda#talk)
 - [COMMAND](#command)
 - [INVENTORY](#inventory)
 - [EXIT](#exit)
