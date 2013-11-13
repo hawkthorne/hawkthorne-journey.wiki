@@ -39,7 +39,7 @@ After you click on 'talk', you get another four options:
 - [for your hand](Hilda#for-your-hand)
 - [weapons and upgrades](Hilda#weapons-and-upgrades)
 - [throne of hawkthorne](Hilda#throne-of-hawkthorne)
-- [more...](Hilda#throne-of-hawkthorne)
+- [more...](Hilda#more...)
 
 ##### for your hand
 
