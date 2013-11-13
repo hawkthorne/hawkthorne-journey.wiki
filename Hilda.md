@@ -596,6 +596,7 @@ Once she loves you, the following commands are available
 - [handshake](Hilda#handshake)
 - [spacetime rpg](Hilda#spacetime-rpg)
 - [make baby](Hilda#make-baby)
+- [renovate](Hilda#renovate)
 
 ##### undress
 ##### kickpunch
