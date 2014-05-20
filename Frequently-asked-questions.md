@@ -2,21 +2,19 @@
 
 ###I have an error! What do I do?
 
-The first thing we suggest when you encounter an error is resetting your game. In the very first start screen with the 'Journey to the Center of Hawkthorne' logo, there should be an option that says 'options'. If you go into it, you should be able to select another option that says 'RESET SETTINGS AND EXIT'. A warning: this will wipe all your game saves, including items, coins etc. If the game still encounters an error even after you've reset all the settings and you've started from scratch, then that means there is a problem in the code base, which you will have to wait until the next release to be fixed.
+The first thing we suggest when you encounter an error is resetting your game. In the first screen with the green terminal text and menu below there should be an option that says 'options'. If you go into it, you should be able to select another option that says 'RESET SETTINGS AND EXIT'. A warning: this will wipe all your game saves, including items, coins etc. If the game still encounters an error even after you've reset all the settings and you've started from scratch, then that means there is a problem in the code base, which you will have to wait until the next release to be fixed.
 
 ###When will you release a new version of the game?
 
-There is no set time frame for new releases to go out. There may be slow periods where no releases happen for almost months, or fast periods where we churn out releases every two weeks with lots of new content. It all depends on how busy the developers are, who take free time out of their busy lives to work on this project.  You can follow [Britta Bot on twitter](https://twitter.com/thebrittabot) who will make a new post every time there is a new version to download.
+There is no set time frame for new releases to go out. There may be slow periods where no releases happen for almost months, or fast periods where we churn out releases every two weeks with lots of new content. It all depends on how busy the developers are, who take free time out of their busy lives to work on this project.  You can subscribe to our [twitter feed](https://twitter.com/hawkthornegame) - our very own britta-bot will make a new post every time there is a new version to download.
 
 ###How do I download the new version of the game?
 
 Just click on the relevant download link for you operating system in the latest release thread. Windows users should use the 32-bit or 64-bit version depending on their system. Mac users should download the OS X version. Linux users will need to download the hawkthorne.love file. This requires the [LOVE framework](http://love2d.org/) which you will need to download to play.
 
-Currently you will need to do this every time there is a new release if you want to play the updated game.
-
 ###What about automatic updates?
 
-Automatic updates for OS X were in place to download a new version of the game automatically when you opened the game. However this is currently broken, so players will have to re-download the game from the release thread.
+Automatic updates download a new version of the game automatically when you opened the game. If automatic updates are not working, we will post on reddit and you can download the new release manually.
 
 ###Can I download the soundtrack for the game?
 
@@ -34,7 +32,7 @@ A walkthrough for the game, listing default controls can be found [here (https:/
 
 ###Can I play with a joystick or with an external controller?
 
-[Yes](https://github.com/hawkthorne/hawkthorne-journey/wiki/External-Controllers), provided the controller has a sufficient number of buttons.
+[Yes](https://github.com/hawkthorne/hawkthorne-journey/wiki/External-Controllers), provided the controller has a sufficient number of buttons. You will need an intermediate program mapping the buttons on the controller to the keys on your keyboard.
 
 ###Why can't I go through some of the doors?
 
@@ -73,14 +71,14 @@ We are currently focusing on creating missing elements from the episode rather t
 
 ###I want to kill the blacksmith
 
-We're well aware people want to murder the blacksmith and burn down his home.
+We're well aware people want to murder the blacksmith and burn down his home. Fortunately for those of you with homicidal tendancies, this is now possible. Steal a torch off his wall, throw it at him and enjoy.
 
 ###Digging please
-There are currently some breakable blocks in the forest level which is equivalent to digging in select places. Players will never be able to dig wherever they please or block themselves in and suffocate to death.
+There are currently some breakable blocks in the forest and valley levels which are equivalent to digging in select places. Players will never be able to dig wherever they please or block themselves in and suffocate to death.
 
 ##I want to marry Hilda
 
-There are no plans to implement this. Sorry, isn't going to happen.
+You can marry Hilda once you have 1000 affection points from her. Points may be obtained by completing certain tasks or commanding her to do certain things. Once married you will be able to have babies with her.
 
 ##Ideas and Suggestions
 
@@ -143,15 +141,17 @@ Absolutely! Megan Ganz (a writer on the show) has been active on the subreddit a
 Dan Harmon has played the game and loves the details and amount of effort which has gone into making it.
 Gillian Jacobs played the game at the Six Seasons and a Movie art show and her favorite costume was her Squirrel outfit. Sakari Sangh and Rachel Long also played the game at the art show. Sakari was the artist behind most of the levels, and Rachel was one of the main animators for the episode.
 
-Charley Koontz (Fat Neil) and Erik Nielson (Garrett) played the game at Communicon and loved it. We have photos! David Neher (Todd), Yvette Nicole Brown (Shirley) & Gillian Jacobs (Britta) were also there and signed our poster.
+Charley Koontz (Fat Neil), Erik Nielson (Garrett) and  Travis Richey(Inspector Spacetime) played the game at Communicon and loved it. We have photos! Yvette Nicole Brown (Shirley) & Gillian Jacobs (Britta) and the actors who play Vicki, Todd, Annie Kim, the Human Being, Officer Cakowski and Quendra have all talked to various devs at Communicon.
 
-Donald Glover has tweeted about the game.
+Donald Glover and Alison Brie have tweeted about the game.
 
 ###Have you been to any fan conventions?
 
 Derferman attended the Six Seasons and a Movie art show while the game was in it's infancy (June 2012). Check out his [recap](http://www.reddit.com/r/hawkthorne/comments/vmaqn/recap_sixseasonsandamovie_art_show_and_more/) and [documentary for the entire show](http://pixeldripgallery.com/2012/10/six-seasons-and-movie-art-show-documentary/).
 
 BoobATron4000 attended Communicon in February 2013. Here's his [recap](http://www.reddit.com/r/hawkthorne/comments/18fkkp/hawkthorne_at_communicon_albumwrap_up/) and some [additonal photos](http://imgur.com/a/uiYVF)
+
+Derferman, edisonout, bucketh3ad and BoobATron4000 attended the second Communicon in October 2013.
 
 ###How can I contact you?
 
@@ -163,7 +163,7 @@ We can't accept any donations. Sony own the rights to Community and any money he
 
 ###How many people have contributed to the game?
 
-We've had contributions from more than 350 different fans, with 49 people contributing code and more than 12,800 followers on reddit.
+We've had contributions from more than 350 different fans, with 53 people contributing code and more than 12,800 followers on reddit.
 
 ###How many people play the game?
 
