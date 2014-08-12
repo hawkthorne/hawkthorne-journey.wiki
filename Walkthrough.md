@@ -44,6 +44,10 @@ Press `INTERACT` when you are touching an item to add it to your inventory. Item
 
 Press `SELECT` to open and close your inventory. Moving `LEFT` and `RIGHT` switches between pages, while moving `UP` and `DOWN` scrolls through a page.
 
+## Inventory Tooltip
+
+When in the inventory, press `JUMP` to view information and statistics about the currently selected item.
+
 ## Dropping Items
 
 Press `INTERACT` with your inventory open to drop the currently selected item.
