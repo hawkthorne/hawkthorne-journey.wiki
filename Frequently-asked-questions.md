@@ -22,7 +22,7 @@ The soundtrack can be downloaded from our [official site](http://projecthawkthor
 
 ###Can I download artwork from the game?
 
-All artwork, such as costumes, sprites and tilesets can be found on [our GitHub pages](https://github.com/hawkthorne/hawkthorne-journey/tree/master/src/images). Artwork and audio files are licensed under [CC BY-NC 3.0](http://creativecommons.org/licenses/by-nc/3.0/). Artwork includes all .png, .psd, .ogg, and .wav files. This means that they cannot be used for monetary gain.
+All artwork, such as costumes, sprites and tilesets can be found on [our GitHub pages](https://github.com/hawkthorne/hawkthorne-journey/tree/master/src/images). Artwork and audio files are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Artwork includes all .png, .psd, .ogg, and .wav files. This means that they cannot be used for monetary gain.
 
 ##Playing the Game
 
