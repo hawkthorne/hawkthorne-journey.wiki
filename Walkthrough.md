@@ -171,7 +171,7 @@ Navigate the keyboard using the arrows keys to move your selection and `ATTACK` 
   toggles slide attack
 
 * **hello rich people**
-  gives 500 coins
+  gives 10,000 coins
 
 * **seacrest hulk**
   gives max health
@@ -190,6 +190,21 @@ Navigate the keyboard using the arrows keys to move your selection and `ATTACK` 
 
 * **no no juice**
   gives all potions
+
+* **zombie**
+  gives all consumables
+
+* **hubble bubble**
+  gives all ingredients
+
+* **can i fry that**
+  gives all fryable items
+
+* **chang level**
+  unlocks all levels
+
+* **dan harmon**
+  gives player the master key
 
 
 ##Play Baseball with Cornelius
