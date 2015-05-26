@@ -12,7 +12,7 @@ A level can have any number of layers, but it must have one object layers named 
 
 ### Tilesets
 
-Tilesets are images that are a  collection of 24x24 images. These sets are how you design your levels. If the level you're working on doesn't have a tilset, you'll need to make one from [our game sprites](http://projecthawkthorne.com/sprites.html)
+Tilesets are images that are a  collection of 24x24 images. These sets are how you design your levels. If the level you're working on doesn't have a tileset, you'll need to make one from [our game sprites](http://projecthawkthorne.com/sprites.html)
 
 See the [[Tileset Creation Guide]] to learn how to make these images.
 
