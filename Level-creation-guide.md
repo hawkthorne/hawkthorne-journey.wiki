@@ -26,7 +26,6 @@ Each level has certain properties that can change it's behavior. To edit these p
 - **offset**: Number of tiles to move in the y-direction when displaying the level
 - **soundtrack**: Audio file name
 - **overworldName**: Title shown on the overworld map
-- **warpin**: If set, the player will warp in when starting the level
 
 ### Node Layer
 
