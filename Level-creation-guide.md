@@ -24,8 +24,8 @@ Each level has certain properties that can change it's behavior. To edit these p
 - **green**: Background color, green part
 - **blue**: Background color, blue part
 - **offset**: Number of tiles to move in the y-direction when displaying the level
-- **soundtrack**: Path to audio file to play, should be 'audio/file.ogg'
-- **title**: Title shown on the overworld map
+- **soundtrack**: Audio file name
+- **overworldName**: Title shown on the overworld map
 - **warpin**: If set, the player will warp in when starting the level
 
 ### Node Layer
