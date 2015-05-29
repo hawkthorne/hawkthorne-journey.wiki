@@ -2,13 +2,13 @@
 
 To create a level, you'll first need to fork and clone this repository.
 
-All levels in Journey to the Center of Hawkthorne are created using [Tiled](http://www.mapeditor.org/), a tile map editor. Levels are saved as .tmx files and located in the [`src/maps`](https://github.com/hawkthorne/hawkthorne-journey/tree/master/src/maps) directory. Once you've downloaded and installed Tiled, you should be able to open up the maps and look around
+All levels in Journey to the Center of Hawkthorne are created using [Tiled](http://www.mapeditor.org/), a tile map editor. Levels are saved as .tmx files and located in the [`src/maps`](https://github.com/hawkthorne/hawkthorne-journey/tree/master/src/maps) directory. Once you've downloaded and installed Tiled, you should be able to open up the maps and look around.
 
 ## Anatomy of a Level
 
-Levels are broken into object layers and tile layers. Tile layers are non-interactive and create the look and feel of the level. Object layers define abritrary interactive objects, such as doors.
+Levels are broken into object layers and tile layers. Tile layers create the look and feel of the level as well as define where the player can stand (level collisions). Object layers define arbitrary interactive objects, such as doors.
 
-A level can have any number of layers, but it must have one object layers named `nodes`
+A level can have any number of layers, but it must have one object layer named `nodes` and one tile layer named `collision`.
 
 ### Tilesets
 
@@ -27,19 +27,21 @@ Each level has certain properties that can change it's behavior. To edit these p
 - **soundtrack**: Audio file name
 - **overworldName**: Title shown on the overworld map
 
+### Collision Layer 
+
+A collision tile is any tile from the collisions tileset. These tiles come in 5 different colors blue, pink, green, light blue, and red.
+
+* Blue is the block tile, this tile blocks the player in all directions, and is the often used for floors.
+* Pink tiles are platforms, the player can stand on these but otherwise does not interact with them, while standing on top of a pink tile the player can double tap the down key to drop through the platform.
+* Green tiles are non-dropping platforms, they are identical to pink tile platforms but you cannot drop through them, these are typically used when dropping would result in the players death.
+* Light Blue is the ice block, these are identical to blue blocks but they are "slippery".
+* Red tiles should never be used, they denote breakable blocks and are placed by the breakable_block node.
+
 ### Node Layer
 
 A node is an object that will be placed in the level. It can interact with the player, move around, and draw itself to the screen. Sprites, enemies, walls, floors and NPCs are represented as nodes.
 
 A node's type determines it's behavior. 
-
-### Block Layer
-
-If your level has an object layer named **block**, all objects in that layer, regardless of type, will be considered blocks. Characters can walk on blocks, but cannot jump through them.
-
-### Platform Layer (2D levels only)
-
-If your level has an object layer named **platform**, all objects in that layer, regardless of type, will be considered platforms. Platforms are very similar to floor nodes, except that characters can jump up through platforms.
 
 ### Floorspace Layer (2.5D levels only)
 
@@ -82,6 +84,16 @@ A sprite is an animated series of images. A sprite node needs the following obje
 - **instant:** if set, the player will enter the door as soon as they touch it
 - **renter:** if set, the player will reenter the level at the last point, not start at the beginning
 
+### breakable_block
+- **crack:** whether or not to display a crack while breaking
+- **dying_animation:** the name of the animation to use while breaking
+- **hp:** the amount of damage the block can take before breaking
+- **sound:** the name of the sound effect to use when this block is destroyed
+- **sprite:** the name of the sprite that this block will show when unbroken
+- **tile_id:** a number between 104 and 129 denoting which collision tile to use
+
+*note when determining which tile_id to use, take a look at the collision tileset, the leftmost block is #104 (the default) and the rest increase by one for each tile.
+
 ### API Reference
 
 Creating your own nodes is easy. Create a .lua file in the [`/src/nodes`](https://github.com/hawkthorne/hawkthorne-journey/tree/master/src/nodes) directory. This file must return a module that implements the following interface.
@@ -114,6 +126,11 @@ Run the game using the following command based on your OS
 To test a specific level, you can pass it as the second argument on the command line
 
     $ love src --level=<level-name>
+
+For examples of everything described above take a look at the test level, it can be found in src/maps/test-level.tmx
+To play around in it just type this in on the command line.
+
+    $ love src --level=test-level
 
 ## Submitting Levels
 
