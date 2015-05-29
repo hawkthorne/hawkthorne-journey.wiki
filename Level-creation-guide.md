@@ -127,8 +127,7 @@ To test a specific level, you can pass it as the second argument on the command 
 
     $ love src --level=<level-name>
 
-For examples of everything described above take a look at the test level, it can be found in src/maps/test-level.tmx
-To play around in it just type this in on the command line.
+For examples of everything described above take a look at the test level, it can be found in src/maps/test-level.tmx. To play around in it just type this in on the command line.
 
     $ love src --level=test-level
 
