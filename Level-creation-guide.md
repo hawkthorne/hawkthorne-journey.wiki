@@ -31,11 +31,11 @@ Each level has certain properties that can change it's behavior. To edit these p
 
 A collision tile is any tile from the collisions tileset. These tiles come in 5 different colors blue, pink, green, light blue, and red.
 
-* Blue is the block tile, this tile blocks the player in all directions, and is the often used for floors.
-* Pink tiles are platforms, the player can stand on these but otherwise does not interact with them, while standing on top of a pink tile the player can double tap the down key to drop through the platform.
-* Green tiles are non-dropping platforms, they are identical to pink tile platforms but you cannot drop through them, these are typically used when dropping would result in the players death.
-* Light Blue is the ice block, these are identical to blue blocks but they are "slippery".
-* Red tiles should never be used, they denote breakable blocks and are placed by the breakable_block node.
+* **Blue** is the block tile, this tile blocks the player in all directions, and is the often used for floors.
+* **Pink** tiles are platforms, the player can stand on these but otherwise does not interact with them, while standing on top of a pink tile the player can double tap the down key to drop through the platform.
+* **Green** tiles are non-dropping platforms, they are identical to pink tile platforms but you cannot drop through them, these are typically used when dropping would result in the players death.
+* **Light Blue** is the ice block, these are identical to blue blocks but they are "slippery".
+* **Red** tiles should never be used, they denote breakable blocks and are placed by the breakable_block node.
 
 ### Node Layer
 
