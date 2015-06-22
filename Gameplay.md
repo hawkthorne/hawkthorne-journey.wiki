@@ -1,20 +1,20 @@
 ## Sequences
 
-### Boss Battles
+# Boss Battles
 
-# Cornelius Boss Battle
+### Cornelius Boss Battle
 
-### Quests
+# Quests
 
-# Hilda's Flower Quest
+### Hilda's Flower Quest
 
-# Blacksmith's Wife Mushroom Quest
+### Blacksmith's Wife Mushroom Quest
 
-# Acorn King Quest
+### Acorn King Quest
 
-# QFO Quest
+### QFO Quest
 
-# Fire Potion Quest
+### Fire Potion Quest
 - Enter Blacksmith shop
 - Talk to Blacksmith
 - Get torch from Blacksmith
