@@ -10,13 +10,7 @@
 |  Boulder |  |  |  |  |  |
 |  Bone |  |  | x |  |  |
 |  Crystal |  |  | x |  |  |
-|  Ember |  |  |  |  |  |
-|  Fire |  |  |  |  |  |
-|  blade |  |  |  |  |  |
-|  arm |  |  |  |  |  |
-|  eye |  |  |  |  |  |
-|  duck |  |  |  |  |  |
-|  frog |  |  |  |  |  |
+
 ## Potions
 
 ### Jump Boost Potion (Blue Potion)
