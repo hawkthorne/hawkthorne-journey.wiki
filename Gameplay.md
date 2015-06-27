@@ -2,7 +2,19 @@
 
 # Boss Battles
 
-### Cornelius Boss Battle
+### [[Laser Lotus]]
+
+### [[Acorn King]]
+
+### [[Trouser Snake]]
+
+### [[QFO]]
+
+### [[Turkey]]
+
+### [[Benzalk]]
+
+### [[Cornelius]]
 
 # Quests
 
