@@ -6,10 +6,18 @@ Journey to the Center of Hawkthorne is similar to Zelda in that it doesn't have 
 - Studyroom
 - Forest
 - Town
+- Village Forest
+ - Acorn Peak
+ - Stoner's Peak
+ - The Mines
+ - Treeline
 - Valley of Laziness
+ - Tacotown
+ - Chili Fileds
+ - Sandpits
 - Gay Island
 - Black Caverns
+ - Abandoned Temple
 - Castle Hawkthorne
 - New Abedtown
-- Village Forest
 - Deforestation Forest
