@@ -14,7 +14,7 @@
 
 ### QFO Quest
 
-### Fire Potion Quest
+### [[Fire Potion Quest]]
 - Enter Blacksmith shop
 - Talk to Blacksmith
 - Get torch from Blacksmith
