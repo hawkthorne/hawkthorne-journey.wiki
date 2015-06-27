@@ -5,6 +5,7 @@ Journey to the Center of Hawkthorne is similar to Zelda in that it doesn't have 
 - Greendale
 - Studyroom
 - Forest
+- Deforestation Forest
 - Town
 - Village Forest
  - Acorn Peak
@@ -20,4 +21,4 @@ Journey to the Center of Hawkthorne is similar to Zelda in that it doesn't have 
  - Abandoned Temple
 - Castle Hawkthorne
 - New Abedtown
-- Deforestation Forest
+- Greendale
