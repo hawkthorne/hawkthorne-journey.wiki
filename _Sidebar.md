@@ -11,7 +11,7 @@
 - [[Inventory and Items]]
 - [[Gameplay]]
 - [[Interface]]
-- [[Attacks and Damage]]
+- [[Episode Attacks and Damage Analysis]]
 - [[Frequently Asked Questions]]
 - [[Future Episodes]]
 
