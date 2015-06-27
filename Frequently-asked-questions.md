@@ -53,11 +53,11 @@ That area is currently uncharted. No levels have been created for that level yet
 
 ###Is there an endgame?
 
-As of now, there is no endboss in the game. The game is still very early in development and many features have not been added in yet. When you get to the last level in the throne room, you will be able to find the Greendale Key which you can use to unlock the Greendale levels. 
+Yes!  As of V1.0 the game is playable from start to finish with Cornelius at the very end guarding the inheritance. 
 
 ###What is the Greendale key for? Where can I find it?
 
-The Greendale key is one of several keys in the game. It is used for unlocking the door to Greendale, which is found in the hippy hallway. The key is currently situated next to the throne in Castle Hawkthorne.
+The Greendale key is one of several keys in the game. It is used for unlocking the door to Greendale, which is found in the hippy hallway. Cornelius drops the key next to the throne in Castle Hawkthorne when he is defeated.
 
 ##Reporting bugs
 
@@ -71,7 +71,7 @@ We are currently focusing on creating missing elements from the episode rather t
 
 ###I want to kill the blacksmith
 
-We're well aware people want to murder the blacksmith and burn down his home. Fortunately for those of you with homicidal tendancies, this is now possible. Steal a torch off his wall, throw it at him and enjoy.
+We're well aware people want to murder the blacksmith and burn down his home. Fortunately for those of you with homicidal tendencies, this is now possible. Steal a torch off his wall, throw it at him and enjoy.
 
 ###Digging please
 There are currently some breakable blocks in the forest and valley levels which are equivalent to digging in select places. Players will never be able to dig wherever they please or block themselves in and suffocate to death.
