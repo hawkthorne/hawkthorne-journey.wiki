@@ -28,7 +28,7 @@ All artwork, such as costumes, sprites and tilesets can be found on [our GitHub 
 
 ###What are the controls? Is there a walkthrough for the game?
 
-A walkthrough for the game, listing default controls can be found [here (https://github.com/hawkthorne/hawkthorne-journey/wiki/Walkthrough). Players can customize the controls in the game settings.
+A walkthrough for the game, listing default controls can be found [here] (https://github.com/hawkthorne/hawkthorne-journey/wiki/Walkthrough). Players can customize the controls in the game settings.
 
 ###Can I play with a joystick or with an external controller?
 
