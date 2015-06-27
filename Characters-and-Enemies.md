@@ -29,10 +29,19 @@
 
 ## Enemies
 
-| Forest | Village-Forest | Acorn Peak | Stoner's Peak | Valley | Chilli Fields | Sandpits | Gay Island | Black Caverns | Greendale |
-| ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| Cats | [[Acorns]] | [[Acorns]] | [[Hippie]] | [[Mariachi Bandits]] | [[Senor Frog]] | [[Senor Frog]] | Manicorns | Jive Turkeys | Snowmen |
-| Acorns | Giant Acorns | Giant Acorns | Flying Hippies | Aliens | [[Mariachi Bandits]] | [[Mariachi Bandits]] | Hawkthorn Whipes | | Humbug |
-| Fish | Squirrels | Birds | Hemp | Elite Aliens | | Spiders | Ducks | | Ice Bats |
-| [[Bats]] | | Cannons | | Alien Turrets | | | Fish | | Mannequin |
-| | | Acornpods | | Ranged Aliens | | | | | |
+| Forest | Village-Forest | Acorn Peak | Stoner's Peak | Valley |
+| ------- | ------- | ------- | ------- | ------- |
+| Cats | Acorns | Acorns | Hippies | [[Mariachi Bandits]] |
+| Acorns | Giant Acorns | Giant Acorns | Flying Hippies | Aliens |
+| Fish | Squirrels | Birds | Hemp | Elite Aliens |
+| Bats | | Cannons | | Alien Turrets |
+| | | Acornpods | | Ranged Aliens |
+
+
+
+| Chilli Fields | Sandpits | Gay Island | Black Caverns | Greendale |
+| ------- | ------- | ------- | ------- | ------- |
+| [[Senor Frog]] | [[Senor Frog]] | [[Manicorns]] | Jive Turkeys | Snowmen |
+| [[Mariachi Bandits]] | [[Mariachi Bandits]] | Hawkthorn Whipes | | Humbug |
+| | Spiders | Ducks | | Ice Bats |
+| | | Fish | | Mannequin |
