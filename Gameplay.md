@@ -6,20 +6,14 @@
 
 # Quests
 
-### Hilda's Flower Quest
+### [[Hilda's Flower Quest]]
 
-### Blacksmith's Wife Mushroom Quest
+### [[Blacksmith's Wife Mushroom Quest]]
 
-### Acorn King Quest
+### [[Acorn King Quest]]
 
-### QFO Quest
+### [[QFO Quest]]
+
+### [[Help Clean Tacotown]]
 
 ### [[Fire Potion Quest]]
-- Enter Blacksmith shop
-- Talk to Blacksmith
-- Get torch from Blacksmith
-- Enter House
-- Fix painting
-- Enter potion lab
-- Create fire potion
-- Enter blacksmith's shop
