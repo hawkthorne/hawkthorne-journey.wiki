@@ -7,6 +7,7 @@
 - [[Story Summary]]
 - [[Gameflow]]
 - [[Characters and Enemies]]
+- [[NPCs]]
 - [[Areas]]
 - [[Inventory and Items]]
 - [[Gameplay]]
