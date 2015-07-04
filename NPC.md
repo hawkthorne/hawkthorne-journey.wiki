@@ -35,7 +35,7 @@ Leads the player to a certain area stopping at the edge of the screen to wait fo
 Follows behind the player even between levels.
 ##### Running
 Two Options:
-* Run Along a certain path
-* Run away or off screen
-##### Go To ____
+    * Run Along a certain path
+    * Run away or off screen
+    ##### Go To ____
 The NPC will to to a specific location, either in that map or another map.
