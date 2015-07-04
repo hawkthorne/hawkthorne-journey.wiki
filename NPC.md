@@ -4,6 +4,7 @@
 * Quests
 * [Movement](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#movement)
 * Emotions
+* 'Sparkle' that lets the player know it should be interacted with
 * Movement between levels
 * Angry
 * Attack/Defend
