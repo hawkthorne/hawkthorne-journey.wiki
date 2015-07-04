@@ -2,7 +2,7 @@
 * Talking points
 * Affection & Marriage
 * Quests
-* [[Movement|Movement]]
+* [Movement](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#movement)
 * Emotions
 * Movement between levels
 
