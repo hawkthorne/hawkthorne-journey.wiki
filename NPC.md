@@ -38,5 +38,5 @@ Two Options:
     * Run Along a certain path
     * Run away or off screen
     
-##### Go To ____
+    ##### Go To ____
 The NPC will to to a specific location, either in that map or another map.
