@@ -1,7 +1,7 @@
 # NPC Abilities
 * Talking points
 * Affection & Marriage
-* Quests
+* [Quests](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#quests)
 * [Movement](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#movement)
 * Emotions
 * 'Sparkle' that lets the player know it should be interacted with
@@ -20,6 +20,11 @@
 * Inventory
 * Exit
 
+#### [[Quests|Quests]]
+* Quests should appear/disappear in the menu depending on if they are finished.
+* When returning from a quest interacting with the NPC should override the menu and go directly to the quest information.
+* Quests that the player can take should be highlighted in a new color
+* When a player is given a quest the questparent NPC should 'sparkle'
 
 #### Movement
 
