@@ -6,8 +6,9 @@
 
 - [[Story Summary]]
 - [[Gameflow]]
-- [[Existing Characters and Enemies]]
 - [[NPCs]]
+- [[Enemies]]
+- [[Existing Characters and Enemies]]
 - [[Areas]]
 - [[Inventory and Items]]
 - [[Gameplay]]
