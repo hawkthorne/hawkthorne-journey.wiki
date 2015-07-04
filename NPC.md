@@ -2,7 +2,7 @@
 * Talking points
 * Affection & Marriage
 * Quests
-* Movement
+* [Movement]
 * Emotions
 * Movement between levels
 
