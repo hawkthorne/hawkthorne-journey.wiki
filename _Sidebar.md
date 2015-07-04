@@ -6,7 +6,7 @@
 
 - [[Story Summary]]
 - [[Gameflow]]
-- [[NPCs]]
+- [[NPC]]
 - [[Enemies]]
 - [[Existing Characters and Enemies]]
 - [[Areas]]
