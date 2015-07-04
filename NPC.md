@@ -7,7 +7,7 @@
 * Movement between levels
 
 ## NPC Menu
-* Not every NPC should have all 3 menu items.
+* Customizable so not every NPC is forced to display all 3 menu items.
 * 
 
 ### Menu Items
