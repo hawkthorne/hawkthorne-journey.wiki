@@ -29,7 +29,7 @@
 
 ## Enemies
 
-|  **Enemy** | **Area** | **Speed** | **size** | **hp** | **Damage** | **height** | **width** |
+|  **Enemy** | **Area** | **Speed** | **Size** | **HP** | **Damage** | **Height** | **Width** |
 |  ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 |  **acorn** | Forest | 20 | 4 | 1 | 10 | 20 | 20 |
 |  **acorn - giant** | Village-Forest | 55 | 16 | 4 | 25 | 40 | 40 |
