@@ -25,7 +25,7 @@
 * Running
 * Go To ___
 
-##### Walking
+    ##### Walking
 Movement Back and forth within a set area
 ##### Wandering 
 Moves aimlessly around the level and even between levels.
