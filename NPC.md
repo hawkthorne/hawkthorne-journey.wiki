@@ -1,5 +1,5 @@
 # NPC Abilities
-* Talking points
+* [Talking points](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#menu-items)
 * Affection & Marriage
 * [Quests](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#quests)
 * [Movement](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#movement)
