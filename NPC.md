@@ -5,13 +5,16 @@
 * [Movement](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#movement)
 * Emotions
 * Movement between levels
+* Angry
+* Attack/Defend
+* Death
 
 ## NPC Menu
 * Customizable so not every NPC is forced to display all 3 menu items.
 * 
 
 ### Menu Items
-* Talk
+* Talk (Talking Commands)
 * Commands
 * Inventory
 * Exit
