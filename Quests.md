@@ -1,1 +1,1 @@
-# Quests
+### Quest Structure
