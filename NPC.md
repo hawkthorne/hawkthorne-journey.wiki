@@ -1,14 +1,13 @@
 # NPC Abilities
 * [Talking points](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#menu-items)
-* Affection & Marriage
+* [Affection & Marriage](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#affection-&-marriage)
 * [Quests](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#quests)
 * [Movement](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#movement)
-* Emotions
+* [Emotions](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#emotions)
 * 'Sparkle' that lets the player know it should be interacted with
 * Movement between levels
-* Angry
-* Attack/Defend
-* Death
+* [Attack/Defend](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#attack/defend)
+* [Death](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#death)
 
 ## NPC Menu
 * Customizable so not every NPC is forced to display all 3 menu items.
@@ -19,6 +18,10 @@
 * Commands
 * Inventory
 * Exit
+
+#### Affection & Marriage
+* Affection 
+
 
 #### [[Quests|Quests]]
 * Quests should appear/disappear in the menu depending on if they are finished.
@@ -42,4 +45,12 @@
     * Two Options:
         * Run Along a certain path
         * Run away or off screen
-    
+
+#### Emotions
+* Exclamation
+* Love
+* New quest?
+
+#### Attack/Defend    
+
+#### Death
