@@ -1,4 +1,4 @@
-*The player visits the blacksmith from the town. However, the door is locked. The key to open it is in the [[potion lab | Create a potion in the lab]]*
+* IDEA: The player visits the blacksmith from the town. However, the door is locked. The key to open it is in the [[potion lab | Create a potion in the lab]]*
 
 > BLACKSMITH: I buy and sell weapons and armor
 
