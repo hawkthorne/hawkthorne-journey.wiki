@@ -16,16 +16,4 @@
 
 ### [[Cornelius]]
 
-# Quests
-
-### [[Hilda's Flower Quest]]
-
-### [[Blacksmith's Wife Mushroom Quest]]
-
-### [[Acorn King Quest]]
-
-### [[QFO Quest]]
-
-### [[Help Clean Tacotown]]
-
-### [[Fire Potion Quest]]
+## [[Quests|In-Game-Quests]]
