@@ -1,4 +1,3 @@
-##Episode Item Analysis##
 This page lists the trade, shop and craft systems found in the game.
 
 ###Shops###
