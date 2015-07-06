@@ -14,7 +14,6 @@
 - [[Gameplay]]
 - [[Interface]]
 - [[Existing Characters and Enemies]]
-- [[Episode Analysis]]
 - [[Frequently Asked Questions]]
 - [[Future Episodes]]
 
@@ -30,3 +29,4 @@
 **Episode Resources**
 
 - [[Full Script | Digital Estate Planning Script]]
+- [[Episode Analysis]]
