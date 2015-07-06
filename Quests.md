@@ -1,1 +1,1 @@
-### Quest Structure
+### Quest Node Structure
