@@ -13,6 +13,7 @@
 - [[Inventory and Items]]
 - [[Gameplay]]
 - [[Interface]]
+- [[Episode Analysis]]
 - [[Existing Characters and Enemies]]
 - [[Episode Attacks and Damage Analysis]]
 - [[Frequently Asked Questions]]
