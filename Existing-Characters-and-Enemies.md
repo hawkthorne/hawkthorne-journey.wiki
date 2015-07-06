@@ -2,9 +2,9 @@
 
 - **Abed**
 - **Annie**
-- **Britta**
-- **Jeff**
-- **Pierce**
+- **[[Britta]]**
+- **[[Jeff]]**
+- **[[Pierce]]**
 - **Shirley**
 - **Troy**
 
