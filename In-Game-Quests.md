@@ -1,9 +1,9 @@
 **QFO Quest**
 
-**Blue Mushroom Quest**
+**Blacksmith's Wife Mushroom Quest**
 
 **Acorn King Quest**
 
 **Hilda Flowers Quest**
 
-**Juanita Cleanup Quest**
+**Help Juanita Clean Tacotown**
