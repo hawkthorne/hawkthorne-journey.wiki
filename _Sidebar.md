@@ -29,4 +29,4 @@
 **Episode Resources**
 
 - [[Full Script | Digital Estate Planning Script]]
-- [[Episode Analysis]]
+- [[Episode Analysis |Episode Attacks and Damage Analysis]]
