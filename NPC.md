@@ -1,7 +1,7 @@
 # NPC Abilities
 * [Talking points](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#menu-items)
 * [Affection & Marriage](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#affection-&-marriage)
-* [Quests](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#quest-Node)
+* [Quests](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#quests)
 * [Movement](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#movement)
 * [Emotions](https://github.com/hawkthorne/hawkthorne-journey/wiki/NPC#emotions)
 * 'Sparkle' that lets the player know it should be interacted with
