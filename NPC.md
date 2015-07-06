@@ -23,7 +23,7 @@
 * Affection 
 
 
-#### [[Quests|Quests]]
+#### [[Quests|Quest Node]]
 * Quests should appear/disappear in the menu depending on if they are finished.
 * When returning from a quest interacting with the NPC should override the menu and go directly to the quest information.
 * Quests that the player can take should be highlighted in a new color
