@@ -1,6 +1,6 @@
 ## Weapons
 
-# Weapon Recipes
+### Weapon Recipes
 |   | **Throwing Axe** | Throwing Knives | Icicle | Switch | Arrow |
 |  ------- | ------- | ------- | ------- | ------- | ------- |
 |  Stick | x | x |  | 2x | x |
