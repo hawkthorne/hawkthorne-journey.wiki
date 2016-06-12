@@ -1,4 +1,4 @@
-# Generic Enemies
+## Generic Enemies
 
 |  **Enemy** | **Area** | **Speed** | **Size** | **HP** | **Damage** | **Height** | **Width** |
 |  ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
