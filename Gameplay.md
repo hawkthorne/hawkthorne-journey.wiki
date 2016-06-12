@@ -11,7 +11,7 @@
 ### [[QFO]]
 
 ### [[Turkey]]
-
+- Also see [Boss Jive Turkey Birth](https://github.com/hawkthorne/hawkthorne-journey/wiki/Boss-jive-turkey-birth)
 ### [[Benzalk]]
 
 ### [[Cornelius]]
