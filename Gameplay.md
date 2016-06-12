@@ -1,6 +1,6 @@
 ## Sequences
 
-# Boss Battles
+## Boss Battles
 
 ### [[Laser Lotus]]
 
