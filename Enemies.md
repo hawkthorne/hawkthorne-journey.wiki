@@ -41,4 +41,5 @@
 ### Hippies
 Attack will 'grab' and immobilize the player quickly killing them.  This pushes the player to jump on the hippies.
 
-# Bosses
+## Bosses
+For info on defeating the bosses see [Boss Battle Gameplay](https://github.com/hawkthorne/hawkthorne-journey/wiki/Gameplay#boss-battles)
