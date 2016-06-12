@@ -13,7 +13,7 @@
 - [[Inventory and Items]]
 - [[Gameplay]]
 - [[Interface]]
-- [[Existing Characters and Enemies]]
+- [[Existing Characters and NPCs]]
 - [[Frequently Asked Questions]]
 - [[Future Episodes]]
 
