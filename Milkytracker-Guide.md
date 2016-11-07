@@ -1,7 +1,7 @@
 This guide is designed to walk you through the basics of Milkytracker so you'll have a working knowledge to begin using the software for creating music. The guide will be broken down by sections coordinating to the colored boxes in each picture provided.
 
 Some recommended resources that should come in handy in getting you familiar with Milkytracker are:
-1. [Milkytracker Manual](http://www.milkytracker.org/docs/MilkyTracker.html)
+1. [Milkytracker Manual](https://web.archive.org/web/20140226063228/http://www.milkytracker.org/docs/MilkyTracker.html)
 2. [Milkytracker video tutorial by Simon Wessel](https://www.youtube.com/watch?v=CgAZ5I1wMLk&list=PL948422A6435DC7D7)
 
 # Getting Familiar
