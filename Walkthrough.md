@@ -1,8 +1,37 @@
-Thanks for taking the time to play Journey to the Center of Hawkthorne. If you encounter any bugs while playing the game, [please make sure to report them](https://github.com/hawkthorne/hawkthorne-journey/issues/new)
+Thanks for taking the time to play Journey to the Center of Hawkthorne. If you encounter any bugs while playing the game, [please make sure to report them](https://github.com/hawkthorne/hawkthorne-journey/issues/new).
 
-#Basic Controls
+## Table of Contents
 
-##Default Button Mapping
+- [**Basic Controls**](#basic-controls)
+  * [Default Button Mapping](#default-button-mapping)
+  * [Going Through Doors](#going-through-doors)
+    + [Keys](#keys)
+  * [Picking Up Items](#picking-up-items)
+  * [Using the Inventory](#using-the-inventory)
+  * [Inventory Tooltip](#inventory-tooltip)
+  * [Dropping Items](#dropping-items)
+  * [Selecting a Weapon](#selecting-a-weapon)
+  * [Dequipping a Weapon](#dequipping-a-weapon)
+  * [Throwing Held Objects](#throwing-held-objects)
+  * [Dropping Held Objects](#dropping-held-objects)
+  * [Dropping Through Platforms](#dropping-through-platforms)
+  * [Camera Controls](#camera-controls)
+  * [Digging](#digging)
+- [**Crafting**](#crafting)
+  * [Basic Items](#basic-items)
+    + [Basic Recipes](#basic-recipes)
+  * [Potion Crafting](#potion-crafting)
+    + [Potion Recipes](#potion-recipes)
+- [**Secrets**](#secrets)
+  * [Cheats](#cheats)
+    + [Current Cheats](#current-cheats)
+  * [Play Baseball with Cornelius](#play-baseball-with-cornelius)
+  * [Jump on the Trampoline](#jump-on-the-trampoline)
+
+
+# Basic Controls
+
+## Default Button Mapping
 
     UP = 'up',
     DOWN = 'down',
@@ -14,7 +43,7 @@ Thanks for taking the time to play Journey to the Center of Hawkthorne. If you e
     ATTACK = 'a',
     INTERACT = 'd',
 
-##Going Through Doors
+## Going Through Doors
 All doors are accessible using `INTERACT` when you are touching the door, though some doors are locked without the right key.
 
 Depending on the level, other controls can be used:
@@ -22,10 +51,16 @@ Depending on the level, other controls can be used:
 * In 2D levels like the hallway all doors can be accessed by pressing `UP`
 * In 2.5D levels like the tavern, doors can be accessed by pressing the appropriate directional key.
 
-**Note:** Doors that have a green arrow above it are accessible, such as ![this](http://i.imgur.com/Pa3Y7.png).
-Doors without an arrow above it are not accessible, such as ![this](http://i.imgur.com/CQwEmhG.png).
+**Note:** 
+Doors that have a green arrow above it are accessible, such as 
 
-###Keys
+![this](http://i.imgur.com/Pa3Y7.png).
+
+Doors without an arrow above it are not accessible, such as 
+
+![this](http://i.imgur.com/CQwEmhG.png).
+
+### Keys
 Certain areas of the game are only accessible by finding keys in the same or other levels.
 
 * Currently, you can only access Greendale by finding the Greendale Key in the Throne Room.
@@ -52,7 +87,7 @@ When in the inventory, press `JUMP` to view information and statistics about the
 
 Press `INTERACT` with your inventory open to drop the currently selected item.
 
-##Selecting a Weapon
+## Selecting a Weapon
 
 * Select the desired weapon in your inventory and press `ATTACK`
 
@@ -60,7 +95,7 @@ or
 
 * Hold `UP` and press `SELECT`
 
-##Dequipping a Weapon
+## Dequipping a Weapon
 
 * Select an empty weapon slot in the inventory and press `ATTACK`
 
@@ -68,19 +103,19 @@ or
 
 * hold `DOWN` and press `SELECT`
 
-##Throwing Held Objects
+## Throwing Held Objects
 
 Some items, like baseballs and pots, are held when you pick them up instead of being added to your inventory.
 
 Press `ATTACK` when holding an object to throw it.
 
-##Dropping Held Objects
+## Dropping Held Objects
 Press `ATTACK` + `DOWN` when holding an object to drop it.
 
-##Dropping Through Platforms
+## Dropping Through Platforms
 Quickly press `DOWN` twice to drop through a platform.
 
-NOTE: There are some platforms you cannot fall through.
+**Note:** There are some platforms you cannot fall through.
 
 ## Camera Controls
 
@@ -90,8 +125,8 @@ Holding `DOWN` will pan the camera down, and holding `UP` will pan the camera up
 
 If you are standing on a breakable block, you can destroy it by holding `DOWN` and pressing `ATTACK` with no weapon equipped.
 
-#Crafting
-##Basic Items
+# Crafting
+## Basic Items
 
 * Open the inventory by pressing `SELECT`
 * Press `RIGHT` until you reach the materials page
@@ -104,7 +139,7 @@ If you are standing on a breakable block, you can destroy it by holding `DOWN` a
 
 Andrew Jewer posted a nice [video showing how to craft weapons](http://www.youtube.com/watch?v=OiEJg46WuYQ).
 
-###Basic Recipes
+### Basic Recipes
 
 * stick + stick = club
 * stick + rock = throwing knife
@@ -117,7 +152,7 @@ Andrew Jewer posted a nice [video showing how to craft weapons](http://www.youtu
 * bone + bone = boneclub
 * bone + ice crystal = throwing icicle
 
-##Potion Crafting
+## Potion Crafting
 
 * Go to the potions lab in town (Hint: It is behind a crooked masterpiece)
 * Make sure you have some ingredients in your inventory
@@ -126,7 +161,7 @@ Andrew Jewer posted a nice [video showing how to craft weapons](http://www.youtu
 * Use `RIGHT` and `LEFT` to add or remove ingredients from the cauldron
 * Press `JUMP` to brew the potion, or `START` to cancel
 
-###Potion Recipes
+### Potion Recipes
 
 * Blue potion - Jump boost
     * 1 stick, 1 rock, 1 arm
@@ -144,9 +179,9 @@ Andrew Jewer posted a nice [video showing how to craft weapons](http://www.youtu
     * 1 stick, 1 rock, 1 star
 
 
-#Secrets
+# Secrets
 
-##Cheats
+## Cheats
 
 Press `START` to get to the pause screen then press
 
@@ -207,16 +242,16 @@ Navigate the keyboard using the arrows keys to move your selection and `ATTACK` 
   gives player the master key
 
 
-##Play Baseball with Cornelius
-NOTE: You need the Greendale Key!
+## Play Baseball with Cornelius
+**Note:** You need the Greendale Key!
 * Start the game in the Studyroom
 * Enter the Hallway level where the hippies are
 * Take the door to the far left to go to Greendale-Exterior
 * Walk to the left until you reach the Luis Guzman statue
 * In the bushes' opening just left of the statue press `INTERACT`
 
-##Jump on the Trampoline
-NOTE: You need the Greendale Key!
+## Jump on the Trampoline
+**Note:** You need the Greendale Key!
 * Start the game in the Studyroom
 * Enter the Hallway level where the hippies are
 * Take the door to the far left to go to Greendale-Exterior
